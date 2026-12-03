@@ -3,53 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2027 台股手續費與損益試算機｜整股零股・當沖 0.15%・ETF 證交稅・保本賣價計算</title>
-  <meta name="description" content="免費線上台股手續費與買賣損益計算機！整合 2027 券商手續費 0.1425% 與各家折數、低消 20 元／零股 1 元、一般股票 0.3%、現股當沖減半 0.15%、股票 ETF 0.1% 與債券 ETF 免證交稅，即時算淨損益、報酬率與損益兩平保本賣出價。">
-  <meta name="keywords" content="台股手續費計算機,股票損益試算,台股證交稅,當沖降稅0.15%,ETF手續費試算,債券ETF免證交稅,零股手續費1元,損益兩平保本價,券商手續費折數">
+  <title>2027 台股手續費與損益試算｜整股零股・當沖 0.15%・ETF 證交稅・保本賣價</title>
+  <meta name="description" content="台股手續費與買賣損益計算機：依券商法定手續費 0.1425% 與折數、低消 20 元／零股 1 元、一般股 0.3%、當沖 0.15%、股票 ETF 0.1% 與債券 ETF 免證交稅，即時計算交割金額、淨損益與保本賣出價。">
+  <meta name="keywords" content="台股手續費計算機,股票損益試算,台股證交稅,當沖降稅0.15%,ETF手續費試算,債券ETF免證交稅,零股手續費1元,損益兩平保本價">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0F172A">
+  <meta name="theme-color" content="#FFFFFF">
 
-  <!-- 正式網頁網址（GitHub Pages；若改綁自訂網域請同步更新） -->
   <link rel="canonical" href="https://luoboso.github.io/moneycalc/stock-fee/">
 
-  <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:site_name" content="MoneyCalc 台灣理財試算">
-  <meta property="og:title" content="2027 台股手續費與損益試算機｜整股零股・當沖 0.15%・保本賣價計算">
-  <meta property="og:description" content="輸入買賣價格、股數與券商折數，即時計算台股與 ETF 手續費、證交稅、實際淨損益、損益兩平賣價與 ±10% 漲跌停階梯損益表。">
+  <meta property="og:title" content="2027 台股手續費與損益試算｜整股零股・當沖 0.15%・保本賣價">
+  <meta property="og:description" content="輸入買賣價格、股數與券商折數，即時試算台股與 ETF 手續費、證交稅、淨損益、保本價與 ±10% 損益階梯表。">
   <meta property="og:url" content="https://luoboso.github.io/moneycalc/stock-fee/">
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="2027 台股手續費與損益試算機">
-  <meta name="twitter:description" content="支援整股／零股、當沖 0.15%、股票 ETF 0.1%、債券 ETF 0% 免稅與損益兩平保本賣出價即時試算。">
+  <meta name="twitter:description" content="支援整股與零股、當沖 0.15%、股票 ETF 0.1%、債券 ETF 免稅與損益兩平保本賣價計算。">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Crect x='14' y='14' width='36' height='10' rx='3' fill='%23059669'/%3E%3Crect x='14' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='40' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='14' y='42' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='42' width='23' height='8' rx='2' fill='%2334D399'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='30' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          colors: {
-            navy: { DEFAULT: '#0F172A', 800: '#1E293B', 700: '#334155' },
-            emeraldBrand: { DEFAULT: '#059669', dark: '#047857', light: '#ECFDF5' },
-            surface: '#F8FAFC'
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
-          }
+          colors: { ink: '#0F172A', accent: '#059669', canvas: '#F8FAFC' },
+          fontFamily: { sans: ['"Noto Sans TC"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'] }
         }
       }
     };
   </script>
 
-  <!-- JSON-LD 結構化資料：WebApplication + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,14 +53,14 @@
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
         "inLanguage": "zh-Hant-TW",
-        "description": "專為台灣股市投資人設計的交易成本與損益計算工具，支援整股與零股、券商折數、低消 20 元／1 元、一般股票 0.3%、現股當沖 0.15%、股票 ETF 0.1%、債券 ETF 免稅、損益兩平保本價與 ±10% 漲跌停模擬表。",
+        "description": "台股買賣交易成本與損益計算工具，支援整股與零股、券商折數、低消 20 元／1 元、一般股 0.3%、當沖 0.15%、股票 ETF 0.1%、債券 ETF 免稅、損益兩平保本價與 ±10% 漲跌停模擬表。",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
         "featureList": [
-          "台股買進與賣出手續費（0.1425% × 折數）與最低消費自動計算",
-          "2027 最新證交稅：一般股票 0.3%、當沖 0.15%、股票 ETF 0.1%、債券 ETF 0%",
-          "損益兩平保本賣出價與台股升降檔位即時反推",
-          "±10% 漲跌停階梯價位損益模擬表",
-          "常見交易金額 × 券商折數手續費省錢對照表"
+          "台股買進與賣出手續費（0.1425% × 折數）與最低消費計算",
+          "2027 證交稅率：一般股 0.3%、當沖 0.15%、股票 ETF 0.1%、債券 ETF 0%",
+          "損益兩平保本賣出價與台股升降檔位試算",
+          "±10% 漲跌停階梯價位損益表",
+          "常見交易金額 × 券商折數單趟手續費速查表"
         ]
       },
       {
@@ -82,7 +72,7 @@
             "name": "台股買賣手續費怎麼算？最低消費 20 元與零股 1 元差在哪？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "台股法定券商手續費上限為成交金額的 0.1425%（買進與賣出各收一次），電子下單依各家券商給予 1.8 折至 6 折不等優惠，計算結果採小數無條件捨去。整股交易多數券商設有單筆最低手續費 20 元（俗稱低消），而盤中零股交易目前多數券商已提供最低 1 元優惠，小資族買零股能大幅降低交易成本比例。"
+              "text": "台股法定券商手續費上限為成交金額的 0.1425%（買進與賣出各收一次），電子下單依券商提供 1.8 折至 6 折不等優惠，計算採小數無條件捨去。整股交易通常設有單筆最低手續費 20 元，盤中零股則多數券商提供最低 1 元優惠。"
             }
           },
           {
@@ -90,7 +80,7 @@
             "name": "2027 年台股現股當沖證交稅還是減半 0.15% 嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "是的。依立法院三讀通過並經總統公布之《證券交易稅條例》修正案，現股當日沖銷（當沖）證券交易稅率減半為 0.15%（千分之 1.5，一般現股賣出為 0.3%），已確定延長實施至 2027 年（民國 116 年）12 月 31 日止。"
+              "text": "是的。依立法院三讀通過之《證券交易稅條例》修正案，現股當日沖銷（當沖）證交稅率減半為 0.15%（千分之 1.5），已延長實施至 2027 年（民國 116 年）12 月 31 日止。"
             }
           },
           {
@@ -98,7 +88,7 @@
             "name": "買賣股票型 ETF 與債券型 ETF 的證券交易稅率各是多少？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "賣出股票型 ETF（例如 0050、0056、00878）之證券交易稅率為 0.1%（千分之 1），僅為一般個股 0.3% 的三分之一；而上市櫃債券型 ETF（不含槓桿及反向型）享有停徵證券交易稅（0%）優惠，相關修法亦推動延長停徵並納入主動式債券 ETF，進出交易成本極低。"
+              "text": "賣出股票型 ETF 證交稅率為 0.1%（千分之 1），為一般個股 0.3% 的三分之一；上市櫃債券型 ETF（不含槓桿及反向型）則停徵證交稅（0%），相關修法亦推動延長停徵並納入主動式債券 ETF。"
             }
           },
           {
@@ -106,7 +96,7 @@
             "name": "台股要漲多少（損益兩平點）賣出才不會賠掉手續費與證交稅？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "以一般上市櫃股票、電子下單 2.8 折（手續費實質約 0.04%）計算，買進手續費約 0.04%、賣出手續費約 0.04%、賣出證交稅 0.3%，一買一賣總成本約 0.38%，因此股價大約需上漲 0.38% 以上（若為 6 折券商則約需 0.47%、無折扣約 0.59%）才會越過損益兩平點開始淨獲利。"
+              "text": "以一般上市櫃股票、電子下單 2.8 折（手續費約 0.04%）計算，買進手續費約 0.04%、賣出手續費約 0.04%、賣出證交稅 0.3%，一買一賣總成本約 0.38%，股價約需上漲 0.38% 以上（6 折約 0.47%、無折約 0.59%）才會越過損益兩平點。"
             }
           },
           {
@@ -114,7 +104,7 @@
             "name": "券商手續費折讓「日退」與「月退」對交割扣款有什麼影響？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "部分券商採「日退／折讓直接扣抵」，交割時即按折數後的手續費扣款；另一部分傳統券商採「月退」，交易當下先收全額 0.1425% 手續費，於次月指定日期再將折讓金額退回交割戶。無論日退或月退，最終實質交易成本皆相同，但採月退者須留意 T+2 交割帳戶內應保留足額交割款。"
+              "text": "日退或直接折讓的券商於交割時即按折扣後金額扣款；月退券商則於交易當下先收全額 0.1425%，次月再將折讓款退回交割戶。最終實質成本相同，但月退券商 T+2 交割帳戶內須先預留足額款項。"
             }
           }
         ]
@@ -132,343 +122,290 @@
   </script>
 
   <style>
-    :root { --navy: #0F172A; --emerald: #059669; --surface: #F8FAFC; }
     html { scroll-behavior: smooth; }
-    body { background-color: var(--surface); color: var(--navy); -webkit-font-smoothing: antialiased; }
+    body { background-color: #F8FAFC; color: #0F172A; -webkit-font-smoothing: antialiased; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     input[type="number"]::-webkit-inner-spin-button,
     input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
     input[type="number"] { -moz-appearance: textfield; }
+    .nav-scroll, .tablist-scroll { overflow-x: auto; scrollbar-width: none; }
+    .nav-scroll::-webkit-scrollbar, .tablist-scroll::-webkit-scrollbar { display: none; }
+    .nav-link { position: relative; white-space: nowrap; }
+    .nav-link[aria-current="page"] { color: #0F172A; font-weight: 700; }
+    .nav-link[aria-current="page"]::after { content: ""; position: absolute; inset-inline: 0; inset-block-end: -1px; border-block-end: 2px solid #059669; }
     .tab-btn { position: relative; flex: none; white-space: nowrap; }
-    .tab-btn[aria-selected="true"] { color: #0F172A; }
-    .tab-btn[aria-selected="true"]::after {
-      content: ""; position: absolute; inset-inline: 0; inset-block-end: 0; border-block-end: 3px solid #059669;
-    }
-    .tab-btn:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
-      outline: 3px solid #059669; outline-offset: 2px;
-    }
-    .tablist-scroll { overflow-x: auto; scrollbar-width: none; scroll-snap-type: inline proximity; }
-    .tablist-scroll::-webkit-scrollbar { display: none; }
+    .tab-btn[aria-selected="true"] { color: #0F172A; font-weight: 700; }
+    .tab-btn[aria-selected="true"]::after { content: ""; position: absolute; inset-inline: 0; inset-block-end: 0; border-block-end: 2px solid #059669; }
+    .tab-btn:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #059669; outline-offset: 2px; }
     .faq-item summary { list-style: none; cursor: pointer; }
     .faq-item summary::-webkit-details-marker { display: none; }
     .faq-chevron { transition: transform 0.2s ease; }
     .faq-item[open] .faq-chevron { transform: rotate(180deg); }
     @media (prefers-reduced-motion: no-preference) {
-      .faq-item::details-content {
-        interpolate-size: allow-keywords; overflow: clip; contain: layout;
-        transition: block-size 0.25s ease, content-visibility 0.25s ease; transition-behavior: allow-discrete;
-      }
+      .faq-item::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; transition: block-size 0.22s ease, content-visibility 0.22s ease; transition-behavior: allow-discrete; }
       .faq-item:not([open])::details-content { block-size: 0; }
     }
-    dialog:modal {
-      overscroll-behavior: contain; max-height: min(85dvh, 720px); width: min(92vw, 680px);
-      margin: auto; padding: 0; border: 1px solid #E2E8F0; border-radius: 1rem;
-      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35); background: #FFFFFF; color: #0F172A;
-    }
-    dialog::backdrop { background: rgba(15, 23, 42, 0.58); backdrop-filter: blur(3px); overflow: hidden; overscroll-behavior: contain; }
+    dialog:modal { overscroll-behavior: contain; max-height: min(85dvh, 700px); width: min(92vw, 640px); margin: auto; padding: 0; border: 1px solid #CBD5E1; border-radius: 0.75rem; box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.22); background: #FFFFFF; color: #0F172A; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); overflow: hidden; overscroll-behavior: contain; }
     dialog[open] { display: flex; flex-direction: column; }
     .quick-table-wrapper { container-type: inline-size; overflow-x: auto; max-inline-size: 100%; }
     @container (max-width: 680px) {
       .responsive-data-table, .responsive-data-table tbody, .responsive-data-table tr, .responsive-data-table th, .responsive-data-table td { display: block; }
       .responsive-data-table thead { display: none; }
-      .responsive-data-table tbody tr { margin-block-end: 0.875rem; border: 1px solid #E2E8F0; border-radius: 0.75rem; background: #FFFFFF; overflow: hidden; }
-      .responsive-data-table tbody th { background: #F8FAFC; border-bottom: 1px solid #E2E8F0; padding: 0.75rem 1rem; text-align: left; }
-      .responsive-data-table tbody td { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.625rem 1rem; border-bottom: 1px solid #F1F5F9; text-align: right; }
+      .responsive-data-table tbody tr { margin-block-end: 0.75rem; border: 1px solid #E2E8F0; border-radius: 0.5rem; background: #FFFFFF; overflow: hidden; }
+      .responsive-data-table tbody th { background: #F8FAFC; border-bottom: 1px solid #E2E8F0; padding: 0.65rem 1rem; text-align: left; }
+      .responsive-data-table tbody td { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.55rem 1rem; border-bottom: 1px solid #F1F5F9; text-align: right; }
       .responsive-data-table tbody td:last-child { border-bottom: none; }
-      .responsive-data-table tbody td[data-label]::before { content: attr(data-label); font-size: 0.8125rem; font-weight: 500; color: #64748B; text-align: left; }
+      .responsive-data-table tbody td[data-label]::before { content: attr(data-label); font-size: 0.8125rem; color: #64748B; text-align: left; }
     }
     .adsense-slot { contain: layout style; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col font-sans text-slate-900">
 
-  <!-- 全站統一子路徑導覽列 -->
-  <nav aria-label="全站工具導覽" class="bg-[#0B1222] text-slate-200 border-b border-slate-800/90 sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
-      <a href="../" class="inline-flex items-center gap-2 font-extrabold tracking-tight text-white hover:text-emerald-300 transition shrink-0">
-        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#059669] text-white text-xs font-black">M</span>
-        <span class="text-sm sm:text-base">MoneyCalc <span class="hidden sm:inline font-medium text-slate-400 text-xs">台灣理財試算</span></span>
+  <nav aria-label="全站工具導覽" class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <a href="../" class="text-base font-bold tracking-tight text-slate-900 shrink-0">
+        MoneyCalc<span class="hidden sm:inline font-normal text-slate-400 text-xs ml-2">台灣理財試算</span>
       </a>
-      <div class="tablist-scroll flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold">
-        <a href="../" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">工具總覽</a>
-        <a href="../salary/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">薪資勞健保</a>
-        <a href="../etf-dividend/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">ETF 配息健保</a>
-        <a href="./" aria-current="page" class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 whitespace-nowrap">台股手續費</a>
+      <div class="nav-scroll flex items-center gap-5 sm:gap-6 h-full text-sm">
+        <a href="../" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">工具總覽</a>
+        <a href="../salary/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">薪資勞健保</a>
+        <a href="../etf-dividend/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">ETF 配息健保</a>
+        <a href="./" aria-current="page" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">台股手續費</a>
       </div>
     </div>
   </nav>
 
-  <!-- 標頭 -->
-  <header class="bg-[#0F172A] text-white border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
-      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
-        <div class="max-w-3xl">
-          <nav aria-label="麵包屑導覽" class="mb-3 text-xs text-slate-400">
-            <ol class="flex flex-wrap items-center gap-1.5">
-              <li><a href="../" class="hover:text-emerald-300 underline-offset-2 hover:underline">首頁</a></li>
-              <li aria-hidden="true">/</li>
-              <li aria-current="page" class="text-slate-200 font-medium">台股手續費與損益試算</li>
-            </ol>
-          </nav>
-          <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-emerald-300 mb-2.5">
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/30">2027 台股最新稅制</span>
-            <span class="text-slate-400">當沖降稅 0.15%・債券 ETF 停徵證交稅</span>
-          </div>
-          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-snug">
-            台股手續費、證交稅與買賣損益試算機（整股／零股／當沖／ETF）
-          </h1>
-          <p class="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
-            依據法定券商手續費 <strong class="text-white font-semibold tabular-nums">0.1425%</strong> 與各家電子折數，即時精算買賣交割總額、證券交易稅、實際淨損益與<strong class="text-white font-semibold">損益兩平保本賣出價</strong>。
-          </p>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2 text-xs shrink-0">
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">法定手續費率</div>
-            <div class="font-bold text-emerald-400 text-sm tabular-nums mt-0.5">0.1425% <span class="text-[11px] font-normal text-slate-400">× 折數</span></div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">一般股票／當沖</div>
-            <div class="font-bold text-white text-sm tabular-nums mt-0.5">0.30% / 0.15%</div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">股票型 ETF 稅率</div>
-            <div class="font-bold text-white text-sm tabular-nums mt-0.5">0.10%</div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">債券型 ETF 稅率</div>
-            <div class="font-bold text-emerald-400 text-sm tabular-nums mt-0.5">0%（免徵）</div>
-          </div>
-        </div>
-      </div>
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6">
+      <nav aria-label="麵包屑導覽" class="text-xs text-slate-500 mb-2">
+        <ol class="flex flex-wrap items-center gap-1.5">
+          <li><a href="../" class="hover:text-slate-900 hover:underline underline-offset-2">首頁</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="text-slate-700">台股手續費與損益試算</li>
+        </ol>
+      </nav>
+      <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+        台股手續費、證交稅與買賣損益試算機
+      </h1>
+      <p class="mt-1.5 text-xs sm:text-sm text-slate-600 tabular-nums">
+        法定手續費 0.1425% × 折數 · 一般股 0.30% · 當沖 0.15%（至 2027 底）· 股票 ETF 0.10% · 債券 ETF 免稅 0%
+      </p>
     </div>
   </header>
 
-  <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-6">
 
     <!-- AdSense Slot 1 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（標題下方 Leaderboard 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
 
-    <!-- 主要工具區 -->
-    <section aria-label="台股手續費與損益試算工具" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-      <div class="border-b border-slate-200 bg-slate-50/70 px-3 sm:px-6">
-        <div role="tablist" aria-label="台股損益試算分頁" class="tablist-scroll flex items-center gap-1 sm:gap-2 -mb-px">
-          <button type="button" role="tab" id="tab-btn-trade" data-tab="trade" aria-selected="true" tabindex="0" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            1. 買賣手續費與損益試算
+    <section aria-label="台股手續費與損益試算工具" class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+      <div class="border-b border-slate-200 px-3 sm:px-6">
+        <div role="tablist" aria-label="台股損益試算分頁" class="tablist-scroll flex items-center gap-5 sm:gap-6 -mb-px">
+          <button type="button" role="tab" id="tab-btn-trade" data-tab="trade" aria-selected="true" tabindex="0" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            買賣手續費與損益
           </button>
-          <button type="button" role="tab" id="tab-btn-ladder" data-tab="ladder" aria-selected="false" tabindex="-1" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            2. ±10% 漲跌停損益階梯表
+          <button type="button" role="tab" id="tab-btn-ladder" data-tab="ladder" aria-selected="false" tabindex="-1" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            ±10% 漲跌停階梯表
           </button>
-          <button type="button" role="tab" id="tab-btn-discount" data-tab="discount" aria-selected="false" tabindex="-1" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            3. 券商折數成本速查表
+          <button type="button" role="tab" id="tab-btn-discount" data-tab="discount" aria-selected="false" tabindex="-1" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            券商折數速查表
           </button>
         </div>
       </div>
 
-      <!-- TAB 1：買賣損益試算 -->
+      <!-- TAB 1 -->
       <div role="tabpanel" id="panel-trade" aria-labelledby="tab-btn-trade">
-        <div class="p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+        <div class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
           <form id="stock-form" class="lg:col-span-5 space-y-5" aria-labelledby="stock-input-heading">
-            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-              <h2 id="stock-input-heading" class="text-base font-bold text-slate-900">交易條件設定</h2>
-              <button type="button" id="btn-reset-stock" class="text-xs font-medium text-slate-500 hover:text-slate-800 underline underline-offset-2">重設預設值</button>
+            <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+              <h2 id="stock-input-heading" class="text-sm font-bold text-slate-900">交易條件</h2>
+              <button type="button" id="btn-reset-stock" class="text-xs text-slate-500 hover:text-slate-900 underline underline-offset-2 cursor-pointer">重設</button>
             </div>
 
-            <!-- 交易類型（決定證交稅率） -->
             <fieldset>
-              <legend class="block text-sm font-semibold text-slate-800 mb-1.5">標的與交易類型（賣出證交稅率）</legend>
+              <legend class="block text-sm font-medium text-slate-800 mb-1.5">標的與證交稅率</legend>
               <div class="grid grid-cols-2 gap-2">
-                <label class="flex flex-col items-center justify-center min-h-[48px] px-2.5 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                <label class="flex flex-col items-center justify-center min-h-[46px] px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition text-center">
                   <input type="radio" name="trade_type" value="stock" checked class="sr-only">
-                  <span class="text-xs sm:text-sm font-bold">一般股票</span>
-                  <span class="text-[11px] opacity-75">證交稅 0.30%</span>
+                  <span class="text-xs sm:text-sm font-semibold">一般股票</span>
+                  <span class="text-[11px] opacity-70">證交稅 0.30%</span>
                 </label>
-                <label class="flex flex-col items-center justify-center min-h-[48px] px-2.5 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                <label class="flex flex-col items-center justify-center min-h-[46px] px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition text-center">
                   <input type="radio" name="trade_type" value="daytrade" class="sr-only">
-                  <span class="text-xs sm:text-sm font-bold">現股當沖</span>
-                  <span class="text-[11px] opacity-75">證交稅 0.15%</span>
+                  <span class="text-xs sm:text-sm font-semibold">現股當沖</span>
+                  <span class="text-[11px] opacity-70">證交稅 0.15%</span>
                 </label>
-                <label class="flex flex-col items-center justify-center min-h-[48px] px-2.5 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                <label class="flex flex-col items-center justify-center min-h-[46px] px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition text-center">
                   <input type="radio" name="trade_type" value="etf" class="sr-only">
-                  <span class="text-xs sm:text-sm font-bold">股票型 ETF</span>
-                  <span class="text-[11px] opacity-75">證交稅 0.10%</span>
+                  <span class="text-xs sm:text-sm font-semibold">股票型 ETF</span>
+                  <span class="text-[11px] opacity-70">證交稅 0.10%</span>
                 </label>
-                <label class="flex flex-col items-center justify-center min-h-[48px] px-2.5 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                <label class="flex flex-col items-center justify-center min-h-[46px] px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition text-center">
                   <input type="radio" name="trade_type" value="bond_etf" class="sr-only">
-                  <span class="text-xs sm:text-sm font-bold">債券型 ETF</span>
-                  <span class="text-[11px] opacity-75">免稅 0%</span>
+                  <span class="text-xs sm:text-sm font-semibold">債券型 ETF</span>
+                  <span class="text-[11px] opacity-70">免稅 0%</span>
                 </label>
               </div>
             </fieldset>
 
-            <!-- 整股 / 零股切換與數量 -->
             <div class="grid grid-cols-12 gap-2.5">
               <div class="col-span-5">
-                <label for="select-unit" class="block text-xs font-semibold text-slate-700 mb-1.5">交易單位</label>
-                <select id="select-unit" class="w-full min-h-[46px] px-3 py-2 text-sm font-semibold text-slate-900 bg-white border border-slate-300 rounded-xl">
+                <label for="select-unit" class="block text-xs font-medium text-slate-700 mb-1.5">單位</label>
+                <select id="select-unit" class="w-full min-h-[44px] px-3 py-2 text-sm text-slate-900 bg-white border border-slate-300 rounded-lg">
                   <option value="lot" selected>整股（張）</option>
                   <option value="share">零股（股）</option>
                 </select>
               </div>
               <div class="col-span-7">
                 <div class="flex justify-between mb-1.5">
-                  <label for="input-qty" class="text-xs font-semibold text-slate-700">成交數量</label>
-                  <span id="label-shares-total" class="text-[11px] font-semibold text-slate-500 tabular-nums">1,000 股</span>
+                  <label for="input-qty" class="text-xs font-medium text-slate-700">成交數量</label>
+                  <span id="label-shares-total" class="text-[11px] text-slate-500 tabular-nums">1,000 股</span>
                 </div>
                 <div class="relative">
-                  <input type="text" inputmode="numeric" id="input-qty" value="1" autocomplete="off" class="w-full min-h-[46px] pl-3.5 pr-10 py-2 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-xl">
-                  <span id="qty-unit-suffix" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">張</span>
+                  <input type="text" inputmode="numeric" id="input-qty" value="1" autocomplete="off" class="w-full min-h-[44px] pl-3.5 pr-9 py-2 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-lg">
+                  <span id="qty-unit-suffix" class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-sm text-slate-400">張</span>
                 </div>
               </div>
             </div>
 
-            <!-- 買進價格 & 賣出價格 -->
             <div class="grid grid-cols-2 gap-3">
               <div>
-                <label for="input-buy-price" class="block text-sm font-semibold text-slate-800 mb-1.5">買進價格（元）</label>
-                <input type="number" inputmode="decimal" id="input-buy-price" value="100" min="0" step="0.01" class="w-full min-h-[48px] px-3.5 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-xl focus:border-[#059669]">
+                <label for="input-buy-price" class="block text-sm font-medium text-slate-800 mb-1.5">買進價（元）</label>
+                <input type="number" inputmode="decimal" id="input-buy-price" value="100" min="0" step="0.01" class="w-full min-h-[46px] px-3.5 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]">
               </div>
               <div>
-                <label for="input-sell-price" class="block text-sm font-semibold text-slate-800 mb-1.5">賣出價格（元）</label>
-                <input type="number" inputmode="decimal" id="input-sell-price" value="105" min="0" step="0.01" class="w-full min-h-[48px] px-3.5 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-xl focus:border-[#059669]">
+                <label for="input-sell-price" class="block text-sm font-medium text-slate-800 mb-1.5">賣出價（元）</label>
+                <input type="number" inputmode="decimal" id="input-sell-price" value="105" min="0" step="0.01" class="w-full min-h-[46px] px-3.5 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]">
               </div>
             </div>
 
-            <!-- 賣出價漲跌幅快捷調整 -->
             <div>
-              <div class="text-xs font-semibold text-slate-500 mb-1.5">快速設定賣出價（依買進價漲跌幅）</div>
+              <div class="text-xs text-slate-500 mb-1.5">依買進價快速試算賣出價</div>
               <div class="flex flex-wrap gap-1.5" role="group" aria-label="賣出價漲跌幅快捷按鈕">
-                <button type="button" data-pct-shift="-5" class="shift-pct-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">-5%</button>
-                <button type="button" data-pct-shift="0" class="shift-pct-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">平盤 0%</button>
-                <button type="button" data-pct-shift="3" class="shift-pct-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">+3%</button>
-                <button type="button" data-pct-shift="5" class="shift-pct-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">+5%</button>
-                <button type="button" data-pct-shift="10" class="shift-pct-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">+10% 漲停</button>
+                <button type="button" data-pct-shift="-5" class="shift-pct-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">-5%</button>
+                <button type="button" data-pct-shift="0" class="shift-pct-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">平盤</button>
+                <button type="button" data-pct-shift="3" class="shift-pct-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">+3%</button>
+                <button type="button" data-pct-shift="5" class="shift-pct-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">+5%</button>
+                <button type="button" data-pct-shift="10" class="shift-pct-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">+10% 漲停</button>
               </div>
             </div>
 
-            <!-- 券商手續費折數 + 低消 -->
-            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 space-y-3">
+            <div class="bg-slate-50 border border-slate-200 rounded-lg p-3.5 space-y-3">
               <div class="grid grid-cols-2 gap-3">
                 <div>
-                  <label for="input-discount" class="block text-xs font-semibold text-slate-700 mb-1">手續費折數（折）</label>
+                  <label for="input-discount" class="block text-xs font-medium text-slate-700 mb-1">手續費折數</label>
                   <div class="relative">
-                    <input type="number" inputmode="decimal" id="input-discount" value="2.8" min="0" max="10" step="0.1" class="w-full min-h-[42px] pl-3 pr-8 py-1.5 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-lg">
-                    <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">折</span>
+                    <input type="number" inputmode="decimal" id="input-discount" value="2.8" min="0" max="10" step="0.1" class="w-full min-h-[40px] pl-3 pr-8 py-1.5 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-md">
+                    <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2.5 text-xs text-slate-400">折</span>
                   </div>
                 </div>
                 <div>
-                  <label for="input-min-fee" class="block text-xs font-semibold text-slate-700 mb-1">單筆最低手續費</label>
+                  <label for="input-min-fee" class="block text-xs font-medium text-slate-700 mb-1">單筆最低手續費</label>
                   <div class="relative">
-                    <input type="number" inputmode="numeric" id="input-min-fee" value="20" min="0" step="1" class="w-full min-h-[42px] pl-3 pr-8 py-1.5 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-lg">
-                    <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">元</span>
+                    <input type="number" inputmode="numeric" id="input-min-fee" value="20" min="0" step="1" class="w-full min-h-[40px] pl-3 pr-8 py-1.5 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-md">
+                    <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2.5 text-xs text-slate-400">元</span>
                   </div>
                 </div>
               </div>
-              <div class="flex flex-wrap gap-1.5" role="group" aria-label="常見券商折數快速選擇">
-                <button type="button" data-preset-disc="1.8" class="preset-disc-btn min-h-[32px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">1.8 折</button>
-                <button type="button" data-preset-disc="2.8" class="preset-disc-btn min-h-[32px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">2.8 折</button>
-                <button type="button" data-preset-disc="3.8" class="preset-disc-btn min-h-[32px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">3.8 折</button>
-                <button type="button" data-preset-disc="6" class="preset-disc-btn min-h-[32px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">6 折</button>
-                <button type="button" data-preset-disc="10" class="preset-disc-btn min-h-[32px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100">無折 (10折)</button>
+              <div class="flex flex-wrap gap-1.5" role="group" aria-label="常見券商折數">
+                <button type="button" data-preset-disc="1.8" class="preset-disc-btn min-h-[30px] px-2.5 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">1.8 折</button>
+                <button type="button" data-preset-disc="2.8" class="preset-disc-btn min-h-[30px] px-2.5 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">2.8 折</button>
+                <button type="button" data-preset-disc="3.8" class="preset-disc-btn min-h-[30px] px-2.5 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">3.8 折</button>
+                <button type="button" data-preset-disc="6" class="preset-disc-btn min-h-[30px] px-2.5 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">6 折</button>
+                <button type="button" data-preset-disc="10" class="preset-disc-btn min-h-[30px] px-2.5 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">無折</button>
               </div>
             </div>
           </form>
 
-          <!-- 右側即時輸出區 -->
+          <!-- 右側結果 -->
           <div class="lg:col-span-7 space-y-5">
-            <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white p-5 sm:p-6 shadow-md">
-              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-700/80">
-                <div>
-                  <span class="text-xs font-medium text-slate-400">買賣損益與交割試算結果</span>
-                  <div class="text-xs text-slate-300 mt-0.5 tabular-nums">
-                    交易成本合計：<strong id="stk-res-total-cost" class="text-amber-300">395 元</strong>（佔買進額 <span id="stk-res-cost-pct">0.40%</span>）
-                  </div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-slate-200">
+                <div class="text-xs text-slate-600 tabular-nums">
+                  來回總成本 <strong id="stk-res-total-cost" class="text-slate-900">395 元</strong>（佔買進額 <span id="stk-res-cost-pct">0.40%</span>）
                 </div>
-                <button type="button" id="btn-copy-stock" class="inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition cursor-pointer">
-                  <span aria-hidden="true">📋</span>
-                  <span id="copy-stock-text">一鍵複製試算明細</span>
+                <button type="button" id="btn-copy-stock" class="inline-flex items-center gap-1.5 min-h-[34px] px-3 py-1 rounded-md bg-white hover:bg-slate-100 border border-slate-300 text-xs font-medium text-slate-700 cursor-pointer">
+                  <svg class="w-3.5 h-3.5 text-slate-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 018.5 2h3.879a1.5 1.5 0 011.06.44l3.122 3.12A1.5 1.5 0 0117 6.622V12.5a1.5 1.5 0 01-1.5 1.5h-1v-3.379a3 3 0 00-.879-2.121L10.5 5.379A3 3 0 008.379 4.5H7v-1z"/><path d="M4.5 6A1.5 1.5 0 003 7.5v9A1.5 1.5 0 004.5 18h7a1.5 1.5 0 001.5-1.5v-5.879a1.5 1.5 0 00-.44-1.06L9.44 6.439A1.5 1.5 0 008.378 6H4.5z"/></svg>
+                  <span id="copy-stock-text">複製試算明細</span>
                 </button>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4">
                 <div>
-                  <div class="text-xs font-medium text-slate-300">實際淨損益（扣除手續費與證交稅）</div>
+                  <div class="text-xs font-medium text-slate-500">實際淨損益（已扣手續費與證交稅）</div>
                   <div class="mt-1 flex items-baseline gap-1.5">
-                    <span class="text-sm font-semibold text-slate-300">NT$</span>
-                    <output id="stk-res-profit" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-emerald-400 tabular-nums">+4,605</output>
+                    <span class="text-sm font-medium text-slate-500">NT$</span>
+                    <output id="stk-res-profit" class="text-3xl sm:text-4xl font-bold tracking-tight text-[#059669] tabular-nums">+4,605</output>
                   </div>
-                  <div class="mt-1.5 text-xs text-slate-300 tabular-nums">
-                    實際報酬率：<strong id="stk-res-roi" class="text-emerald-300">+4.60%</strong>
+                  <div class="mt-1 text-xs text-slate-500 tabular-nums">
+                    報酬率 <strong id="stk-res-roi" class="text-[#059669]">+4.60%</strong>
                   </div>
                 </div>
-                <div class="sm:border-l sm:border-slate-700/80 sm:pl-5 pt-4 sm:pt-0 border-t sm:border-t-0 border-slate-700/80">
-                  <div class="text-xs font-medium text-slate-300">損益兩平保本賣出價</div>
+                <div class="sm:border-l sm:border-slate-200 sm:pl-5 pt-4 sm:pt-0 border-t sm:border-t-0 border-slate-200">
+                  <div class="text-xs font-medium text-slate-500">損益兩平保本賣出價</div>
                   <div class="mt-1 flex items-baseline gap-1.5">
-                    <span class="text-sm font-semibold text-white/80">NT$</span>
-                    <output id="stk-res-breakeven" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white tabular-nums">100.38</output>
+                    <span class="text-sm font-medium text-slate-500">NT$</span>
+                    <output id="stk-res-breakeven" class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 tabular-nums">100.38</output>
                   </div>
-                  <div id="stk-res-next-tick" class="mt-1.5 text-xs text-slate-300 tabular-nums leading-relaxed">
-                    下一個台股淨獲利檔位：100.5 元（起賺）
-                  </div>
+                  <div id="stk-res-next-tick" class="mt-1 text-xs text-slate-500 tabular-nums">下一個台股起賺檔位：100.5 元</div>
                 </div>
               </div>
             </div>
 
-            <!-- 買進 vs 賣出明細雙卡 -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
-                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
-                  <h3 class="text-sm font-bold text-slate-900">買進交割明細（T+2 扣款）</h3>
-                  <span class="text-[11px] font-medium text-slate-500">買方</span>
+                <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <h3 class="text-sm font-bold text-slate-900">買進交割明細（T+2）</h3>
+                  <span class="text-xs text-slate-500">買方</span>
                 </div>
                 <dl class="divide-y divide-slate-100 text-sm px-4 tabular-nums">
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">買進成交價金</dt><dd id="dt-buy-amt" class="font-semibold">100,000 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">買進手續費（<span id="dt-buy-disc-lbl">2.8 折</span>）</dt><dd id="dt-buy-fee" class="font-semibold text-amber-700">+39 元</dd></div>
-                  <div class="py-3 flex justify-between bg-slate-50 -mx-4 px-4"><dt class="font-bold text-slate-900">買進實際總支出</dt><dd id="dt-buy-total" class="font-extrabold text-slate-900 text-base">100,039 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">買進成交價金</dt><dd id="dt-buy-amt" class="font-medium">100,000 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">買進手續費（<span id="dt-buy-disc-lbl">2.8 折</span>）</dt><dd id="dt-buy-fee" class="font-medium text-slate-800">+39 元</dd></div>
+                  <div class="py-3 flex justify-between bg-slate-50 -mx-4 px-4"><dt class="font-bold text-slate-900">買進實際總支出</dt><dd id="dt-buy-total" class="font-bold text-slate-900">100,039 元</dd></div>
                 </dl>
               </div>
 
               <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
-                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
-                  <h3 class="text-sm font-bold text-slate-900">賣出交割明細（T+2 入帳）</h3>
-                  <span id="dt-tax-rate-badge" class="text-[11px] font-semibold text-slate-600">證交稅 0.30%</span>
+                <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <h3 class="text-sm font-bold text-slate-900">賣出交割明細（T+2）</h3>
+                  <span id="dt-tax-rate-badge" class="text-xs text-slate-500">一般股票 (0.30%)</span>
                 </div>
                 <dl class="divide-y divide-slate-100 text-sm px-4 tabular-nums">
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">賣出成交價金</dt><dd id="dt-sell-amt" class="font-semibold">105,000 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">賣出手續費</dt><dd id="dt-sell-fee" class="font-semibold text-amber-700">-41 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">證券交易稅</dt><dd id="dt-sell-tax" class="font-semibold text-amber-700">-315 元</dd></div>
-                  <div class="py-3 flex justify-between bg-emerald-50/60 -mx-4 px-4"><dt class="font-bold text-slate-900">賣出實際入帳淨額</dt><dd id="dt-sell-net" class="font-extrabold text-[#059669] text-base">104,644 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">賣出成交價金</dt><dd id="dt-sell-amt" class="font-medium">105,000 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">賣出手續費</dt><dd id="dt-sell-fee" class="font-medium text-slate-800">-41 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">證券交易稅</dt><dd id="dt-sell-tax" class="font-medium text-slate-800">-315 元</dd></div>
+                  <div class="py-3 flex justify-between bg-emerald-50/50 -mx-4 px-4"><dt class="font-bold text-slate-900">賣出實際入帳</dt><dd id="dt-sell-net" class="font-bold text-[#059669]">104,644 元</dd></div>
                 </dl>
               </div>
             </div>
 
-            <!-- 折數省錢提示列 -->
-            <div id="stk-savings-banner" class="rounded-xl bg-blue-50/70 border border-blue-200/80 px-4 py-3 text-xs sm:text-sm text-slate-700 tabular-nums"></div>
+            <div id="stk-savings-banner" class="rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-600 tabular-nums"></div>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2：±10% 漲跌停損益階梯表 -->
+      <!-- TAB 2 -->
       <div role="tabpanel" id="panel-ladder" aria-labelledby="tab-btn-ladder" hidden>
-        <div class="p-4 sm:p-6 lg:p-8 space-y-4">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <h2 id="ladder-caption" class="text-lg font-bold text-slate-900">以買進價為基準之 ±10% 漲跌停損益階梯表</h2>
-              <p id="ladder-subtitle" class="mt-1 text-xs sm:text-sm text-slate-600 tabular-nums">同步套用 Tab 1 之買進價、數量、證交稅率與手續費折數。</p>
-            </div>
+        <div class="p-4 sm:p-6 space-y-4">
+          <div>
+            <h2 id="ladder-caption" class="text-base font-bold text-slate-900">買進價 ±10% 漲跌停損益階梯表</h2>
+            <p id="ladder-subtitle" class="mt-1 text-xs text-slate-500 tabular-nums">同步套用前頁之買進價、數量、證交稅率與手續費折數。</p>
           </div>
-          <div tabindex="0" role="region" aria-labelledby="ladder-caption" class="quick-table-wrapper rounded-xl border border-slate-200 bg-white">
+          <div tabindex="0" role="region" aria-labelledby="ladder-caption" class="quick-table-wrapper rounded-lg border border-slate-200 bg-white">
             <table class="responsive-data-table w-full text-left border-collapse">
-              <caption class="sr-only">台股從跌停 -10% 到漲停 +10% 之各價位淨損益與報酬率模擬表</caption>
-              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-600">
+              <caption class="sr-only">台股從跌停 -10% 到漲停 +10% 之各價位淨損益與報酬率表</caption>
+              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-600">
                 <tr>
                   <th scope="col" class="py-3 px-4">漲跌幅</th>
-                  <th scope="col" class="py-3 px-4 text-right">目標賣出價</th>
-                  <th scope="col" class="py-3 px-4 text-right">來回交易總成本</th>
-                  <th scope="col" class="py-3 px-4 text-right">實際淨損益</th>
-                  <th scope="col" class="py-3 px-4 text-right">實質報酬率</th>
+                  <th scope="col" class="py-3 px-4 text-right">賣出價</th>
+                  <th scope="col" class="py-3 px-4 text-right">來回成本</th>
+                  <th scope="col" class="py-3 px-4 text-right">淨損益</th>
+                  <th scope="col" class="py-3 px-4 text-right">報酬率</th>
                 </tr>
               </thead>
               <tbody id="ladder-tbody" class="divide-y divide-slate-100 text-sm tabular-nums"></tbody>
@@ -477,24 +414,24 @@
         </div>
       </div>
 
-      <!-- TAB 3：券商折數成本速查表 -->
+      <!-- TAB 3 -->
       <div role="tabpanel" id="panel-discount" aria-labelledby="tab-btn-discount" hidden>
-        <div class="p-4 sm:p-6 lg:p-8 space-y-4">
+        <div class="p-4 sm:p-6 space-y-4">
           <div>
-            <h2 id="discount-caption" class="text-lg font-bold text-slate-900">常見成交金額 × 各券商折數「單趟手續費」速查表</h2>
-            <p class="mt-1 text-xs sm:text-sm text-slate-600">以整股單筆最低消費 20 元計算（零股 1 元低消則小額更能省下明顯手續費），點選「帶入微調」可立即回 Tab 1 模擬損益。</p>
+            <h2 id="discount-caption" class="text-base font-bold text-slate-900">常見成交金額 × 各券商折數單趟手續費對照表</h2>
+            <p class="mt-1 text-xs text-slate-500">以整股單筆低消 20 元計；點「帶入微調」可回前頁試算實際買賣損益。</p>
           </div>
-          <div tabindex="0" role="region" aria-labelledby="discount-caption" class="quick-table-wrapper rounded-xl border border-slate-200 bg-white">
+          <div tabindex="0" role="region" aria-labelledby="discount-caption" class="quick-table-wrapper rounded-lg border border-slate-200 bg-white">
             <table class="responsive-data-table w-full text-left border-collapse">
               <caption class="sr-only">不同成交金額在無折、6 折、2.8 折與 1.8 折下之台股單趟手續費比較表</caption>
-              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-600">
+              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-600">
                 <tr>
-                  <th scope="col" class="py-3.5 px-4">單趟成交金額</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">無折（10 折）</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">6 折</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">2.8 折</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">1.8 折（最省）</th>
-                  <th scope="col" class="py-3.5 px-4 text-center">操作</th>
+                  <th scope="col" class="py-3 px-4">單趟成交金額</th>
+                  <th scope="col" class="py-3 px-4 text-right">無折（10 折）</th>
+                  <th scope="col" class="py-3 px-4 text-right">6 折</th>
+                  <th scope="col" class="py-3 px-4 text-right">2.8 折</th>
+                  <th scope="col" class="py-3 px-4 text-right">1.8 折</th>
+                  <th scope="col" class="py-3 px-4 text-center">操作</th>
                 </tr>
               </thead>
               <tbody id="discount-tbody" class="divide-y divide-slate-100 text-sm tabular-nums"></tbody>
@@ -504,207 +441,147 @@
       </div>
     </section>
 
-    <!-- 高單價金融分潤導購卡片 -->
-    <section aria-labelledby="affiliate-stk-title" class="rounded-2xl bg-[#0F172A] text-white p-5 sm:p-7 shadow-sm border border-slate-800">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-        <div class="space-y-2 max-w-2xl">
-          <div class="inline-flex items-center gap-2 text-[11px] font-semibold tracking-wide text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 rounded-md px-2.5 py-0.5">
-            精選券商開戶・含合作推薦連結
-          </div>
-          <h2 id="affiliate-stk-title" class="text-lg sm:text-xl font-bold text-white leading-snug">
-            💡 手續費折數差一點，一年交易成本差好幾萬！2027 低折數台股券商總評比
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            還在用 6 折甚至無折扣下單嗎？挑選提供電子下單 1.8 折～2.8 折、零股最低 1 元與高利交割活存的數位券商，直接幫你的每筆交易降低保本門檻。
-          </p>
+    <!-- 金融比較延伸卡 -->
+    <section aria-labelledby="affiliate-stk-title" class="rounded-xl bg-white border border-slate-200 p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1 max-w-2xl">
+          <div class="text-xs text-slate-500">延伸整理 · 含合作推薦連結</div>
+          <h2 id="affiliate-stk-title" class="text-base font-bold text-slate-900">2027 低手續費券商折數與盤中零股低消比較</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">比較各家電子下單 1.8 折～2.8 折條件、月退與日退差異，以及零股最低 1 元券商名單。</p>
         </div>
-        <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 lg:w-72">
-          <a href="#affiliate-stock-1" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-bold shadow-sm transition text-center">
-            <span>2027 台股低手續費券商比較</span><span aria-hidden="true">→</span>
-          </a>
-          <a href="#affiliate-stock-2" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] text-sm font-bold transition text-center">
-            <span>盤中零股 1 元＆開戶禮懶人包</span><span aria-hidden="true">→</span>
-          </a>
+        <div class="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0 md:w-64">
+          <a href="#affiliate-stock-1" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition text-center">台股低折數券商比較</a>
+          <a href="#affiliate-stock-2" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-sm font-medium transition text-center">零股 1 元券商整理</a>
         </div>
       </div>
     </section>
 
     <!-- AdSense Slot 2 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[250px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-6 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[250px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（計算結果下方 Responsive Display 250px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
 
-    <!-- SEO FAQ 專區 -->
-    <section id="faq-section" aria-labelledby="faq-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
-        <div>
-          <h2 id="faq-heading" class="text-xl font-bold text-slate-900">台股手續費、證交稅與損益計算常見問題（FAQ）</h2>
-          <p class="mt-1 text-xs sm:text-sm text-slate-500">整理 2027 最新當沖降稅、債券 ETF 免稅、零股低消與保本價計算邏輯。</p>
-        </div>
-        <button type="button" id="btn-toggle-all-faq" aria-expanded="false" class="self-start sm:self-auto min-h-[38px] px-3.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 cursor-pointer shrink-0">全部展開</button>
+    <!-- FAQ -->
+    <section id="faq-section" aria-labelledby="faq-heading" class="bg-white rounded-xl border border-slate-200 p-5 sm:p-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 border-b border-slate-100">
+        <h2 id="faq-heading" class="text-lg font-bold text-slate-900">台股手續費與證交稅常見問題</h2>
+        <button type="button" id="btn-toggle-all-faq" aria-expanded="false" class="self-start sm:self-auto px-3 py-1 rounded-md border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-600 cursor-pointer shrink-0">全部展開</button>
       </div>
       <div class="divide-y divide-slate-200 mt-1">
         <details class="faq-item py-4" open>
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q1：台股買賣手續費怎麼算？最低消費 20 元與零股 1 元差在哪？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>台股買賣手續費怎麼算？最低消費 20 元與零股 1 元差在哪？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            台股法定券商手續費上限為成交金額的 <strong>0.1425%</strong>（買進與賣出各收一次），電子下單依各家券商給予 1.8 折至 6 折不等優惠，計算結果採小數無條件捨去。整股交易多數券商設有單筆最低手續費 <strong>20 元</strong>（俗稱低消），而盤中零股交易目前多數券商已提供最低 <strong>1 元</strong>優惠，小資族買零股能大幅降低交易成本比例。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">台股法定券商手續費上限為成交金額的 0.1425%（買進與賣出各收一次），電子下單依券商提供 1.8 折至 6 折不等優惠，計算採小數無條件捨去。整股交易通常設有單筆最低手續費 20 元，盤中零股則多數券商提供最低 1 元優惠。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q2：2027 年台股現股當沖證交稅還是減半 0.15% 嗎？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>2027 年台股現股當沖證交稅還是減半 0.15% 嗎？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            是的。依立法院三讀通過並經總統公布之《證券交易稅條例》修正案，現股當日沖銷（當沖）證券交易稅率減半為 <strong>0.15%（千分之 1.5）</strong>，相較一般現股賣出 0.3% 省下一半稅負，已確定延長實施至 <strong>2027 年（民國 116 年）12 月 31 日</strong>止。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">是的。依立法院三讀通過之《證券交易稅條例》修正案，現股當日沖銷（當沖）證交稅率減半為 0.15%（千分之 1.5），已延長實施至 2027 年（民國 116 年）12 月 31 日止。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q3：買賣股票型 ETF 與債券型 ETF 的證券交易稅率各是多少？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>買賣股票型 ETF 與債券型 ETF 的證券交易稅率各是多少？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            賣出股票型 ETF（例如 0050、0056、00878）之證券交易稅率為 <strong>0.1%（千分之 1）</strong>，僅為一般個股 0.3% 的三分之一；而上市櫃債券型 ETF（不含槓桿及反向型）享有停徵證券交易稅（<strong>0%</strong>）優惠，相關修法亦推動延長停徵並納入主動式債券 ETF，進出交易成本極低。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">賣出股票型 ETF 證交稅率為 0.1%（千分之 1），為一般個股 0.3% 的三分之一；上市櫃債券型 ETF（不含槓桿及反向型）則停徵證交稅（0%），相關修法亦推動延長停徵並納入主動式債券 ETF。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q4：台股要漲多少（損益兩平點）賣出才不會賠掉手續費與證交稅？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>台股要漲多少（損益兩平點）賣出才不會賠掉手續費與證交稅？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            以一般上市櫃股票、電子下單 2.8 折（手續費實質約 0.04%）計算，買進手續費約 0.04%、賣出手續費約 0.04%、賣出證交稅 0.3%，一買一賣總成本約 <strong>0.38%</strong>，因此股價大約需上漲 0.38% 以上（若為 6 折券商則約需 0.47%、無折扣約 0.59%）才會越過損益兩平點開始淨獲利。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">以一般上市櫃股票、電子下單 2.8 折（手續費約 0.04%）計算，買進手續費約 0.04%、賣出手續費約 0.04%、賣出證交稅 0.3%，一買一賣總成本約 0.38%，股價約需上漲 0.38% 以上（6 折約 0.47%、無折約 0.59%）才會越過損益兩平點。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q5：券商手續費折讓「日退」與「月退」對交割扣款有什麼影響？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>券商手續費折讓「日退」與「月退」對交割扣款有什麼影響？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            部分券商採「日退／折讓直接扣抵」，交割時即按折數後的手續費扣款；另一部分傳統券商採「月退」，交易當下先收全額 0.1425% 手續費，於次月指定日期再將折讓金額退回交割戶。無論日退或月退，最終實質交易成本皆相同，但採月退者須留意 T+2 交割帳戶內應保留足額交割款。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">日退或直接折讓的券商於交割時即按折扣後金額扣款；月退券商則於交易當下先收全額 0.1425%，次月再將折讓款退回交割戶。最終實質成本相同，但月退券商 T+2 交割帳戶內須先預留足額款項。</div>
         </details>
       </div>
     </section>
 
-    <!-- 站內延伸工具互相導流 -->
-    <section aria-labelledby="related-tools-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
-      <div class="flex items-center justify-between gap-2 mb-4">
-        <h2 id="related-tools-heading" class="text-base sm:text-lg font-bold text-slate-900">站內延伸理財試算工具</h2>
-        <a href="../" class="text-xs font-semibold text-[#059669] hover:text-emerald-800 whitespace-nowrap">查看全部工具 →</a>
+    <!-- 站內延伸連結 -->
+    <section aria-labelledby="related-tools-heading" class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="flex items-center justify-between gap-2 mb-3.5">
+        <h2 id="related-tools-heading" class="text-sm font-bold text-slate-900">其他試算工具</h2>
+        <a href="../" class="text-xs font-medium text-slate-500 hover:text-slate-900">工具總覽</a>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <a href="../etf-dividend/" class="group block rounded-xl border border-slate-200 hover:border-[#059669] bg-slate-50/70 hover:bg-emerald-50/40 p-4 transition">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-bold text-[#059669]">配息領息試算</span>
-            <span class="text-xs font-semibold text-slate-400 group-hover:text-[#059669] transition">前往試算 →</span>
-          </div>
-          <div class="mt-1.5 text-base font-bold text-slate-900 group-hover:text-[#059669] transition">ETF 配息與二代健保試算</div>
-          <p class="mt-1 text-xs text-slate-600 leading-relaxed">拆解 54C 股利所得、收益平準金與資本利得，反推單次領息最多能存幾張免扣 2.11% 二代健保補充保費。</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <a href="../etf-dividend/" class="block rounded-lg border border-slate-200 hover:border-slate-400 p-4 transition">
+          <div class="text-sm font-bold text-slate-900">ETF 配息與二代健保試算</div>
+          <p class="mt-1 text-xs text-slate-600 leading-relaxed">拆解 54C 股利所得、收益平準金與資本利得，反推單筆領息免扣 2.11% 補充保費的最大持有張數。</p>
         </a>
-        <a href="../salary/" class="group block rounded-xl border border-slate-200 hover:border-[#059669] bg-slate-50/70 hover:bg-emerald-50/40 p-4 transition">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-bold text-[#059669]">本業收入試算</span>
-            <span class="text-xs font-semibold text-slate-400 group-hover:text-[#059669] transition">前往試算 →</span>
-          </div>
-          <div class="mt-1.5 text-base font-bold text-slate-900 group-hover:text-[#059669] transition">2027 台灣薪資、勞健保與年終計算機</div>
-          <p class="mt-1 text-xs text-slate-600 leading-relaxed">整合 2027 最低工資 30,900 元與勞保 13% 新制，試算每月實領淨額、雇主隱藏總成本與年終獎金扣繳門檻。</p>
+        <a href="../salary/" class="block rounded-lg border border-slate-200 hover:border-slate-400 p-4 transition">
+          <div class="text-sm font-bold text-slate-900">2027 台灣薪資、勞健保與年終計算機</div>
+          <p class="mt-1 text-xs text-slate-600 leading-relaxed">依 116 年最低工資 30,900 元與勞保 13% 新制，試算每月實領、雇主成本與年終獎金扣繳門檻。</p>
         </a>
       </div>
     </section>
 
     <!-- AdSense Slot 3 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（頁尾上方 Banner 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
   </main>
 
-  <footer class="mt-8 bg-[#0F172A] text-slate-300 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <div class="text-sm font-bold text-white">MoneyCalc 台灣理財試算｜台股手續費與損益計算機</div>
-          <p class="text-xs text-slate-400">依臺灣證券交易所交易費率與證券交易稅條例製作，僅供投資交易成本試算參考。</p>
+  <footer class="mt-8 bg-white border-t border-slate-200 text-slate-600">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="text-xs text-slate-500">
+          <span class="font-semibold text-slate-800">MoneyCalc 台灣理財試算</span>
+          <span class="mx-2 text-slate-300">|</span>
+          <span>依臺灣證券交易所費率與證交稅條例製作，僅供交易試算參考。</span>
         </div>
-        <nav aria-label="網站法規與政策資訊" class="flex flex-wrap items-center gap-2 sm:gap-3">
-          <button type="button" data-open-modal="modal-about" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">關於本站</button>
-          <button type="button" data-open-modal="modal-privacy" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">隱私權政策</button>
-          <button type="button" data-open-modal="modal-disclaimer" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">免責聲明</button>
+        <nav aria-label="網站政策" class="flex flex-wrap items-center gap-4 text-xs font-medium">
+          <button type="button" data-open-modal="modal-about" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">關於本站</button>
+          <button type="button" data-open-modal="modal-privacy" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">隱私權政策</button>
+          <button type="button" data-open-modal="modal-disclaimer" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">免責聲明</button>
         </nav>
       </div>
-      <div class="mt-6 pt-5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-500">
-        <span>&copy; 2026–2027 MoneyCalc 台灣理財試算. All rights reserved.</span>
-        <div class="flex flex-wrap gap-3">
-          <a href="../" class="hover:text-slate-300">工具總覽</a>
-          <a href="../salary/" class="hover:text-slate-300">薪資勞健保計算機</a>
-          <a href="../etf-dividend/" class="hover:text-slate-300">ETF 配息二代健保</a>
-          <a href="./" class="hover:text-slate-300">台股手續費損益</a>
+      <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
+        <span>&copy; 2026–2027 MoneyCalc</span>
+        <div class="flex flex-wrap gap-4">
+          <a href="../" class="hover:text-slate-700">工具總覽</a>
+          <a href="../salary/" class="hover:text-slate-700">薪資勞健保</a>
+          <a href="../etf-dividend/" class="hover:text-slate-700">ETF 配息健保</a>
+          <a href="./" class="hover:text-slate-700">台股手續費</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- 合規彈窗 -->
   <dialog id="modal-about" closedby="any" aria-labelledby="modal-about-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-about-title" class="text-lg font-bold text-slate-900">關於本站</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p><strong>MoneyCalc 台灣理財試算</strong>提供完全免費、免註冊的純前端台灣金融計算工具（涵蓋薪資勞健保、ETF 配息二代健保與台股交易成本損益試算），所有輸入數據僅在您本機瀏覽器內即時計算，絕不上傳伺服器。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-about-title" class="text-base font-bold text-slate-900">關於本站</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>MoneyCalc 提供免費、免註冊的純前端台灣財稅試算工具，所有金額僅在您的瀏覽器本地即時計算，絕不上傳伺服器。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form></div>
   </dialog>
-
   <dialog id="modal-privacy" closedby="any" aria-labelledby="modal-privacy-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-privacy-title" class="text-lg font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>您輸入之交易價格與數量僅於本地端運算，本站不會蒐集或儲存您的個人交易紀錄。</p>
-      <p>本站可能使用 Google AdSense 等第三方廣告服務並運用 Cookie（含 DoubleClick DART Cookie）提供相關廣告；您可隨時前往 https://adssettings.google.com/ 管理個人化廣告設定。頁面按鈕可能含聯盟行銷連結，不影響使用者成本或計算中立性。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-privacy-title" class="text-base font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>您輸入的交易價格與數量僅於本地端運算，本站不會蒐集或回傳任何資料。本站可能使用 Google AdSense 放送廣告並使用 Cookie（含 DoubleClick DART Cookie），您可隨時至 https://adssettings.google.com/ 管理廣告偏好。頁面部分外部連結可能含合作分潤，不影響您的費用與計算結果。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form></div>
   </dialog>
-
   <dialog id="modal-disclaimer" closedby="any" aria-labelledby="modal-disclaimer-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-disclaimer-title" class="text-lg font-bold text-slate-900">免責聲明</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>本計算機之手續費、證交稅與損益試算結果僅供參考，不構成任何證券投資建議。實際交割款項、零股低消優惠、融資融券利息或手續費折讓方式，請一律以您開戶券商之正式對帳單及主管機關最新公告為準。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">我已了解</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-disclaimer-title" class="text-base font-bold text-slate-900">免責聲明</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>本計算機之手續費、證交稅與損益試算僅供參考，不構成任何證券投資建議。實際交割款項、低消優惠與手續費折讓方式，請一律以開戶券商正式對帳單為準。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">了解</button></form></div>
   </dialog>
 
-  <div id="copy-toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs sm:text-sm font-semibold shadow-lg border border-slate-700 opacity-0 translate-y-2 transition-all duration-200"></div>
+  <div id="copy-toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-lg bg-[#0F172A] text-white text-xs font-medium shadow-md opacity-0 translate-y-2 transition-all duration-200"></div>
 
   <script>
-    /**
-     * ============================================================================
-     * CONFIG_STOCK_2027：2027 台股手續費與證券交易稅核心參數
-     * ============================================================================
-     */
     const CONFIG_STOCK_2027 = {
-      baseFeeRate: 0.001425,         // 台股法定手續費上限 0.1425%
-      sharesPerLot: 1000,            // 整股 1 張 = 1,000 股
-      defaultMinFeeLot: 20,          // 整股預設最低手續費（元）
-      defaultMinFeeShare: 1,         // 零股預設最低手續費（元）
+      baseFeeRate: 0.001425,
+      sharesPerLot: 1000,
+      defaultMinFeeLot: 20,
+      defaultMinFeeShare: 1,
       taxRates: {
         stock:    { rate: 0.003,  label: '一般股票 (0.30%)',    isEtf: false },
         daytrade: { rate: 0.0015, label: '現股當沖 (0.15%)',    isEtf: false },
@@ -716,18 +593,9 @@
     };
 
     const fmt = (n) => Math.round(n).toLocaleString('zh-TW');
-    const parseIntSafe = (v) => {
-      const n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10);
-      return Number.isFinite(n) && n >= 0 ? n : 0;
-    };
-    const parseFloatSafe = (v) => {
-      const n = parseFloat(v);
-      return Number.isFinite(n) && n >= 0 ? n : 0;
-    };
+    const parseIntSafe = (v) => { const n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10); return Number.isFinite(n) && n >= 0 ? n : 0; };
+    const parseFloatSafe = (v) => { const n = parseFloat(v); return Number.isFinite(n) && n >= 0 ? n : 0; };
 
-    /**
-     * 取得台股法定升降單位（Tick Size）並進位至下一個合法賣出檔位
-     */
     function getTickSize(price, isEtf) {
       if (isEtf) return price < 50 ? 0.01 : 0.05;
       if (price < 10) return 0.01;
@@ -741,22 +609,19 @@
     function roundUpToTick(price, isEtf) {
       if (price <= 0) return 0;
       const tick = getTickSize(price, isEtf);
-      const rounded = Math.ceil((price - 1e-9) / tick) * tick;
-      return Number(rounded.toFixed(2));
+      return Number((Math.ceil((price - 1e-9) / tick) * tick).toFixed(2));
     }
 
     function calcFee(amount, discountFold, minFee) {
       if (amount <= 0) return 0;
       const factor = Math.min(10, Math.max(0, discountFold)) / 10;
-      const raw = Math.floor(amount * CONFIG_STOCK_2027.baseFeeRate * factor);
-      return Math.max(minFee, raw);
+      return Math.max(minFee, Math.floor(amount * CONFIG_STOCK_2027.baseFeeRate * factor));
     }
 
     function calculateTrade({ tradeType, shares, buyPrice, sellPrice, discountFold, minFee }) {
       const meta = CONFIG_STOCK_2027.taxRates[tradeType] || CONFIG_STOCK_2027.taxRates.stock;
       const buyAmount = Math.round(buyPrice * shares);
       const sellAmount = Math.round(sellPrice * shares);
-
       const buyFee = calcFee(buyAmount, discountFold, minFee);
       const sellFee = calcFee(sellAmount, discountFold, minFee);
       const sellTax = Math.floor(sellAmount * meta.rate);
@@ -768,101 +633,54 @@
       const roi = buyTotal > 0 ? (netProfit / buyTotal) * 100 : 0;
       const costPct = buyAmount > 0 ? (totalCost / buyAmount) * 100 : 0;
 
-      // 無折手續費基準（用於顯示折數省下多少）
       const fullFeeBoth = calcFee(buyAmount, 10, minFee) + calcFee(sellAmount, 10, minFee);
       const feeSaved = Math.max(0, fullFeeBoth - (buyFee + sellFee));
 
-      // 損益兩平保本價（考量化解最低手續費低消）
-      let breakevenPrice = 0;
-      let nextProfitTick = 0;
+      let breakevenPrice = 0, nextProfitTick = 0;
       if (shares > 0 && buyPrice > 0) {
         const effFeeRate = CONFIG_STOCK_2027.baseFeeRate * (Math.min(10, Math.max(0, discountFold)) / 10);
-        // 比例解
-        const denom = Math.max(0.0001, 1 - effFeeRate - meta.rate);
-        const byRatio = buyTotal / (shares * denom);
-        // 低消解（當賣出手續費觸發 minFee 時）
+        const byRatio = buyTotal / (shares * Math.max(0.0001, 1 - effFeeRate - meta.rate));
         const byMinFee = (buyTotal + minFee) / (shares * Math.max(0.0001, 1 - meta.rate));
         breakevenPrice = Math.max(byRatio, byMinFee);
         nextProfitTick = roundUpToTick(breakevenPrice, meta.isEtf);
-        // 驗證該檔位確實淨損益 >= 0，否則再往上跳一檔
         for (let i = 0; i < 3; i++) {
           const testAmt = Math.round(nextProfitTick * shares);
-          const testNet = testAmt - calcFee(testAmt, discountFold, minFee) - Math.floor(testAmt * meta.rate);
-          if (testNet >= buyTotal) break;
+          if (testAmt - calcFee(testAmt, discountFold, minFee) - Math.floor(testAmt * meta.rate) >= buyTotal) break;
           nextProfitTick = Number((nextProfitTick + getTickSize(nextProfitTick, meta.isEtf)).toFixed(2));
         }
       }
 
-      return {
-        meta, shares, buyPrice, sellPrice, discountFold, minFee,
-        buyAmount, sellAmount, buyFee, sellFee, sellTax,
-        buyTotal, sellNet, totalCost, netProfit, roi, costPct,
-        feeSaved, breakevenPrice, nextProfitTick
-      };
+      return { meta, shares, buyPrice, sellPrice, discountFold, minFee, buyAmount, sellAmount, buyFee, sellFee, sellTax, buyTotal, sellNet, totalCost, netProfit, roi, costPct, feeSaved, breakevenPrice, nextProfitTick };
     }
 
-    const state = {
-      tradeType: 'stock',
-      unit: 'lot',
-      qty: 1,
-      buyPrice: 100,
-      sellPrice: 105,
-      discountFold: 2.8,
-      minFee: 20,
-      lastResult: null
-    };
-
+    const state = { tradeType: 'stock', unit: 'lot', qty: 1, buyPrice: 100, sellPrice: 105, discountFold: 2.8, minFee: 20, lastResult: null };
     const $ = (id) => document.getElementById(id);
     const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
     const panels = { trade: $('panel-trade'), ladder: $('panel-ladder'), discount: $('panel-discount') };
 
     function switchTab(key, focusTab = false) {
-      tabs.forEach((btn) => {
-        const sel = btn.dataset.tab === key;
-        btn.setAttribute('aria-selected', String(sel));
-        btn.setAttribute('tabindex', sel ? '0' : '-1');
-        if (sel && focusTab) btn.focus();
-      });
+      tabs.forEach((btn) => { const sel = btn.dataset.tab === key; btn.setAttribute('aria-selected', String(sel)); btn.setAttribute('tabindex', sel ? '0' : '-1'); if (sel && focusTab) btn.focus(); });
       Object.entries(panels).forEach(([k, el]) => { el.hidden = k !== key; });
     }
 
     let toastTimer = null;
     function showToast(msg) {
-      const t = $('copy-toast');
-      t.textContent = msg;
-      t.classList.remove('opacity-0', 'translate-y-2');
-      t.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        t.classList.add('opacity-0', 'translate-y-2');
-        t.classList.remove('opacity-100', 'translate-y-0');
-      }, 2400);
+      const t = $('copy-toast'); t.textContent = msg; t.classList.remove('opacity-0', 'translate-y-2'); t.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.classList.add('opacity-0', 'translate-y-2'); t.classList.remove('opacity-100', 'translate-y-0'); }, 2200);
     }
 
     async function copyText(text, labelEl, defaultLabel) {
       try {
         if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
-        else {
-          const ta = document.createElement('textarea');
-          ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0';
-          document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
-        }
-        labelEl.textContent = '已複製明細！';
-        showToast('已複製台股損益試算明細，可直接貼至 LINE 或 Threads');
-        setTimeout(() => { labelEl.textContent = defaultLabel; }, 2000);
+        else { const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); }
+        labelEl.textContent = '已複製'; showToast('已複製試算明細');
+        setTimeout(() => { labelEl.textContent = defaultLabel; }, 1800);
       } catch { showToast('複製失敗，請確認剪貼簿權限'); }
     }
 
     function renderAll() {
       const shares = state.unit === 'lot' ? state.qty * CONFIG_STOCK_2027.sharesPerLot : state.qty;
-      const r = calculateTrade({
-        tradeType: state.tradeType,
-        shares,
-        buyPrice: state.buyPrice,
-        sellPrice: state.sellPrice,
-        discountFold: state.discountFold,
-        minFee: state.minFee
-      });
+      const r = calculateTrade({ tradeType: state.tradeType, shares, buyPrice: state.buyPrice, sellPrice: state.sellPrice, discountFold: state.discountFold, minFee: state.minFee });
       state.lastResult = r;
 
       $('qty-unit-suffix').textContent = state.unit === 'lot' ? '張' : '股';
@@ -870,29 +688,20 @@
 
       document.querySelectorAll('.preset-disc-btn').forEach((btn) => {
         const active = Math.abs(parseFloat(btn.dataset.presetDisc) - state.discountFold) < 0.01;
-        btn.classList.toggle('bg-[#0F172A]', active);
-        btn.classList.toggle('text-white', active);
-        btn.classList.toggle('border-[#0F172A]', active);
-        btn.classList.toggle('bg-white', !active);
-        btn.classList.toggle('text-slate-700', !active);
-        btn.classList.toggle('border-slate-200', !active);
+        btn.classList.toggle('bg-[#0F172A]', active); btn.classList.toggle('text-white', active); btn.classList.toggle('border-[#0F172A]', active);
+        btn.classList.toggle('bg-white', !active); btn.classList.toggle('text-slate-700', !active); btn.classList.toggle('border-slate-200', !active);
       });
 
       const sign = r.netProfit > 0 ? '+' : '';
       $('stk-res-profit').textContent = `${sign}${fmt(r.netProfit)}`;
-      $('stk-res-profit').className = r.netProfit >= 0
-        ? 'text-3xl sm:text-4xl font-extrabold tracking-tight text-emerald-400 tabular-nums'
-        : 'text-3xl sm:text-4xl font-extrabold tracking-tight text-rose-400 tabular-nums';
-
+      $('stk-res-profit').className = r.netProfit >= 0 ? 'text-3xl sm:text-4xl font-bold tracking-tight text-[#059669] tabular-nums' : 'text-3xl sm:text-4xl font-bold tracking-tight text-rose-700 tabular-nums';
       $('stk-res-roi').textContent = `${r.roi > 0 ? '+' : ''}${r.roi.toFixed(2)}%`;
-      $('stk-res-roi').className = r.netProfit >= 0 ? 'text-emerald-300 font-bold' : 'text-rose-300 font-bold';
+      $('stk-res-roi').className = r.netProfit >= 0 ? 'text-[#059669] font-semibold' : 'text-rose-700 font-semibold';
 
       $('stk-res-total-cost').textContent = `${fmt(r.totalCost)} 元`;
       $('stk-res-cost-pct').textContent = `${r.costPct.toFixed(2)}%`;
       $('stk-res-breakeven').textContent = r.breakevenPrice > 0 ? r.breakevenPrice.toFixed(2) : '0.00';
-      $('stk-res-next-tick').textContent = r.nextProfitTick > 0
-        ? `下一個台股淨獲利檔位：${r.nextProfitTick} 元（起賺）`
-        : '請輸入有效買進價格與數量';
+      $('stk-res-next-tick').textContent = r.nextProfitTick > 0 ? `下一個台股起賺檔位：${r.nextProfitTick} 元` : '請輸入買進價與數量';
 
       $('dt-buy-amt').textContent = `${fmt(r.buyAmount)} 元`;
       $('dt-buy-disc-lbl').textContent = state.discountFold >= 10 ? '無折' : `${state.discountFold} 折`;
@@ -905,28 +714,23 @@
       $('dt-sell-tax').textContent = r.sellTax > 0 ? `-${fmt(r.sellTax)} 元` : '0 元';
       $('dt-sell-net').textContent = `${fmt(r.sellNet)} 元`;
 
-      $('stk-savings-banner').innerHTML = r.feeSaved > 0
-        ? `<strong class="text-slate-900">折數省錢效益：</strong>使用 <strong>${state.discountFold} 折</strong>手續費，本筆一買一賣較原價省下 <strong class="text-[#059669]">NT$ ${fmt(r.feeSaved)}</strong>（全年操作 50 趟可省約 ${fmt(r.feeSaved * 50)} 元）。`
-        : `<strong class="text-slate-900">成本提醒：</strong>目前未套用手續費折扣（或已觸及最低消費 ${fmt(state.minFee)} 元），換用低折數電子券商可有效降低保本門檻。`;
+      $('stk-savings-banner').textContent = r.feeSaved > 0
+        ? `折數節省：以 ${state.discountFold} 折計算，這筆來回較原價少付 ${fmt(r.feeSaved)} 元手續費（若操作 50 趟約省 ${fmt(r.feeSaved * 50)} 元）。`
+        : `目前未套用手續費折扣或已達單筆低消 ${fmt(state.minFee)} 元。`;
 
-      // 同步渲染 Tab 2 ±10% 階梯表
-      $('ladder-subtitle').textContent = `買進價 ${state.buyPrice} 元 × ${fmt(shares)} 股｜${r.meta.label}｜手續費 ${state.discountFold} 折（低消 ${state.minFee} 元）`;
+      $('ladder-subtitle').textContent = `買進價 ${state.buyPrice} 元 × ${fmt(shares)} 股 · ${r.meta.label} · 手續費 ${state.discountFold} 折（低消 ${state.minFee} 元）`;
       $('ladder-tbody').innerHTML = CONFIG_STOCK_2027.ladderSteps.map((pct) => {
-        const targetRaw = state.buyPrice * (1 + pct / 100);
-        const targetPrice = state.buyPrice > 0 ? Number(targetRaw.toFixed(2)) : 0;
-        const sim = calculateTrade({
-          tradeType: state.tradeType, shares, buyPrice: state.buyPrice,
-          sellPrice: targetPrice, discountFold: state.discountFold, minFee: state.minFee
-        });
-        const profitCls = sim.netProfit > 0 ? 'text-[#059669] font-extrabold' : (sim.netProfit < 0 ? 'text-rose-600 font-bold' : 'text-slate-700 font-bold');
+        const targetPrice = state.buyPrice > 0 ? Number((state.buyPrice * (1 + pct / 100)).toFixed(2)) : 0;
+        const sim = calculateTrade({ tradeType: state.tradeType, shares, buyPrice: state.buyPrice, sellPrice: targetPrice, discountFold: state.discountFold, minFee: state.minFee });
+        const cls = sim.netProfit > 0 ? 'text-[#059669] font-semibold' : (sim.netProfit < 0 ? 'text-rose-700 font-medium' : 'text-slate-700 font-medium');
         const labelPct = pct > 0 ? `+${pct}%${pct === 10 ? '（漲停）' : ''}` : (pct < 0 ? `${pct}%${pct === -10 ? '（跌停）' : ''}` : '0%（平盤）');
         return `
-          <tr class="${pct === 0 ? 'bg-amber-50/50' : 'hover:bg-slate-50/80'} transition-colors">
-            <th scope="row" class="py-3 px-4 font-bold text-slate-900">${labelPct}</th>
-            <td data-label="目標賣出價" class="py-3 px-4 text-right font-semibold text-slate-800">${targetPrice.toFixed(2)} 元</td>
-            <td data-label="來回交易總成本" class="py-3 px-4 text-right text-amber-700">-${fmt(sim.totalCost)} 元</td>
-            <td data-label="實際淨損益" class="py-3 px-4 text-right ${profitCls}">${sim.netProfit > 0 ? '+' : ''}${fmt(sim.netProfit)} 元</td>
-            <td data-label="實質報酬率" class="py-3 px-4 text-right ${profitCls}">${sim.roi > 0 ? '+' : ''}${sim.roi.toFixed(2)}%</td>
+          <tr class="${pct === 0 ? 'bg-slate-50' : 'hover:bg-slate-50/60'}">
+            <th scope="row" class="py-2.5 px-4 font-medium text-slate-900">${labelPct}</th>
+            <td data-label="賣出價" class="py-2.5 px-4 text-right text-slate-800">${targetPrice.toFixed(2)} 元</td>
+            <td data-label="來回成本" class="py-2.5 px-4 text-right text-slate-600">-${fmt(sim.totalCost)} 元</td>
+            <td data-label="淨損益" class="py-2.5 px-4 text-right ${cls}">${sim.netProfit > 0 ? '+' : ''}${fmt(sim.netProfit)} 元</td>
+            <td data-label="報酬率" class="py-2.5 px-4 text-right ${cls}">${sim.roi > 0 ? '+' : ''}${sim.roi.toFixed(2)}%</td>
           </tr>
         `;
       }).join('');
@@ -934,20 +738,15 @@
 
     function renderDiscountRefTable() {
       $('discount-tbody').innerHTML = CONFIG_STOCK_2027.discountRefAmounts.map((amt) => {
-        const f10 = calcFee(amt, 10, 20);
-        const f6  = calcFee(amt, 6, 20);
-        const f28 = calcFee(amt, 2.8, 20);
-        const f18 = calcFee(amt, 1.8, 20);
+        const f10 = calcFee(amt, 10, 20), f6 = calcFee(amt, 6, 20), f28 = calcFee(amt, 2.8, 20), f18 = calcFee(amt, 1.8, 20);
         return `
-          <tr class="hover:bg-slate-50/80 transition-colors">
-            <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">NT$ ${fmt(amt)}</th>
-            <td data-label="無折（10 折）" class="py-3.5 px-4 text-right text-slate-600">${fmt(f10)} 元</td>
-            <td data-label="6 折" class="py-3.5 px-4 text-right text-slate-800 font-semibold">${fmt(f6)} 元</td>
-            <td data-label="2.8 折" class="py-3.5 px-4 text-right text-blue-700 font-bold">${fmt(f28)} 元</td>
-            <td data-label="1.8 折（最省）" class="py-3.5 px-4 text-right text-[#059669] font-extrabold">${fmt(f18)} 元<span class="block text-[11px] font-normal text-slate-500">單趟省 ${fmt(f10 - f18)}</span></td>
-            <td class="py-3.5 px-4 text-center">
-              <button type="button" data-apply-amt="${amt}" class="apply-amt-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
-            </td>
+          <tr class="hover:bg-slate-50/70">
+            <th scope="row" class="py-3 px-4 font-semibold text-slate-900">NT$ ${fmt(amt)}</th>
+            <td data-label="無折（10 折）" class="py-3 px-4 text-right text-slate-600">${fmt(f10)} 元</td>
+            <td data-label="6 折" class="py-3 px-4 text-right text-slate-800">${fmt(f6)} 元</td>
+            <td data-label="2.8 折" class="py-3 px-4 text-right font-semibold text-slate-900">${fmt(f28)} 元</td>
+            <td data-label="1.8 折" class="py-3 px-4 text-right font-bold text-[#059669]">${fmt(f18)} 元<span class="block text-[11px] font-normal text-slate-500">單趟省 ${fmt(f10 - f18)}</span></td>
+            <td class="py-3 px-4 text-center"><button type="button" data-apply-amt="${amt}" class="apply-amt-btn w-full sm:w-auto min-h-[34px] px-3 py-1 rounded-md border border-slate-300 bg-white hover:bg-[#0F172A] hover:text-white hover:border-[#0F172A] text-slate-700 text-xs font-medium transition cursor-pointer">帶入微調</button></td>
           </tr>
         `;
       }).join('');
@@ -964,17 +763,12 @@
         });
       });
 
-      document.querySelectorAll('input[name="trade_type"]').forEach((r) => {
-        r.addEventListener('change', (e) => { state.tradeType = e.target.value; renderAll(); });
-      });
-
+      document.querySelectorAll('input[name="trade_type"]').forEach((r) => r.addEventListener('change', (e) => { state.tradeType = e.target.value; renderAll(); }));
       $('select-unit').addEventListener('change', (e) => {
         state.unit = e.target.value;
         state.minFee = state.unit === 'share' ? CONFIG_STOCK_2027.defaultMinFeeShare : CONFIG_STOCK_2027.defaultMinFeeLot;
         state.qty = state.unit === 'share' ? 100 : 1;
-        $('input-min-fee').value = String(state.minFee);
-        $('input-qty').value = String(state.qty);
-        renderAll();
+        $('input-min-fee').value = String(state.minFee); $('input-qty').value = String(state.qty); renderAll();
       });
 
       $('input-qty').addEventListener('input', (e) => { state.qty = parseIntSafe(e.target.value); renderAll(); });
@@ -983,101 +777,59 @@
       $('input-discount').addEventListener('input', (e) => { state.discountFold = Math.min(10, parseFloatSafe(e.target.value)); renderAll(); });
       $('input-min-fee').addEventListener('input', (e) => { state.minFee = parseIntSafe(e.target.value); renderAll(); });
 
-      document.querySelectorAll('.shift-pct-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const pct = parseFloat(btn.dataset.pctShift);
-          const nextSell = Number((state.buyPrice * (1 + pct / 100)).toFixed(2));
-          state.sellPrice = nextSell;
-          $('input-sell-price').value = String(nextSell);
-          renderAll();
-        });
-      });
+      document.querySelectorAll('.shift-pct-btn').forEach((btn) => btn.addEventListener('click', () => {
+        const nextSell = Number((state.buyPrice * (1 + parseFloat(btn.dataset.pctShift) / 100)).toFixed(2));
+        state.sellPrice = nextSell; $('input-sell-price').value = String(nextSell); renderAll();
+      }));
 
-      document.querySelectorAll('.preset-disc-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.discountFold = parseFloat(btn.dataset.presetDisc);
-          $('input-discount').value = String(state.discountFold);
-          renderAll();
-        });
-      });
+      document.querySelectorAll('.preset-disc-btn').forEach((btn) => btn.addEventListener('click', () => {
+        state.discountFold = parseFloat(btn.dataset.presetDisc); $('input-discount').value = String(state.discountFold); renderAll();
+      }));
 
       $('btn-reset-stock').addEventListener('click', () => {
         Object.assign(state, { tradeType: 'stock', unit: 'lot', qty: 1, buyPrice: 100, sellPrice: 105, discountFold: 2.8, minFee: 20 });
         document.querySelectorAll('input[name="trade_type"]').forEach((r) => { r.checked = r.value === 'stock'; });
         $('select-unit').value = 'lot'; $('input-qty').value = '1'; $('input-buy-price').value = '100';
         $('input-sell-price').value = '105'; $('input-discount').value = '2.8'; $('input-min-fee').value = '20';
-        renderAll();
-        showToast('已重設為預設交易條件');
+        renderAll(); showToast('已重設為預設值');
       });
 
       $('btn-copy-stock').addEventListener('click', () => {
         const r = state.lastResult;
         const txt = [
-          `【2027 台股手續費與損益試算明細】`,
-          `標的類型：${r.meta.label}｜數量：${fmt(r.shares)} 股`,
-          `買進價 ${r.buyPrice} 元 → 賣出價 ${r.sellPrice} 元（手續費 ${r.discountFold} 折）`,
-          `────────────────`,
-          `✅ 實際淨損益：NT$ ${r.netProfit > 0 ? '+' : ''}${fmt(r.netProfit)}（報酬率 ${r.roi > 0 ? '+' : ''}${r.roi.toFixed(2)}%）`,
-          `  • 買進手續費：${fmt(r.buyFee)} 元｜賣出手續費：${fmt(r.sellFee)} 元`,
-          `  • 證券交易稅：${fmt(r.sellTax)} 元｜來回總成本：${fmt(r.totalCost)} 元`,
-          `🎯 損益兩平保本價：${r.breakevenPrice.toFixed(2)} 元（起賺檔位 ${r.nextProfitTick} 元）`
+          `[2027 台股手續費與損益試算]`,
+          `標的：${r.meta.label}｜數量：${fmt(r.shares)} 股`,
+          `買進 ${r.buyPrice} 元 → 賣出 ${r.sellPrice} 元（手續費 ${r.discountFold} 折）`,
+          `--------------------`,
+          `實際淨損益：${r.netProfit > 0 ? '+' : ''}${fmt(r.netProfit)} 元（${r.roi > 0 ? '+' : ''}${r.roi.toFixed(2)}%）`,
+          `  - 買進手續費 ${fmt(r.buyFee)} 元 / 賣出手續費 ${fmt(r.sellFee)} 元`,
+          `  - 證券交易稅 ${fmt(r.sellTax)} 元 / 來回總成本 ${fmt(r.totalCost)} 元`,
+          `損益兩平保本價：${r.breakevenPrice.toFixed(2)} 元（起賺檔位 ${r.nextProfitTick} 元）`
         ].join('\n');
-        copyText(txt, $('copy-stock-text'), '一鍵複製試算明細');
+        copyText(txt, $('copy-stock-text'), '複製試算明細');
       });
 
-      // Tab 3 帶入微調
       $('discount-tbody').addEventListener('click', (e) => {
-        const btn = e.target.closest('.apply-amt-btn');
-        if (!btn) return;
+        const btn = e.target.closest('.apply-amt-btn'); if (!btn) return;
         const amt = parseInt(btn.dataset.applyAmt, 10);
-        state.unit = 'lot';
-        state.qty = 1;
-        state.buyPrice = Number((amt / 1000).toFixed(2));
-        state.sellPrice = Number((state.buyPrice * 1.05).toFixed(2));
-        state.minFee = 20;
-        $('select-unit').value = 'lot';
-        $('input-qty').value = '1';
-        $('input-buy-price').value = String(state.buyPrice);
-        $('input-sell-price').value = String(state.sellPrice);
-        $('input-min-fee').value = '20';
-        renderAll();
-        switchTab('trade', false);
-        $('tab-btn-trade').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        showToast(`已帶入成交額 NT$ ${fmt(amt)}（1 張 ${state.buyPrice} 元）`);
+        state.unit = 'lot'; state.qty = 1; state.buyPrice = Number((amt / 1000).toFixed(2));
+        state.sellPrice = Number((state.buyPrice * 1.05).toFixed(2)); state.minFee = 20;
+        $('select-unit').value = 'lot'; $('input-qty').value = '1'; $('input-buy-price').value = String(state.buyPrice);
+        $('input-sell-price').value = String(state.sellPrice); $('input-min-fee').value = '20';
+        renderAll(); switchTab('trade', false); $('tab-btn-trade').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast(`已帶入成交額 ${fmt(amt)} 元（1 張 ${state.buyPrice} 元）`);
       });
 
-      // FAQ
       const faqItems = Array.from(document.querySelectorAll('#faq-section .faq-item'));
       const toggleFaqBtn = $('btn-toggle-all-faq');
-      const syncFaq = () => {
-        const allOpen = faqItems.every((d) => d.open);
-        toggleFaqBtn.setAttribute('aria-expanded', String(allOpen));
-        toggleFaqBtn.textContent = allOpen ? '全部收合' : '全部展開';
-      };
-      toggleFaqBtn.addEventListener('click', () => {
-        const open = toggleFaqBtn.getAttribute('aria-expanded') !== 'true';
-        faqItems.forEach((d) => { d.open = open; });
-        syncFaq();
-      });
+      const syncFaq = () => { const allOpen = faqItems.every((d) => d.open); toggleFaqBtn.setAttribute('aria-expanded', String(allOpen)); toggleFaqBtn.textContent = allOpen ? '全部收合' : '全部展開'; };
+      toggleFaqBtn.addEventListener('click', () => { const open = toggleFaqBtn.getAttribute('aria-expanded') !== 'true'; faqItems.forEach((d) => { d.open = open; }); syncFaq(); });
       faqItems.forEach((d) => d.addEventListener('toggle', syncFaq));
 
-      // Modals
-      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const dlg = $(btn.dataset.openModal);
-          if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
-        });
-      });
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => btn.addEventListener('click', () => { const dlg = $(btn.dataset.openModal); if (dlg && typeof dlg.showModal === 'function') dlg.showModal(); }));
       if (!('closedBy' in HTMLDialogElement.prototype)) {
-        const outside = (e, dlg) => {
-          const r = dlg.getBoundingClientRect();
-          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-        };
-        document.querySelectorAll('dialog[closedby="any"]').forEach((dlg) => {
-          let downOut = false;
-          dlg.addEventListener('pointerdown', (e) => { downOut = outside(e, dlg); });
-          dlg.addEventListener('pointerup', (e) => { if (downOut && outside(e, dlg)) dlg.close(); });
-        });
+        const outside = (e, dlg) => { const r = dlg.getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; };
+        document.querySelectorAll('dialog[closedby="any"]').forEach((dlg) => { let downOut = false; dlg.addEventListener('pointerdown', (e) => { downOut = outside(e, dlg); }); dlg.addEventListener('pointerup', (e) => { if (downOut && outside(e, dlg)) dlg.close(); }); });
       }
 
       $('stock-form').addEventListener('submit', (e) => e.preventDefault());

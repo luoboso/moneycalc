@@ -3,53 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2027 ETF 配息與二代健保補充保費試算｜54C 股利佔比・免扣最大張數・8.5% 抵稅計算機</title>
-  <meta name="description" content="免費線上台灣 ETF 配息與二代健保試算機！精算 54C 國內股利所得、收益平準金與資本利得佔比，即時判斷單筆 20,000 元起扣門檻與 2.11% 補充保費、反推免扣二代健保最多存幾張，並比較股利合併計稅 8.5% 抵減與 28% 分離課稅。">
-  <meta name="keywords" content="ETF配息試算,二代健保補充保費計算機,54C股利所得,收益平準金免稅,單筆2萬門檻,ETF存幾張扣二代健保,股利8.5%抵減,配息匯費10元,高股息ETF領息試算">
+  <title>2027 ETF 配息與二代健保試算｜54C 股利佔比・免扣最大張數・8.5% 抵稅計算機</title>
+  <meta name="description" content="台灣 ETF 配息與二代健保試算機：拆解 54C 國內股利所得、收益平準金與資本利得佔比，計算單筆 20,000 元起扣門檻與 2.11% 補充保費、反推免扣二代健保最大張數，並比較 8.5% 抵減與 28% 分離課稅。">
+  <meta name="keywords" content="ETF配息試算,二代健保補充保費計算機,54C股利所得,收益平準金免稅,單筆2萬門檻,ETF存幾張扣二代健保,股利8.5%抵減,配息匯費10元">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0F172A">
+  <meta name="theme-color" content="#FFFFFF">
 
-  <!-- 正式網頁網址（GitHub Pages；若改綁自訂網域請同步更新） -->
   <link rel="canonical" href="https://luoboso.github.io/moneycalc/etf-dividend/">
 
-  <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:site_name" content="MoneyCalc 台灣理財試算">
-  <meta property="og:title" content="2027 ETF 配息與二代健保補充保費試算｜54C 股利佔比・免扣最大張數計算機">
-  <meta property="og:description" content="輸入持股張數、每股配息與 54C 佔比，打字即算單次配息實領金額、二代健保 2.11% 補充保費、安全免扣張數上限與年度股利 8.5% 抵稅試算。">
+  <meta property="og:title" content="2027 ETF 配息與二代健保試算｜54C 股利佔比・免扣最大張數">
+  <meta property="og:description" content="輸入持股張數、每股配息與 54C 佔比，計算單次實領配息、二代健保 2.11% 補充保費、免扣張數上限與年度股利報稅比較。">
   <meta property="og:url" content="https://luoboso.github.io/moneycalc/etf-dividend/">
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="2027 ETF 配息與二代健保補充保費試算機">
-  <meta name="twitter:description" content="拆解 ETF 54C 股利所得與收益平準金，秒算二代健保 2.11% 補充保費與免扣最大持股張數。">
+  <meta name="twitter:title" content="2027 ETF 配息與二代健保試算機">
+  <meta name="twitter:description" content="拆解 ETF 54C 股利所得與收益平準金，試算二代健保 2.11% 補充保費與免扣最大張數。">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Crect x='14' y='14' width='36' height='10' rx='3' fill='%23059669'/%3E%3Crect x='14' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='40' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='14' y='42' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='42' width='23' height='8' rx='2' fill='%2334D399'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='30' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          colors: {
-            navy: { DEFAULT: '#0F172A', 800: '#1E293B', 700: '#334155' },
-            emeraldBrand: { DEFAULT: '#059669', dark: '#047857', light: '#ECFDF5' },
-            surface: '#F8FAFC'
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
-          }
+          colors: { ink: '#0F172A', accent: '#059669', canvas: '#F8FAFC' },
+          fontFamily: { sans: ['"Noto Sans TC"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'] }
         }
       }
     };
   </script>
 
-  <!-- JSON-LD 結構化資料：WebApplication + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,20 +47,20 @@
       {
         "@type": "WebApplication",
         "@id": "https://luoboso.github.io/moneycalc/etf-dividend/#webapp",
-        "name": "2027 台灣 ETF 配息與二代健保補充保費試算機",
+        "name": "2027 台灣 ETF 配息與二代健保試算機",
         "url": "https://luoboso.github.io/moneycalc/etf-dividend/",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
         "inLanguage": "zh-Hant-TW",
-        "description": "專為台灣存股族與高股息 ETF 投資人設計的配息試算工具，支援拆解 54C 股利所得、收益平準金與資本利得，即時計算 2.11% 二代健保補充保費、10 元跨行匯費、免扣最大持股張數與 8.5% 股利抵稅效益。",
+        "description": "台灣 ETF 配息與二代健保試算工具，支援拆解 54C 股利所得、收益平準金與資本利得，計算 2.11% 二代健保補充保費、10 元匯費、免扣最大張數與 8.5% 股利抵減稅額。",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
         "featureList": [
-          "單次與全年 ETF 配息實際入帳金額試算",
-          "54C 國內股利所得與免稅收益平準金／資本利得拆解",
-          "二代健保 2.11%（單筆 20,000 元門檻）自動判斷與差額提醒",
-          "免扣二代健保最大持股張數與所需本金反推計算",
-          "股利綜合所得稅 8.5% 抵減（上限 8 萬）與 28% 分離課稅比較"
+          "單次與全年 ETF 配息實領試算",
+          "54C 國內股利所得與收益平準金／資本利得拆解",
+          "二代健保 2.11%（單筆 20,000 元門檻）自動試算",
+          "免扣二代健保最大持股張數反推",
+          "股利合併計稅 8.5% 抵減與 28% 分離課稅比較"
         ]
       },
       {
@@ -82,7 +72,7 @@
             "name": "ETF 單次配息超過 20,000 元就一定會被扣 2.11% 二代健保補充保費嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不一定。二代健保補充保費並非以總配息金額判斷，而是只計算同一檔 ETF 單次收益分配中屬於「國內股利所得（54C）」與「利息所得（5A）」的合計金額。只有當該應計費金額達到 20,000 元（含）以上時，才會就該部分全額扣繳 2.11%；屬於收益平準金與已實現資本利得（76W）的部分則完全不計入。"
+              "text": "不一定。二代健保補充保費並非以總配息金額判斷，而是只計算同一檔 ETF 單次收益分配中屬於國內股利所得（54C）與利息所得（5A）的合計金額。只有當該應計費金額達到 20,000 元（含）以上時，才會就該部分全額扣繳 2.11%；收益平準金與已實現資本利得（76W）不計入。"
             }
           },
           {
@@ -90,7 +80,7 @@
             "name": "ETF 配息通知書上的 54C、76W 與收益平準金有什麼差別？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "54C 代表國內成分股配發的股利所得，需計入年度綜合所得稅並納入二代健保 2 萬元門檻計算；76W（財產交易所得）屬於基金買賣台股成分股的已實現資本利得，目前免徵個人所得稅與二代健保；收益平準金則屬於投資人申購本金的分配調整，同樣不課所得稅也不計收二代健保補充保費。"
+              "text": "54C 代表國內成分股配發的股利所得，需計入年度綜合所得稅並納入二代健保 2 萬元門檻計算；76W（財產交易所得）為基金買賣台股成分股的已實現資本利得，免徵個人所得稅與二代健保；收益平準金屬於申購本金之分配調整，同樣不課所得稅也不計收補充保費。"
             }
           },
           {
@@ -98,7 +88,7 @@
             "name": "同一檔季配或月配 ETF 一年領超過 2 萬元，會合併計算二代健保嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "依現行《全民健康保險法》規定，股利所得的補充保費以「同一人、同一檔標的、單次給付金額」獨立認定，不與同年度其他除息次數合併計算。例如季配 ETF 每季 54C 領 18,000 元，全年合計 72,000 元，但因每次單筆皆未達 20,000 元，四次都免扣補充保費。"
+              "text": "依現行《全民健康保險法》規定，股利補充保費以同一人、同一檔標的、單次給付金額獨立認定，不與同年度其他除息次數合併。若季配 ETF 每季 54C 皆未達 20,000 元，四次都免扣補充保費。"
             }
           },
           {
@@ -106,15 +96,15 @@
             "name": "領 ETF 配息每次都會被扣 10 元匯費嗎？怎麼省下這筆費用？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "若您的證券交割／配息銀行帳號與該檔 ETF 的「保管銀行」不同，每次配息入帳通常會扣除 10 元跨行匯費（月配型一年就被扣 120 元）。只要向該檔 ETF 的發行投信申請「變更配息帳號」為同一家保管銀行帳戶，即可免除每次 10 元匯費。"
+              "text": "若配息銀行帳號與該檔 ETF 的保管銀行不同，每次配息入帳通常會扣 10 元跨行匯費。向發行投信申請變更配息帳號為同一家保管銀行帳戶，即可免除每次 10 元匯費。"
             }
           },
           {
             "@type": "Question",
-            "name": "ETF 的 54C 股利所得報稅選「合併計稅 8.5% 抵減」還是「28% 分離課稅」比較划算？",
+            "name": "ETF 的 54C 股利報稅選「合併計稅 8.5% 抵減」還是「28% 分離課稅」比較划算？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "一般而言，綜合所得稅適用稅率在 5%、12% 或 20% 的投資人，選擇「合併計稅」並享有 54C 股利總額 8.5% 可抵減稅額（每戶上限 8 萬元，對應約 94.1 萬元股利）最划算，5% 稅率族群甚至可淨退稅 3.5%；若您的邊際稅率達 30% 或 40%，則改採「28% 分離課稅」通常更省稅。"
+              "text": "綜合所得稅率在 5%、12% 或 20% 時，通常選合併計稅並享 54C 股利總額 8.5% 可抵減稅額（每戶上限 8 萬元）較有利，5% 稅率甚至可退稅 3.5%；若邊際稅率達 30% 或 40%，改採 28% 分離課稅通常較省稅。"
             }
           }
         ]
@@ -132,62 +122,44 @@
   </script>
 
   <style>
-    :root { --navy: #0F172A; --emerald: #059669; --surface: #F8FAFC; }
     html { scroll-behavior: smooth; }
-    body { background-color: var(--surface); color: var(--navy); -webkit-font-smoothing: antialiased; }
+    body { background-color: #F8FAFC; color: #0F172A; -webkit-font-smoothing: antialiased; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     input[type="number"]::-webkit-inner-spin-button,
     input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
     input[type="number"] { -moz-appearance: textfield; }
-    input[type="range"].fintech-slider {
-      -webkit-appearance: none; appearance: none; width: 100%; height: 8px;
-      border-radius: 9999px; background: #E2E8F0; outline: none;
-    }
-    input[type="range"].fintech-slider::-webkit-slider-thumb {
-      -webkit-appearance: none; appearance: none; width: 24px; height: 24px; border-radius: 9999px;
-      background: #0F172A; border: 3px solid #FFFFFF; box-shadow: 0 2px 6px rgba(15,23,42,0.28); cursor: pointer;
-    }
-    input[type="range"].fintech-slider::-moz-range-thumb {
-      width: 24px; height: 24px; border-radius: 9999px; background: #0F172A;
-      border: 3px solid #FFFFFF; box-shadow: 0 2px 6px rgba(15,23,42,0.28); cursor: pointer;
-    }
+    .nav-scroll, .tablist-scroll { overflow-x: auto; scrollbar-width: none; }
+    .nav-scroll::-webkit-scrollbar, .tablist-scroll::-webkit-scrollbar { display: none; }
+    .nav-link { position: relative; white-space: nowrap; }
+    .nav-link[aria-current="page"] { color: #0F172A; font-weight: 700; }
+    .nav-link[aria-current="page"]::after { content: ""; position: absolute; inset-inline: 0; inset-block-end: -1px; border-block-end: 2px solid #059669; }
+    input[type="range"].ledger-slider { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 9999px; background: #CBD5E1; outline: none; }
+    input[type="range"].ledger-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 9999px; background: #0F172A; border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15,23,42,0.28); cursor: pointer; }
+    input[type="range"].ledger-slider::-moz-range-thumb { width: 20px; height: 20px; border-radius: 9999px; background: #0F172A; border: 2px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15,23,42,0.28); cursor: pointer; }
     .tab-btn { position: relative; flex: none; white-space: nowrap; }
-    .tab-btn[aria-selected="true"] { color: #0F172A; }
-    .tab-btn[aria-selected="true"]::after {
-      content: ""; position: absolute; inset-inline: 0; inset-block-end: 0; border-block-end: 3px solid #059669;
-    }
-    .tab-btn:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
-      outline: 3px solid #059669; outline-offset: 2px;
-    }
-    .tablist-scroll { overflow-x: auto; scrollbar-width: none; scroll-snap-type: inline proximity; }
-    .tablist-scroll::-webkit-scrollbar { display: none; }
+    .tab-btn[aria-selected="true"] { color: #0F172A; font-weight: 700; }
+    .tab-btn[aria-selected="true"]::after { content: ""; position: absolute; inset-inline: 0; inset-block-end: 0; border-block-end: 2px solid #059669; }
+    .tab-btn:focus-visible, button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #059669; outline-offset: 2px; }
     .faq-item summary { list-style: none; cursor: pointer; }
     .faq-item summary::-webkit-details-marker { display: none; }
     .faq-chevron { transition: transform 0.2s ease; }
     .faq-item[open] .faq-chevron { transform: rotate(180deg); }
     @media (prefers-reduced-motion: no-preference) {
-      .faq-item::details-content {
-        interpolate-size: allow-keywords; overflow: clip; contain: layout;
-        transition: block-size 0.25s ease, content-visibility 0.25s ease; transition-behavior: allow-discrete;
-      }
+      .faq-item::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; transition: block-size 0.22s ease, content-visibility 0.22s ease; transition-behavior: allow-discrete; }
       .faq-item:not([open])::details-content { block-size: 0; }
     }
-    dialog:modal {
-      overscroll-behavior: contain; max-height: min(85dvh, 720px); width: min(92vw, 680px);
-      margin: auto; padding: 0; border: 1px solid #E2E8F0; border-radius: 1rem;
-      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35); background: #FFFFFF; color: #0F172A;
-    }
-    dialog::backdrop { background: rgba(15, 23, 42, 0.58); backdrop-filter: blur(3px); overflow: hidden; overscroll-behavior: contain; }
+    dialog:modal { overscroll-behavior: contain; max-height: min(85dvh, 700px); width: min(92vw, 640px); margin: auto; padding: 0; border: 1px solid #CBD5E1; border-radius: 0.75rem; box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.22); background: #FFFFFF; color: #0F172A; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); overflow: hidden; overscroll-behavior: contain; }
     dialog[open] { display: flex; flex-direction: column; }
     .quick-table-wrapper { container-type: inline-size; overflow-x: auto; max-inline-size: 100%; }
     @container (max-width: 680px) {
       .responsive-data-table, .responsive-data-table tbody, .responsive-data-table tr, .responsive-data-table th, .responsive-data-table td { display: block; }
       .responsive-data-table thead { display: none; }
-      .responsive-data-table tbody tr { margin-block-end: 0.875rem; border: 1px solid #E2E8F0; border-radius: 0.75rem; background: #FFFFFF; overflow: hidden; }
-      .responsive-data-table tbody th { background: #F8FAFC; border-bottom: 1px solid #E2E8F0; padding: 0.75rem 1rem; text-align: left; }
-      .responsive-data-table tbody td { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.625rem 1rem; border-bottom: 1px solid #F1F5F9; text-align: right; }
-      .responsive-data-table tbody td:last-child { border-bottom: none; justify-content: stretch; padding-top: 0.75rem; padding-bottom: 0.875rem; }
-      .responsive-data-table tbody td[data-label]::before { content: attr(data-label); font-size: 0.8125rem; font-weight: 500; color: #64748B; text-align: left; }
+      .responsive-data-table tbody tr { margin-block-end: 0.75rem; border: 1px solid #E2E8F0; border-radius: 0.5rem; background: #FFFFFF; overflow: hidden; }
+      .responsive-data-table tbody th { background: #F8FAFC; border-bottom: 1px solid #E2E8F0; padding: 0.65rem 1rem; text-align: left; }
+      .responsive-data-table tbody td { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.55rem 1rem; border-bottom: 1px solid #F1F5F9; text-align: right; }
+      .responsive-data-table tbody td:last-child { border-bottom: none; justify-content: stretch; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+      .responsive-data-table tbody td[data-label]::before { content: attr(data-label); font-size: 0.8125rem; color: #64748B; text-align: left; }
       .responsive-data-table tbody td:last-child::before { content: none; }
     }
     .adsense-slot { contain: layout style; }
@@ -195,178 +167,129 @@
 </head>
 <body class="min-h-screen flex flex-col font-sans text-slate-900">
 
-  <!-- 全站統一子路徑導覽列 -->
-  <nav aria-label="全站工具導覽" class="bg-[#0B1222] text-slate-200 border-b border-slate-800/90 sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
-      <a href="../" class="inline-flex items-center gap-2 font-extrabold tracking-tight text-white hover:text-emerald-300 transition shrink-0">
-        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#059669] text-white text-xs font-black">M</span>
-        <span class="text-sm sm:text-base">MoneyCalc <span class="hidden sm:inline font-medium text-slate-400 text-xs">台灣理財試算</span></span>
+  <nav aria-label="全站工具導覽" class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <a href="../" class="text-base font-bold tracking-tight text-slate-900 shrink-0">
+        MoneyCalc<span class="hidden sm:inline font-normal text-slate-400 text-xs ml-2">台灣理財試算</span>
       </a>
-      <div class="tablist-scroll flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold">
-        <a href="../" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">工具總覽</a>
-        <a href="../salary/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">薪資勞健保</a>
-        <a href="./" aria-current="page" class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 whitespace-nowrap">ETF 配息健保</a>
-        <a href="../stock-fee/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">台股手續費</a>
+      <div class="nav-scroll flex items-center gap-5 sm:gap-6 h-full text-sm">
+        <a href="../" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">工具總覽</a>
+        <a href="../salary/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">薪資勞健保</a>
+        <a href="./" aria-current="page" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">ETF 配息健保</a>
+        <a href="../stock-fee/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">台股手續費</a>
       </div>
     </div>
   </nav>
 
-  <!-- 深海藍標頭 -->
-  <header class="bg-[#0F172A] text-white border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
-      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
-        <div class="max-w-3xl">
-          <nav aria-label="麵包屑導覽" class="mb-3 text-xs text-slate-400">
-            <ol class="flex flex-wrap items-center gap-1.5">
-              <li><a href="../" class="hover:text-emerald-300 underline-offset-2 hover:underline">首頁</a></li>
-              <li aria-hidden="true">/</li>
-              <li aria-current="page" class="text-slate-200 font-medium">ETF 配息與二代健保試算</li>
-            </ol>
-          </nav>
-          <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-emerald-300 mb-2.5">
-            <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/30">2027 台灣 ETF 領息必備工具</span>
-            <span class="text-slate-400">支援 54C 股利／收益平準金精準拆解</span>
-          </div>
-          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-snug">
-            ETF 配息與二代健保補充保費試算機（含 54C 佔比與免扣張數反推）
-          </h1>
-          <p class="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
-            輸入持股張數、每股配息與 <strong class="text-white font-semibold">54C 國內股利佔比</strong>，即時試算單筆 <strong class="text-white font-semibold tabular-nums">20,000</strong> 元門檻與 <strong class="text-white font-semibold tabular-nums">2.11%</strong> 補充保費、10 元跨行匯費與 8.5% 股利抵稅效益。
-          </p>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2 text-xs shrink-0">
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">二代健保起扣點</div>
-            <div class="font-bold text-emerald-400 text-sm tabular-nums mt-0.5">NT$ 20,000 <span class="text-[11px] font-normal text-slate-400">(54C)</span></div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">補充保費費率</div>
-            <div class="font-bold text-white text-sm tabular-nums mt-0.5">2.11%</div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">股利合併抵減</div>
-            <div class="font-bold text-white text-sm tabular-nums mt-0.5">8.5% <span class="text-[11px] font-normal text-slate-400">(上限8萬)</span></div>
-          </div>
-          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
-            <div class="text-slate-400">股利分離課稅</div>
-            <div class="font-bold text-white text-sm tabular-nums mt-0.5">28.0%</div>
-          </div>
-        </div>
-      </div>
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6">
+      <nav aria-label="麵包屑導覽" class="text-xs text-slate-500 mb-2">
+        <ol class="flex flex-wrap items-center gap-1.5">
+          <li><a href="../" class="hover:text-slate-900 hover:underline underline-offset-2">首頁</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="text-slate-700">ETF 配息與二代健保試算</li>
+        </ol>
+      </nav>
+      <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+        ETF 配息與二代健保補充保費試算機
+      </h1>
+      <p class="mt-1.5 text-xs sm:text-sm text-slate-600 tabular-nums">
+        單筆 54C 股利滿 20,000 元扣 2.11% · 收益平準金與資本利得免扣 · 股利合併抵減 8.5%（上限 8 萬）或分離課稅 28%
+      </p>
     </div>
   </header>
 
-  <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6 space-y-6">
 
     <!-- AdSense Slot 1 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（標題下方 Leaderboard 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
 
-    <!-- 主要功能分頁容器 -->
-    <section aria-label="ETF 配息與二代健保試算工具" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-      <div class="border-b border-slate-200 bg-slate-50/70 px-3 sm:px-6">
-        <div role="tablist" aria-label="ETF 配息功能分頁" class="tablist-scroll flex items-center gap-1 sm:gap-2 -mb-px">
-          <button type="button" role="tab" id="tab-btn-calc" data-tab="calc" aria-selected="true" tabindex="0" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            1. 配息實領與二代健保試算
+    <section aria-label="ETF 配息與二代健保試算工具" class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+      <div class="border-b border-slate-200 px-3 sm:px-6">
+        <div role="tablist" aria-label="ETF 配息功能分頁" class="tablist-scroll flex items-center gap-5 sm:gap-6 -mb-px">
+          <button type="button" role="tab" id="tab-btn-calc" data-tab="calc" aria-selected="true" tabindex="0" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            配息實領與二代健保
           </button>
-          <button type="button" role="tab" id="tab-btn-safe" data-tab="safe" aria-selected="false" tabindex="-1" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            2. 免扣二代健保最大張數反推
+          <button type="button" role="tab" id="tab-btn-safe" data-tab="safe" aria-selected="false" tabindex="-1" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            免扣二代健保最大張數
           </button>
-          <button type="button" role="tab" id="tab-btn-ref" data-tab="ref" aria-selected="false" tabindex="-1" class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer">
-            3. 常見配息扣繳速查表
+          <button type="button" role="tab" id="tab-btn-ref" data-tab="ref" aria-selected="false" tabindex="-1" class="tab-btn py-3.5 text-sm text-slate-500 hover:text-slate-900 cursor-pointer">
+            常見配息扣繳速查表
           </button>
         </div>
       </div>
 
-      <!-- TAB 1：單次與全年配息試算 -->
+      <!-- TAB 1 -->
       <div role="tabpanel" id="panel-calc" aria-labelledby="tab-btn-calc">
-        <div class="p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+        <div class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
           <form id="etf-form" class="lg:col-span-5 space-y-5" aria-labelledby="etf-input-heading">
-            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-              <h2 id="etf-input-heading" class="text-base font-bold text-slate-900">持股與配息條件</h2>
-              <button type="button" id="btn-reset-etf" class="text-xs font-medium text-slate-500 hover:text-slate-800 underline underline-offset-2">重設預設值</button>
+            <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+              <h2 id="etf-input-heading" class="text-sm font-bold text-slate-900">持股與配息條件</h2>
+              <button type="button" id="btn-reset-etf" class="text-xs text-slate-500 hover:text-slate-900 underline underline-offset-2 cursor-pointer">重設</button>
             </div>
 
-            <!-- 快速範例模板 -->
             <div>
-              <div class="text-xs font-semibold text-slate-600 mb-2">常見配息結構範例（一鍵帶入，可自由修改）</div>
+              <div class="text-xs text-slate-500 mb-1.5">常見配息結構範例（可直接套用再微調）</div>
               <div class="grid grid-cols-2 gap-1.5">
-                <button type="button" data-etf-preset="highdiv30" class="etf-preset-btn min-h-[38px] px-2.5 py-1.5 text-left text-xs font-semibold rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition cursor-pointer">
-                  高股息季配 <span class="block text-[11px] font-normal text-slate-500">配 0.55｜54C 30%</span>
-                </button>
-                <button type="button" data-etf-preset="highdiv55" class="etf-preset-btn min-h-[38px] px-2.5 py-1.5 text-left text-xs font-semibold rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition cursor-pointer">
-                  高息股利型 <span class="block text-[11px] font-normal text-slate-500">配 0.90｜54C 55%</span>
-                </button>
-                <button type="button" data-etf-preset="market75" class="etf-preset-btn min-h-[38px] px-2.5 py-1.5 text-left text-xs font-semibold rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition cursor-pointer">
-                  市值型半年配 <span class="block text-[11px] font-normal text-slate-500">配 1.00｜54C 75%</span>
-                </button>
-                <button type="button" data-etf-preset="stock100" class="etf-preset-btn min-h-[38px] px-2.5 py-1.5 text-left text-xs font-semibold rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 transition cursor-pointer">
-                  台股個股股利 <span class="block text-[11px] font-normal text-slate-500">配 3.00｜54C 100%</span>
-                </button>
+                <button type="button" data-etf-preset="highdiv30" class="etf-preset-btn min-h-[36px] px-2.5 py-1.5 text-left text-xs font-medium rounded-md border border-slate-200 bg-white hover:border-slate-400 text-slate-800 cursor-pointer">高股息季配 <span class="block text-[11px] text-slate-500">配 0.55｜54C 30%</span></button>
+                <button type="button" data-etf-preset="highdiv55" class="etf-preset-btn min-h-[36px] px-2.5 py-1.5 text-left text-xs font-medium rounded-md border border-slate-200 bg-white hover:border-slate-400 text-slate-800 cursor-pointer">高息股利型 <span class="block text-[11px] text-slate-500">配 0.90｜54C 55%</span></button>
+                <button type="button" data-etf-preset="market75" class="etf-preset-btn min-h-[36px] px-2.5 py-1.5 text-left text-xs font-medium rounded-md border border-slate-200 bg-white hover:border-slate-400 text-slate-800 cursor-pointer">市值型半年配 <span class="block text-[11px] text-slate-500">配 1.00｜54C 75%</span></button>
+                <button type="button" data-etf-preset="stock100" class="etf-preset-btn min-h-[36px] px-2.5 py-1.5 text-left text-xs font-medium rounded-md border border-slate-200 bg-white hover:border-slate-400 text-slate-800 cursor-pointer">台股個股股利 <span class="block text-[11px] text-slate-500">配 3.00｜54C 100%</span></button>
               </div>
             </div>
 
-            <!-- 持有張數與零股 -->
             <div>
               <div class="flex items-center justify-between mb-1.5">
-                <label for="input-lots" class="text-sm font-semibold text-slate-800">持有張數（1 張 ＝ 1,000 股）</label>
-                <span id="label-total-shares" class="text-xs font-semibold text-slate-500 tabular-nums">共 50,000 股</span>
+                <label for="input-lots" class="text-sm font-medium text-slate-800">持有張數（1 張 ＝ 1,000 股）</label>
+                <span id="label-total-shares" class="text-xs text-slate-500 tabular-nums">共 50,000 股</span>
               </div>
               <div class="grid grid-cols-12 gap-2">
                 <div class="relative col-span-7">
-                  <input type="text" inputmode="numeric" id="input-lots" value="50" autocomplete="off" class="w-full min-h-[48px] pl-3.5 pr-10 py-2 text-lg font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]">
-                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">張</span>
+                  <input type="text" inputmode="numeric" id="input-lots" value="50" autocomplete="off" class="w-full min-h-[46px] pl-3.5 pr-9 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]">
+                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-sm text-slate-400">張</span>
                 </div>
                 <div class="relative col-span-5">
-                  <input type="text" inputmode="numeric" id="input-odd-shares" value="0" autocomplete="off" aria-label="額外零股數" class="w-full min-h-[48px] pl-3 pr-9 py-2 text-base font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]" placeholder="零股">
-                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">股</span>
+                  <input type="text" inputmode="numeric" id="input-odd-shares" value="0" autocomplete="off" aria-label="額外零股數" class="w-full min-h-[46px] pl-3 pr-8 py-2 text-base font-bold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]" placeholder="零股">
+                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2.5 text-xs text-slate-400">股</span>
                 </div>
               </div>
-              <div class="mt-2 flex flex-wrap gap-1.5" role="group" aria-label="常用持有張數快速填入">
-                <button type="button" data-preset-lots="10" class="preset-lots-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">10 張</button>
-                <button type="button" data-preset-lots="30" class="preset-lots-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">30 張</button>
-                <button type="button" data-preset-lots="50" class="preset-lots-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">50 張</button>
-                <button type="button" data-preset-lots="80" class="preset-lots-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">80 張</button>
-                <button type="button" data-preset-lots="100" class="preset-lots-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">100 張</button>
+              <div class="mt-2 flex flex-wrap gap-1.5" role="group" aria-label="常用持有張數">
+                <button type="button" data-preset-lots="10" class="preset-lots-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">10 張</button>
+                <button type="button" data-preset-lots="30" class="preset-lots-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">30 張</button>
+                <button type="button" data-preset-lots="50" class="preset-lots-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">50 張</button>
+                <button type="button" data-preset-lots="80" class="preset-lots-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">80 張</button>
+                <button type="button" data-preset-lots="100" class="preset-lots-btn min-h-[32px] px-2.5 py-1 text-xs font-medium tabular-nums rounded-md border border-slate-200 bg-white text-slate-700 hover:border-slate-400 cursor-pointer">100 張</button>
               </div>
             </div>
 
-            <!-- 單次每股配息 -->
             <div>
-              <label for="input-div-per-share" class="block text-sm font-semibold text-slate-800 mb-1.5">
-                本次每股配息金額（元 / 股）
-              </label>
+              <label for="input-div-per-share" class="block text-sm font-medium text-slate-800 mb-1.5">本次每股配息</label>
               <div class="relative">
-                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm font-semibold text-slate-500">NT$</span>
-                <input type="number" inputmode="decimal" id="input-div-per-share" value="0.55" min="0" step="0.01" class="w-full min-h-[46px] pl-12 pr-12 py-2 text-lg font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]">
+                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm text-slate-400">NT$</span>
+                <input type="number" inputmode="decimal" id="input-div-per-share" value="0.55" min="0" step="0.01" class="w-full min-h-[44px] pl-12 pr-10 py-2 text-lg font-bold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]">
                 <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">元</span>
               </div>
             </div>
 
-            <!-- 54C 股利所得佔比滑桿 -->
-            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+            <div class="bg-slate-50 border border-slate-200 rounded-lg p-3.5">
               <div class="flex items-center justify-between gap-2 mb-2">
-                <label for="input-ratio-54c" class="text-sm font-semibold text-slate-800">
-                  54C 股利（含 5A 利息）佔比
-                </label>
-                <span id="label-ratio-54c" class="text-base font-extrabold text-blue-700 tabular-nums">30%</span>
+                <label for="input-ratio-54c" class="text-sm font-medium text-slate-800">54C 股利（含 5A 利息）佔比</label>
+                <strong id="label-ratio-54c" class="text-sm text-slate-900 tabular-nums">30%</strong>
               </div>
-              <input type="range" id="input-ratio-54c" min="0" max="100" step="1" value="30" class="fintech-slider">
-              <div class="flex justify-between text-[11px] font-medium text-slate-400 tabular-nums mt-1.5" aria-hidden="true">
-                <span>0% (全免稅)</span><span>25%</span><span>50%</span><span>75%</span><span>100% (個股)</span>
+              <input type="range" id="input-ratio-54c" min="0" max="100" step="1" value="30" class="ledger-slider">
+              <div class="flex justify-between text-[11px] text-slate-400 tabular-nums mt-1.5" aria-hidden="true">
+                <span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span>
               </div>
-              <p class="mt-2 text-xs text-slate-600 leading-relaxed tabular-nums">
-                其餘 <strong id="label-ratio-exempt" class="text-slate-900">70%</strong> 為收益平準金／資本利得（免扣二代健保、免綜所稅）。
-              </p>
+              <p class="mt-2 text-xs text-slate-500 tabular-nums">其餘 <strong id="label-ratio-exempt" class="text-slate-700">70%</strong> 為收益平準金或資本利得（免扣二代健保）。</p>
             </div>
 
-            <!-- 配息頻率 + 匯費 + 所得稅率 -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label for="select-frequency" class="block text-xs font-semibold text-slate-700 mb-1.5">配息頻率（估算全年用）</label>
-                <select id="select-frequency" class="w-full min-h-[44px] px-3 py-2 text-sm font-semibold text-slate-900 bg-white border border-slate-300 rounded-xl">
+                <label for="select-frequency" class="block text-xs font-medium text-slate-700 mb-1.5">配息頻率</label>
+                <select id="select-frequency" class="w-full min-h-[42px] px-3 py-2 text-sm text-slate-900 bg-white border border-slate-300 rounded-lg">
                   <option value="12">月配息（12 次 / 年）</option>
                   <option value="4" selected>季配息（4 次 / 年）</option>
                   <option value="2">半年配（2 次 / 年）</option>
@@ -374,8 +297,8 @@
                 </select>
               </div>
               <div>
-                <label for="select-tax-bracket" class="block text-xs font-semibold text-slate-700 mb-1.5">個人綜所稅邊際稅率</label>
-                <select id="select-tax-bracket" class="w-full min-h-[44px] px-3 py-2 text-sm font-semibold text-slate-900 bg-white border border-slate-300 rounded-xl">
+                <label for="select-tax-bracket" class="block text-xs font-medium text-slate-700 mb-1.5">個人綜所稅率</label>
+                <select id="select-tax-bracket" class="w-full min-h-[42px] px-3 py-2 text-sm text-slate-900 bg-white border border-slate-300 rounded-lg">
                   <option value="0.05">5% 級距</option>
                   <option value="0.12" selected>12% 級距</option>
                   <option value="0.20">20% 級距</option>
@@ -386,136 +309,115 @@
             </div>
 
             <fieldset>
-              <legend class="block text-xs font-semibold text-slate-700 mb-1.5">跨行配息匯費（每筆發放扣除）</legend>
+              <legend class="block text-xs font-medium text-slate-700 mb-1.5">跨行領息匯費</legend>
               <div class="grid grid-cols-2 gap-2">
-                <label class="flex items-center justify-center min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition">
+                <label class="flex items-center justify-center min-h-[40px] px-3 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition">
                   <input type="radio" name="remit_fee" value="10" checked class="sr-only">
-                  <span class="text-xs sm:text-sm font-semibold tabular-nums">10 元（非保管銀行）</span>
+                  <span class="text-xs sm:text-sm font-medium tabular-nums">10 元（非保管銀行）</span>
                 </label>
-                <label class="flex items-center justify-center min-h-[44px] px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition">
+                <label class="flex items-center justify-center min-h-[40px] px-3 py-1.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-[#0F172A] has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-1 transition">
                   <input type="radio" name="remit_fee" value="0" class="sr-only">
-                  <span class="text-xs sm:text-sm font-semibold tabular-nums">0 元（同保管銀行）</span>
+                  <span class="text-xs sm:text-sm font-medium tabular-nums">0 元（同保管銀行）</span>
                 </label>
               </div>
             </fieldset>
           </form>
 
-          <!-- 右側輸出區 -->
+          <!-- 右側結果 -->
           <div class="lg:col-span-7 space-y-5">
-            <!-- 核心入帳卡片 -->
-            <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white p-5 sm:p-6 shadow-md">
-              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-700/80">
-                <div>
-                  <span class="text-xs font-medium text-slate-400">單次配息實領結果（即時更新）</span>
-                  <div class="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-300 tabular-nums">
-                    <span>總配息：<strong id="etf-res-gross" class="text-white">27,500</strong> 元</span>
-                    <span class="text-slate-600">|</span>
-                    <span>54C 課稅額：<strong id="etf-res-54c" class="text-amber-300">8,250</strong> 元</span>
-                    <span class="text-slate-600">|</span>
-                    <span>免稅平準金／價差：<strong id="etf-res-exempt" class="text-emerald-300">19,250</strong> 元</span>
-                  </div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-slate-200">
+                <div class="text-xs text-slate-600 tabular-nums">
+                  總配息 <strong id="etf-res-gross" class="text-slate-900">27,500</strong> 元
+                  <span class="mx-1.5 text-slate-300">·</span>54C 應計 <strong id="etf-res-54c" class="text-slate-900">8,250</strong> 元
+                  <span class="mx-1.5 text-slate-300">·</span>免稅項 <strong id="etf-res-exempt" class="text-slate-900">19,250</strong> 元
                 </div>
-                <button type="button" id="btn-copy-etf" class="inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition cursor-pointer">
-                  <span aria-hidden="true">📋</span>
-                  <span id="copy-etf-text">一鍵複製試算明細</span>
+                <button type="button" id="btn-copy-etf" class="inline-flex items-center gap-1.5 min-h-[34px] px-3 py-1 rounded-md bg-white hover:bg-slate-100 border border-slate-300 text-xs font-medium text-slate-700 cursor-pointer">
+                  <svg class="w-3.5 h-3.5 text-slate-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7 3.5A1.5 1.5 0 018.5 2h3.879a1.5 1.5 0 011.06.44l3.122 3.12A1.5 1.5 0 0117 6.622V12.5a1.5 1.5 0 01-1.5 1.5h-1v-3.379a3 3 0 00-.879-2.121L10.5 5.379A3 3 0 008.379 4.5H7v-1z"/><path d="M4.5 6A1.5 1.5 0 003 7.5v9A1.5 1.5 0 004.5 18h7a1.5 1.5 0 001.5-1.5v-5.879a1.5 1.5 0 00-.44-1.06L9.44 6.439A1.5 1.5 0 008.378 6H4.5z"/></svg>
+                  <span id="copy-etf-text">複製試算明細</span>
                 </button>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-4">
                 <div>
-                  <div class="text-xs font-medium text-slate-300">單次配息實際入帳淨額</div>
+                  <div class="text-xs font-medium text-slate-500">單次配息實際入帳</div>
                   <div class="mt-1 flex items-baseline gap-1.5">
-                    <span class="text-sm font-semibold text-emerald-400">NT$</span>
-                    <output id="etf-res-net" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-emerald-400 tabular-nums">27,490</output>
+                    <span class="text-sm font-medium text-slate-500">NT$</span>
+                    <output id="etf-res-net" class="text-3xl sm:text-4xl font-bold tracking-tight text-[#059669] tabular-nums">27,490</output>
                   </div>
-                  <div class="mt-1.5 text-xs text-slate-300 tabular-nums">
-                    單次扣除：二代健保 <strong id="etf-res-nhi-inline" class="text-white">0</strong> 元 ＋ 匯費 <strong id="etf-res-fee-inline" class="text-white">10</strong> 元
+                  <div class="mt-1 text-xs text-slate-500 tabular-nums">
+                    單次扣除：二代健保 <strong id="etf-res-nhi-inline" class="text-slate-800">0</strong> 元 ＋ 匯費 <strong id="etf-res-fee-inline" class="text-slate-800">10</strong> 元
                   </div>
                 </div>
-                <div class="sm:border-l sm:border-slate-700/80 sm:pl-5 pt-4 sm:pt-0 border-t sm:border-t-0 border-slate-700/80">
-                  <div class="text-xs font-medium text-slate-300">
-                    全年預估實領配息（<span id="etf-res-freq" class="tabular-nums">4</span> 次 / 年）
-                  </div>
+                <div class="sm:border-l sm:border-slate-200 sm:pl-5 pt-4 sm:pt-0 border-t sm:border-t-0 border-slate-200">
+                  <div class="text-xs font-medium text-slate-500">全年預估實領（<span id="etf-res-freq" class="tabular-nums">4</span> 次 / 年）</div>
                   <div class="mt-1 flex items-baseline gap-1.5">
-                    <span class="text-sm font-semibold text-white/80">NT$</span>
-                    <output id="etf-res-annual-net" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white tabular-nums">109,960</output>
+                    <span class="text-sm font-medium text-slate-500">NT$</span>
+                    <output id="etf-res-annual-net" class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 tabular-nums">109,960</output>
                   </div>
-                  <div id="etf-res-annual-sub" class="mt-1.5 text-xs text-slate-300 tabular-nums">
-                    平均每月加薪約 9,163 元（全年 54C 合計 33,000 元）
-                  </div>
+                  <div id="etf-res-annual-sub" class="mt-1 text-xs text-slate-500 tabular-nums">平均每月現金流約 9,163 元（全年 54C 合計 33,000 元）</div>
                 </div>
               </div>
             </div>
 
-            <!-- 二代健保門檻雷達與免扣張數提示 -->
-            <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5 space-y-3">
+            <!-- 二代健保門檻進度 -->
+            <div class="rounded-xl border border-slate-200 bg-white p-4 space-y-2.5">
               <div class="flex items-center justify-between gap-2 text-xs">
-                <span class="font-bold text-slate-800">二代健保 2.11% 門檻雷達（只看 54C 股利＋5A 利息）</span>
-                <span class="font-bold tabular-nums text-slate-600"><span id="etf-radar-current">8,250</span> / 20,000 元</span>
+                <span class="font-semibold text-slate-700">二代健保 2.11% 起扣門檻（僅計 54C 股利＋5A 利息）</span>
+                <span class="font-semibold tabular-nums text-slate-600"><span id="etf-radar-current">8,250</span> / 20,000 元</span>
               </div>
-              <div class="w-full h-3 rounded-full bg-slate-200 overflow-hidden">
+              <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
                 <div id="etf-radar-bar" class="h-full bg-[#059669] transition-all duration-300" style="width: 41.3%"></div>
               </div>
-              <p id="etf-radar-tip" class="text-xs sm:text-[13px] font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-3.5 py-2.5 leading-relaxed tabular-nums"></p>
+              <p id="etf-radar-tip" class="text-xs text-slate-700 bg-slate-50 border border-slate-200 rounded-md px-3 py-2 leading-relaxed tabular-nums"></p>
             </div>
 
-            <!-- 視覺化配息結構長條圖 -->
-            <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <h3 class="text-sm font-bold text-slate-900">單次配息組成與扣除佔比</h3>
-                <span id="etf-bar-total-label" class="text-xs text-slate-500 tabular-nums">總配息 NT$ 27,500</span>
+            <!-- 配息結構條 -->
+            <div class="rounded-xl border border-slate-200 bg-white p-4">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <h3 class="text-sm font-bold text-slate-900">單次配息結構</h3>
+                <span id="etf-bar-total-label" class="text-xs text-slate-500 tabular-nums">總配息 27,500 元</span>
               </div>
-              <div class="w-full h-5 rounded-full bg-slate-100 overflow-hidden flex" role="img" aria-label="ETF 配息組成比例條">
+              <div class="w-full h-3.5 rounded-full bg-slate-100 overflow-hidden flex" role="img" aria-label="ETF 配息組成比例條">
                 <div id="etf-bar-exempt" class="bg-[#059669] h-full transition-all duration-300" style="width: 70%"></div>
-                <div id="etf-bar-54c-net" class="bg-blue-600 h-full transition-all duration-300" style="width: 29.96%"></div>
+                <div id="etf-bar-54c-net" class="bg-slate-700 h-full transition-all duration-300" style="width: 29.96%"></div>
                 <div id="etf-bar-cost" class="bg-amber-500 h-full transition-all duration-300" style="width: 0.04%"></div>
               </div>
-              <div class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
-                <div class="flex items-center justify-between bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-2">
-                  <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-2.5 h-2.5 rounded-full bg-[#059669]"></span>免稅平準金／價差</span>
-                  <span id="etf-leg-exempt" class="font-bold text-[#059669] tabular-nums">19,250</span>
-                </div>
-                <div class="flex items-center justify-between bg-blue-50/70 border border-blue-100 rounded-lg px-3 py-2">
-                  <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>54C 實領股利</span>
-                  <span id="etf-leg-54c" class="font-bold text-blue-700 tabular-nums">8,240</span>
-                </div>
-                <div class="flex items-center justify-between bg-amber-50/70 border border-amber-100 rounded-lg px-3 py-2">
-                  <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>健保＋匯費</span>
-                  <span id="etf-leg-cost" class="font-bold text-amber-700 tabular-nums">10</span>
-                </div>
+              <div class="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-xs tabular-nums">
+                <span class="inline-flex items-center gap-1.5 text-slate-700"><span class="w-2.5 h-2.5 rounded-sm bg-[#059669]"></span>免稅平準金／價差 <strong id="etf-leg-exempt" class="text-slate-900">19,250 元</strong></span>
+                <span class="inline-flex items-center gap-1.5 text-slate-700"><span class="w-2.5 h-2.5 rounded-sm bg-slate-700"></span>54C 實領股利 <strong id="etf-leg-54c" class="text-slate-900">8,240 元</strong></span>
+                <span class="inline-flex items-center gap-1.5 text-slate-700"><span class="w-2.5 h-2.5 rounded-sm bg-amber-500"></span>健保＋匯費 <strong id="etf-leg-cost" class="text-slate-900">10 元</strong></span>
               </div>
             </div>
 
-            <!-- 單次明細 vs 年度報稅節稅試算 -->
+            <!-- 單次明細與報稅比較 -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
-                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
-                  <h3 class="text-sm font-bold text-slate-900">單次配息入帳明細</h3>
-                  <span id="etf-nhi-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">免扣二代健保</span>
+                <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <h3 class="text-sm font-bold text-slate-900">單次入帳明細</h3>
+                  <span id="etf-nhi-badge" class="text-xs font-medium text-[#059669]">免扣二代健保</span>
                 </div>
                 <dl class="divide-y divide-slate-100 text-sm px-4 tabular-nums">
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">本次配息總額</dt><dd id="dt-etf-gross" class="font-semibold">27,500 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">其中 54C 應計費股利</dt><dd id="dt-etf-54c" class="font-semibold text-blue-700">8,250 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">免扣項（平準金／76W）</dt><dd id="dt-etf-exempt" class="font-semibold text-[#059669]">19,250 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">二代健保補充保費 (2.11%)</dt><dd id="dt-etf-nhi" class="font-semibold text-amber-700">0 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">跨行領息匯費</dt><dd id="dt-etf-fee" class="font-semibold text-amber-700">-10 元</dd></div>
-                  <div class="py-3 flex justify-between bg-emerald-50/60 -mx-4 px-4"><dt class="font-bold text-slate-900">實際入帳淨額</dt><dd id="dt-etf-net" class="font-extrabold text-[#059669] text-base">27,490 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">本次配息總額</dt><dd id="dt-etf-gross" class="font-medium">27,500 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">其中 54C 應計費股利</dt><dd id="dt-etf-54c" class="font-medium text-slate-900">8,250 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">免扣項（平準金／76W）</dt><dd id="dt-etf-exempt" class="font-medium text-slate-700">19,250 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">二代健保補充保費 (2.11%)</dt><dd id="dt-etf-nhi" class="font-medium text-slate-800">0 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">跨行領息匯費</dt><dd id="dt-etf-fee" class="font-medium text-slate-800">-10 元</dd></div>
+                  <div class="py-3 flex justify-between bg-emerald-50/50 -mx-4 px-4"><dt class="font-bold text-slate-900">實際入帳淨額</dt><dd id="dt-etf-net" class="font-bold text-[#059669]">27,490 元</dd></div>
                 </dl>
               </div>
 
               <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
-                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                <div class="px-4 py-2.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
                   <h3 class="text-sm font-bold text-slate-900">年度 54C 報稅比較</h3>
-                  <span id="etf-tax-rec-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800">合併計稅較划算</span>
+                  <span id="etf-tax-rec-badge" class="text-xs font-medium text-slate-700">合併計稅較划算</span>
                 </div>
                 <dl class="divide-y divide-slate-100 text-sm px-4 tabular-nums">
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">全年 54C 應稅股利</dt><dd id="dt-tax-annual-54c" class="font-semibold">33,000 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">合併計稅 8.5% 抵減額</dt><dd id="dt-tax-credit" class="font-semibold text-[#059669]">-2,805 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">方案 A：合併計稅淨稅負</dt><dd id="dt-tax-merge" class="font-bold text-slate-900">1,155 元</dd></div>
-                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">方案 B：28% 分離課稅</dt><dd id="dt-tax-separate" class="font-semibold text-slate-700">9,240 元</dd></div>
-                  <div class="py-3 bg-blue-50/60 -mx-4 px-4 text-xs text-blue-900 leading-relaxed" id="dt-tax-advice">
-                    以 12% 稅率試算，選擇「合併計稅」比分離課稅多省 8,085 元。
-                  </div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">全年 54C 應稅股利</dt><dd id="dt-tax-annual-54c" class="font-medium">33,000 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">合併計稅 8.5% 抵減額</dt><dd id="dt-tax-credit" class="font-medium text-[#059669]">-2,805 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">方案 A：合併計稅淨稅負</dt><dd id="dt-tax-merge" class="font-semibold text-slate-900">1,155 元</dd></div>
+                  <div class="py-2.5 flex justify-between"><dt class="text-slate-600">方案 B：28% 分離課稅</dt><dd id="dt-tax-separate" class="font-medium text-slate-700">9,240 元</dd></div>
+                  <div class="py-3 bg-slate-50 -mx-4 px-4 text-xs text-slate-600 leading-relaxed" id="dt-tax-advice">以 12% 稅率試算，選合併計稅比分離課稅少繳 8,085 元。</div>
                 </dl>
               </div>
             </div>
@@ -525,55 +427,55 @@
 
       <!-- TAB 2：免扣二代健保最大張數反推 -->
       <div role="tabpanel" id="panel-safe" aria-labelledby="tab-btn-safe" hidden>
-        <div class="p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+        <div class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
           <form id="safe-form" class="lg:col-span-5 space-y-5">
-            <h2 class="text-base font-bold text-slate-900 border-b border-slate-100 pb-3">反推免扣二代健保持股上限</h2>
+            <h2 class="text-sm font-bold text-slate-900 border-b border-slate-100 pb-2.5">反推免扣二代健保持股上限</h2>
             <div>
-              <label for="safe-div-per-share" class="block text-sm font-semibold text-slate-800 mb-1.5">單次每股配息金額（元）</label>
-              <input type="number" inputmode="decimal" id="safe-div-per-share" value="0.55" min="0.01" step="0.01" class="w-full min-h-[46px] px-3.5 py-2 text-lg font-bold tabular-nums border border-slate-300 rounded-xl">
+              <label for="safe-div-per-share" class="block text-sm font-medium text-slate-800 mb-1.5">單次每股配息（元）</label>
+              <input type="number" inputmode="decimal" id="safe-div-per-share" value="0.55" min="0.01" step="0.01" class="w-full min-h-[44px] px-3.5 py-2 text-lg font-bold tabular-nums border border-slate-300 rounded-lg">
             </div>
             <div>
               <div class="flex justify-between mb-1.5">
-                <label for="safe-ratio-54c" class="text-sm font-semibold text-slate-800">54C 股利所得佔比</label>
-                <span id="safe-ratio-label" class="text-sm font-extrabold text-blue-700 tabular-nums">30%</span>
+                <label for="safe-ratio-54c" class="text-sm font-medium text-slate-800">54C 股利所得佔比</label>
+                <strong id="safe-ratio-label" class="text-sm text-slate-900 tabular-nums">30%</strong>
               </div>
-              <input type="range" id="safe-ratio-54c" min="5" max="100" step="1" value="30" class="fintech-slider">
+              <input type="range" id="safe-ratio-54c" min="5" max="100" step="1" value="30" class="ledger-slider">
             </div>
             <div>
-              <label for="safe-etf-price" class="block text-sm font-semibold text-slate-800 mb-1.5">ETF 參考市價（估算所需投入本金）</label>
+              <label for="safe-etf-price" class="block text-sm font-medium text-slate-800 mb-1.5">ETF 參考市價（估算本金用）</label>
               <div class="relative">
-                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm font-semibold text-slate-500">NT$</span>
-                <input type="number" inputmode="decimal" id="safe-etf-price" value="23.5" min="1" step="0.1" class="w-full min-h-[46px] pl-12 pr-10 py-2 text-lg font-bold tabular-nums border border-slate-300 rounded-xl">
-                <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">元</span>
+                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm text-slate-400">NT$</span>
+                <input type="number" inputmode="decimal" id="safe-etf-price" value="23.5" min="1" step="0.1" class="w-full min-h-[44px] pl-12 pr-9 py-2 text-lg font-bold tabular-nums border border-slate-300 rounded-lg">
+                <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-sm text-slate-400">元</span>
               </div>
             </div>
           </form>
 
           <div class="lg:col-span-7 space-y-5">
-            <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white p-5 sm:p-6 shadow-md">
-              <div class="text-xs font-medium text-slate-400">單次 54C 控制在 19,999 元以下（免扣 2.11%）</div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-5">
+              <div class="text-xs text-slate-500">將單次 54C 控制在 19,999 元以下（免扣 2.11%）</div>
               <div class="mt-2 flex flex-wrap items-baseline gap-2">
-                <output id="safe-max-lots" class="text-3xl sm:text-4xl font-extrabold text-emerald-400 tabular-nums">121 張 206 股</output>
-                <span id="safe-max-shares" class="text-sm text-slate-300 tabular-nums">（121,206 股）</span>
+                <output id="safe-max-lots" class="text-3xl font-bold text-[#059669] tabular-nums">121 張 206 股</output>
+                <span id="safe-max-shares" class="text-sm text-slate-500 tabular-nums">（121,206 股）</span>
               </div>
-              <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-slate-700/80 text-xs text-slate-300 tabular-nums">
-                <div>安全上限單次可領總配息：<strong id="safe-max-gross" class="text-white text-sm">66,663 元</strong></div>
-                <div>約需投入參考本金：<strong id="safe-max-capital" class="text-white text-sm">2,848,341 元</strong></div>
+              <div class="mt-4 pt-3.5 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-600 tabular-nums">
+                <div>上限單次總配息：<strong id="safe-max-gross" class="text-slate-900 text-sm">66,663 元</strong></div>
+                <div>參考投入本金：<strong id="safe-max-capital" class="text-slate-900 text-sm">2,848,341 元</strong></div>
               </div>
             </div>
 
             <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
               <div class="px-4 py-3 bg-slate-50 border-b border-slate-200">
-                <h3 class="text-sm font-bold text-slate-900">不同 54C 佔比下之「免扣二代健保最大張數」對照</h3>
+                <h3 class="text-sm font-bold text-slate-900">不同 54C 佔比對應之免扣最大整張數</h3>
               </div>
               <div class="overflow-x-auto">
                 <table class="w-full text-left text-sm tabular-nums border-collapse">
                   <thead class="bg-slate-50/60 border-b border-slate-200 text-xs text-slate-500">
                     <tr>
-                      <th scope="col" class="py-2.5 px-4">54C 股利佔比</th>
-                      <th scope="col" class="py-2.5 px-4 text-right">免扣最大整張數</th>
+                      <th scope="col" class="py-2.5 px-4">54C 佔比</th>
+                      <th scope="col" class="py-2.5 px-4 text-right">免扣最大整張</th>
                       <th scope="col" class="py-2.5 px-4 text-right">單次最高總配息</th>
-                      <th scope="col" class="py-2.5 px-4 text-right">參考投入本金</th>
+                      <th scope="col" class="py-2.5 px-4 text-right">參考本金</th>
                     </tr>
                   </thead>
                   <tbody id="safe-compare-tbody" class="divide-y divide-slate-100"></tbody>
@@ -584,23 +486,23 @@
         </div>
       </div>
 
-      <!-- TAB 3：常見配息與 54C 扣繳速查表 -->
+      <!-- TAB 3：速查表 -->
       <div role="tabpanel" id="panel-ref" aria-labelledby="tab-btn-ref" hidden>
-        <div class="p-4 sm:p-6 lg:p-8 space-y-4">
+        <div class="p-4 sm:p-6 space-y-4">
           <div>
-            <h2 id="etf-ref-caption" class="text-lg font-bold text-slate-900">常見單次配息金額 × 54C 佔比二代健保速查表</h2>
-            <p class="mt-1 text-xs sm:text-sm text-slate-600">直接對照不同單次總配息在不同 54C 比例下須繳納的 2.11% 二代健保補充保費（門檻為 54C 達 20,000 元）。</p>
+            <h2 id="etf-ref-caption" class="text-base font-bold text-slate-900">單次配息總額 × 54C 佔比二代健保對照表</h2>
+            <p class="mt-1 text-xs text-slate-500">門檻以 54C 金額達 20,000 元計收 2.11%，點「帶入微調」可回前頁調整張數與匯費。</p>
           </div>
-          <div tabindex="0" role="region" aria-labelledby="etf-ref-caption" class="quick-table-wrapper rounded-xl border border-slate-200 bg-white">
+          <div tabindex="0" role="region" aria-labelledby="etf-ref-caption" class="quick-table-wrapper rounded-lg border border-slate-200 bg-white">
             <table class="responsive-data-table w-full text-left border-collapse">
               <caption class="sr-only">常見單次配息總額在不同 54C 佔比下之二代健保補充保費速查表</caption>
-              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-600">
+              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-600">
                 <tr>
-                  <th scope="col" class="py-3.5 px-4">單次配息總額</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">54C 佔 30%（多數高息 ETF）</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">54C 佔 50%（平衡型 ETF）</th>
-                  <th scope="col" class="py-3.5 px-4 text-right">54C 佔 100%（個股股利）</th>
-                  <th scope="col" class="py-3.5 px-4 text-center">操作</th>
+                  <th scope="col" class="py-3 px-4">單次配息總額</th>
+                  <th scope="col" class="py-3 px-4 text-right">54C 佔 30%（高息 ETF）</th>
+                  <th scope="col" class="py-3 px-4 text-right">54C 佔 50%</th>
+                  <th scope="col" class="py-3 px-4 text-right">54C 佔 100%（個股）</th>
+                  <th scope="col" class="py-3 px-4 text-center">操作</th>
                 </tr>
               </thead>
               <tbody id="etf-ref-tbody" class="divide-y divide-slate-100 text-sm tabular-nums"></tbody>
@@ -610,215 +512,146 @@
       </div>
     </section>
 
-    <!-- 高單價金融分潤導購卡片 -->
-    <section aria-labelledby="affiliate-etf-title" class="rounded-2xl bg-[#0F172A] text-white p-5 sm:p-7 shadow-sm border border-slate-800">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-        <div class="space-y-2 max-w-2xl">
-          <div class="inline-flex items-center gap-2 text-[11px] font-semibold tracking-wide text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 rounded-md px-2.5 py-0.5">
-            精選存股工具・含合作推薦連結
-          </div>
-          <h2 id="affiliate-etf-title" class="text-lg sm:text-xl font-bold text-white leading-snug">
-            💡 存 ETF 領息別被手續費與匯費吃掉報酬！2027 定期定額 1 元券商與免匯費交割戶整理
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            選擇定期定額手續費均一價 1 元的數位券商，搭配高利活存交割銀行與 ETF 保管銀行設定，讓每一筆股息都實實在在入袋滾複利。
-          </p>
+    <!-- 金融比較延伸卡 -->
+    <section aria-labelledby="affiliate-etf-title" class="rounded-xl bg-white border border-slate-200 p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1 max-w-2xl">
+          <div class="text-xs text-slate-500">延伸整理 · 含合作推薦連結</div>
+          <h2 id="affiliate-etf-title" class="text-base font-bold text-slate-900">2027 定期定額 1 元券商與熱門 ETF 保管銀行整理</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">確認交割帳戶與 ETF 保管銀行是否相同可省下每期 10 元跨行匯費；小額存股亦可比較定期定額 1 元手續費方案。</p>
         </div>
-        <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 lg:w-72">
-          <a href="#affiliate-etf-1" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-bold shadow-sm transition text-center">
-            <span>2027 定期定額 1 元券商推薦</span><span aria-hidden="true">→</span>
-          </a>
-          <a href="#affiliate-etf-2" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] text-sm font-bold transition text-center">
-            <span>熱門高股息 ETF 保管銀行一覽</span><span aria-hidden="true">→</span>
-          </a>
+        <div class="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0 md:w-64">
+          <a href="#affiliate-etf-1" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition text-center">定期定額 1 元券商整理</a>
+          <a href="#affiliate-etf-2" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-sm font-medium transition text-center">高股息 ETF 保管銀行表</a>
         </div>
       </div>
     </section>
 
     <!-- AdSense Slot 2 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[250px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-6 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[250px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（計算結果下方 Responsive Display 250px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
 
-    <!-- SEO FAQ 專區 -->
-    <section id="faq-section" aria-labelledby="faq-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
-        <div>
-          <h2 id="faq-heading" class="text-xl font-bold text-slate-900">ETF 配息與二代健保補充保費常見問題（FAQ）</h2>
-          <p class="mt-1 text-xs sm:text-sm text-slate-500">看懂 54C、收益平準金、單筆 2 萬元門檻、10 元匯費與 8.5% 抵減稅額規則。</p>
-        </div>
-        <button type="button" id="btn-toggle-all-faq" aria-expanded="false" class="self-start sm:self-auto min-h-[38px] px-3.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 cursor-pointer shrink-0">全部展開</button>
+    <!-- FAQ -->
+    <section id="faq-section" aria-labelledby="faq-heading" class="bg-white rounded-xl border border-slate-200 p-5 sm:p-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 border-b border-slate-100">
+        <h2 id="faq-heading" class="text-lg font-bold text-slate-900">ETF 配息與二代健保常見問題</h2>
+        <button type="button" id="btn-toggle-all-faq" aria-expanded="false" class="self-start sm:self-auto px-3 py-1 rounded-md border border-slate-200 bg-white hover:bg-slate-50 text-xs font-medium text-slate-600 cursor-pointer shrink-0">全部展開</button>
       </div>
       <div class="divide-y divide-slate-200 mt-1">
         <details class="faq-item py-4" open>
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q1：ETF 單次配息超過 20,000 元就一定會被扣 2.11% 二代健保補充保費嗎？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>ETF 單次配息超過 20,000 元就一定會被扣 2.11% 二代健保補充保費嗎？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            不一定。二代健保補充保費並非以總配息金額判斷，而是只計算同一檔 ETF 單次收益分配中屬於「<strong>國內股利所得（54C）</strong>」與「<strong>利息所得（5A）</strong>」的合計金額。只有當該應計費金額達到 <strong>20,000 元（含）以上</strong>時，才會就該部分全額扣繳 2.11%；屬於收益平準金與已實現資本利得（76W）的部分則完全不計入。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">不一定。二代健保補充保費並非以總配息金額判斷，而是只計算同一檔 ETF 單次收益分配中屬於國內股利所得（54C）與利息所得（5A）的合計金額。只有當該應計費金額達到 20,000 元（含）以上時，才會就該部分全額扣繳 2.11%；收益平準金與已實現資本利得（76W）不計入。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q2：ETF 配息通知書上的 54C、76W 與收益平準金有什麼差別？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>ETF 配息通知書上的 54C、76W 與收益平準金有什麼差別？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            <strong>54C</strong> 代表國內成分股配發的股利所得，需計入年度綜合所得稅並納入二代健保 2 萬元門檻計算；<strong>76W（財產交易所得）</strong>屬於基金買賣台股成分股的已實現資本利得，目前免徵個人所得稅與二代健保；<strong>收益平準金</strong>則屬於投資人申購本金的分配調整，同樣不課所得稅也不計收二代健保補充保費。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">54C 代表國內成分股配發的股利所得，需計入年度綜合所得稅並納入二代健保 2 萬元門檻計算；76W（財產交易所得）為基金買賣台股成分股的已實現資本利得，免徵個人所得稅與二代健保；收益平準金屬於申購本金之分配調整，同樣不課所得稅也不計收補充保費。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q3：同一檔季配或月配 ETF 一年領超過 2 萬元，會合併計算二代健保嗎？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>同一檔季配或月配 ETF 一年領超過 2 萬元，會合併計算二代健保嗎？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            依現行《全民健康保險法》規定，股利所得的補充保費以「同一人、同一檔標的、單次給付金額」獨立認定，不與同年度其他除息次數合併計算。例如季配 ETF 每季 54C 領 18,000 元，全年合計 72,000 元，但因每次單筆皆未達 20,000 元，四次都免扣補充保費。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">依現行《全民健康保險法》規定，股利補充保費以同一人、同一檔標的、單次給付金額獨立認定，不與同年度其他除息次數合併。若季配 ETF 每季 54C 皆未達 20,000 元，四次都免扣補充保費。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q4：領 ETF 配息每次都會被扣 10 元匯費嗎？怎麼省下這筆費用？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>領 ETF 配息每次都會被扣 10 元匯費嗎？怎麼省下這筆費用？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            若您的證券交割／配息銀行帳號與該檔 ETF 的「保管銀行」不同，每次配息入帳通常會扣除 10 元跨行匯費（月配型一年就被扣 120 元）。只要向該檔 ETF 的發行投信申請「變更配息帳號」為同一家保管銀行帳戶，即可免除每次 10 元匯費。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">若配息銀行帳號與該檔 ETF 的保管銀行不同，每次配息入帳通常會扣 10 元跨行匯費。向發行投信申請變更配息帳號為同一家保管銀行帳戶，即可免除每次 10 元匯費。</div>
         </details>
         <details class="faq-item py-4">
-          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669]">
-            <span>Q5：ETF 的 54C 股利所得報稅選「合併計稅 8.5% 抵減」還是「28% 分離課稅」比較划算？</span>
-            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-[15px] font-semibold text-slate-900 hover:text-[#059669]">
+            <span>ETF 的 54C 股利報稅選「合併計稅 8.5% 抵減」還是「28% 分離課稅」比較划算？</span>
+            <svg class="faq-chevron w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
           </summary>
-          <div class="pt-3 text-sm text-slate-600 leading-relaxed">
-            一般而言，綜合所得稅適用稅率在 <strong>5%、12% 或 20%</strong> 的投資人，選擇「合併計稅」並享有 54C 股利總額 <strong>8.5% 可抵減稅額</strong>（每戶上限 8 萬元，對應約 94.1 萬元股利）最划算，5% 稅率族群甚至可淨退稅 3.5%；若您的邊際稅率達 <strong>30% 或 40%</strong>，則改採「28% 分離課稅」通常更省稅。
-          </div>
+          <div class="pt-2.5 text-sm text-slate-600 leading-relaxed">綜合所得稅率在 5%、12% 或 20% 時，通常選合併計稅並享 54C 股利總額 8.5% 可抵減稅額（每戶上限 8 萬元）較有利，5% 稅率甚至可退稅 3.5%；若邊際稅率達 30% 或 40%，改採 28% 分離課稅通常較省稅。</div>
         </details>
       </div>
     </section>
 
-    <!-- 站內延伸工具互相導流 -->
-    <section aria-labelledby="related-tools-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
-      <div class="flex items-center justify-between gap-2 mb-4">
-        <h2 id="related-tools-heading" class="text-base sm:text-lg font-bold text-slate-900">站內延伸理財試算工具</h2>
-        <a href="../" class="text-xs font-semibold text-[#059669] hover:text-emerald-800 whitespace-nowrap">查看全部工具 →</a>
+    <!-- 站內延伸連結 -->
+    <section aria-labelledby="related-tools-heading" class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="flex items-center justify-between gap-2 mb-3.5">
+        <h2 id="related-tools-heading" class="text-sm font-bold text-slate-900">其他試算工具</h2>
+        <a href="../" class="text-xs font-medium text-slate-500 hover:text-slate-900">工具總覽</a>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <a href="../stock-fee/" class="group block rounded-xl border border-slate-200 hover:border-[#059669] bg-slate-50/70 hover:bg-emerald-50/40 p-4 transition">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-bold text-[#059669]">進場成本試算</span>
-            <span class="text-xs font-semibold text-slate-400 group-hover:text-[#059669] transition">前往試算 →</span>
-          </div>
-          <div class="mt-1.5 text-base font-bold text-slate-900 group-hover:text-[#059669] transition">台股手續費與損益試算</div>
-          <p class="mt-1 text-xs text-slate-600 leading-relaxed">買賣股票、股票 ETF（0.1%）或債券 ETF（0% 免稅）前，先算清電子下單折數、最低手續費與損益兩平保本價。</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <a href="../stock-fee/" class="block rounded-lg border border-slate-200 hover:border-slate-400 p-4 transition">
+          <div class="text-sm font-bold text-slate-900">台股手續費與損益試算</div>
+          <p class="mt-1 text-xs text-slate-600 leading-relaxed">計算股票、股票 ETF（0.1%）或債券 ETF（免稅）之電子折數手續費、交割款與損益兩平賣價。</p>
         </a>
-        <a href="../salary/" class="group block rounded-xl border border-slate-200 hover:border-[#059669] bg-slate-50/70 hover:bg-emerald-50/40 p-4 transition">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-bold text-[#059669]">本業現金流規劃</span>
-            <span class="text-xs font-semibold text-slate-400 group-hover:text-[#059669] transition">前往試算 →</span>
-          </div>
-          <div class="mt-1.5 text-base font-bold text-slate-900 group-hover:text-[#059669] transition">2027 台灣薪資、勞健保與年終計算機</div>
-          <p class="mt-1 text-xs text-slate-600 leading-relaxed">整合 2027 最低工資 30,900 元與勞保 13% 新制，試算每月實領淨額、勞退自提節稅與年終獎金二代健保門檻。</p>
+        <a href="../salary/" class="block rounded-lg border border-slate-200 hover:border-slate-400 p-4 transition">
+          <div class="text-sm font-bold text-slate-900">2027 台灣薪資、勞健保與年終計算機</div>
+          <p class="mt-1 text-xs text-slate-600 leading-relaxed">依 116 年最低工資 30,900 元與勞保 13% 新制，試算每月實領、雇主成本與年終獎金扣繳門檻。</p>
         </a>
       </div>
     </section>
 
     <!-- AdSense Slot 3 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（頁尾上方 Banner 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
   </main>
 
-  <footer class="mt-8 bg-[#0F172A] text-slate-300 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <div class="text-sm font-bold text-white">MoneyCalc 台灣理財試算｜ETF 配息與二代健保計算機</div>
-          <p class="text-xs text-slate-400">依衛福部健保署二代健保與財政部股利課稅規則製作，僅供投資理財試算參考。</p>
+  <footer class="mt-8 bg-white border-t border-slate-200 text-slate-600">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="text-xs text-slate-500">
+          <span class="font-semibold text-slate-800">MoneyCalc 台灣理財試算</span>
+          <span class="mx-2 text-slate-300">|</span>
+          <span>依現行二代健保與股利所得稅規則製作，僅供試算參考。</span>
         </div>
-        <nav aria-label="網站法規與政策資訊" class="flex flex-wrap items-center gap-2 sm:gap-3">
-          <button type="button" data-open-modal="modal-about" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">關於本站</button>
-          <button type="button" data-open-modal="modal-privacy" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">隱私權政策</button>
-          <button type="button" data-open-modal="modal-disclaimer" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">免責聲明</button>
+        <nav aria-label="網站政策" class="flex flex-wrap items-center gap-4 text-xs font-medium">
+          <button type="button" data-open-modal="modal-about" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">關於本站</button>
+          <button type="button" data-open-modal="modal-privacy" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">隱私權政策</button>
+          <button type="button" data-open-modal="modal-disclaimer" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">免責聲明</button>
         </nav>
       </div>
-      <div class="mt-6 pt-5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-500">
-        <span>&copy; 2026–2027 MoneyCalc 台灣理財試算. All rights reserved.</span>
-        <div class="flex flex-wrap gap-3">
-          <a href="../" class="hover:text-slate-300">工具總覽</a>
-          <a href="../salary/" class="hover:text-slate-300">薪資勞健保計算機</a>
-          <a href="./" class="hover:text-slate-300">ETF 配息二代健保</a>
-          <a href="../stock-fee/" class="hover:text-slate-300">台股手續費損益</a>
+      <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
+        <span>&copy; 2026–2027 MoneyCalc</span>
+        <div class="flex flex-wrap gap-4">
+          <a href="../" class="hover:text-slate-700">工具總覽</a>
+          <a href="../salary/" class="hover:text-slate-700">薪資勞健保</a>
+          <a href="./" class="hover:text-slate-700">ETF 配息健保</a>
+          <a href="../stock-fee/" class="hover:text-slate-700">台股手續費</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- 合規彈窗 -->
   <dialog id="modal-about" closedby="any" aria-labelledby="modal-about-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-about-title" class="text-lg font-bold text-slate-900">關於本站</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p><strong>MoneyCalc 台灣理財試算</strong>致力於提供台灣上班族與投資人免費、準確、無須註冊的純前端財稅計算機，包含薪資勞健保、ETF 配息二代健保與台股交易成本試算。</p>
-      <p>所有試算邏輯皆於瀏覽器本機端即時執行，不蒐集亦不上傳您的持股張數或金額資料。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-about-title" class="text-base font-bold text-slate-900">關於本站</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>MoneyCalc 提供免費、免註冊的純前端台灣財稅試算工具，所有金額僅在您的瀏覽器本地即時計算，絕不上傳伺服器。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form></div>
   </dialog>
-
   <dialog id="modal-privacy" closedby="any" aria-labelledby="modal-privacy-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-privacy-title" class="text-lg font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>本站所有輸入數據僅存於您的瀏覽器記憶體內即時運算，不會回傳伺服器。</p>
-      <p>本站可能透過 Google AdSense 放送廣告，Google 等第三方供應商會使用 Cookie（含 DoubleClick DART Cookie）依瀏覽紀錄提供廣告；您可隨時於 https://adssettings.google.com/ 管理或停用個人化廣告。頁面推薦按鈕可能包含聯盟行銷連結，不影響使用者成本或計算中立性。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-privacy-title" class="text-base font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>您輸入的持股張數與金額僅在瀏覽器記憶體中運算，本站不會蒐集或回傳任何資料。本站可能透過 Google AdSense 放送廣告並使用 Cookie（含 DoubleClick DART Cookie），您可隨時至 https://adssettings.google.com/ 管理廣告偏好。頁面部分外部連結可能含合作分潤，不影響您的費用與計算結果。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form></div>
   </dialog>
-
   <dialog id="modal-disclaimer" closedby="any" aria-labelledby="modal-disclaimer-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-disclaimer-title" class="text-lg font-bold text-slate-900">免責聲明</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
-    </div>
-    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>本工具之 ETF 配息、二代健保補充保費與股利所得稅試算僅供理財規劃參考，不構成任何投資推薦或稅務申報意見。各檔 ETF 每期實際配息金額、54C 股利所得佔比、海外所得（71）與扣繳明細，請一律以投信官網正式公告及「收益分配通知書」為準。</p>
-    </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">我已了解</button></form>
-    </div>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0"><h2 id="modal-disclaimer-title" class="text-base font-bold text-slate-900">免責聲明</h2><form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form></div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"><p>本試算僅供個人投資規劃參考，不構成投資推薦或稅務申報意見。各檔 ETF 實際配息、54C 佔比、海外所得與扣繳明細，請以投信正式公告及收益分配通知書為準。</p></div>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0"><form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">了解</button></form></div>
   </dialog>
 
-  <div id="copy-toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs sm:text-sm font-semibold shadow-lg border border-slate-700 opacity-0 translate-y-2 transition-all duration-200"></div>
+  <div id="copy-toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-lg bg-[#0F172A] text-white text-xs font-medium shadow-md opacity-0 translate-y-2 transition-all duration-200"></div>
 
   <script>
-    /**
-     * ============================================================================
-     * CONFIG_ETF_2027：2027 台灣 ETF 配息、二代健保與股利稅務核心參數
-     * ============================================================================
-     */
     const CONFIG_ETF_2027 = {
-      sharesPerLot: 1000,               // 台股 1 張 = 1,000 股
-      nhi2ndGen: {
-        rate: 0.0211,                   // 二代健保補充保費費率 2.11%
-        threshold: 20000,               // 單筆 54C 股利＋5A 利息起扣門檻（元）
-        singleCap: 10000000             // 單次計費上限（1,000 萬元）
-      },
-      dividendTax: {
-        mergeCreditRate: 0.085,         // 合併計稅可抵減稅額比例 8.5%
-        mergeCreditCap: 80000,          // 每戶股利可抵減稅額上限 80,000 元
-        separateTaxRate: 0.28           // 分離課稅單一稅率 28%
-      },
+      sharesPerLot: 1000,
+      nhi2ndGen: { rate: 0.0211, threshold: 20000, singleCap: 10000000 },
+      dividendTax: { mergeCreditRate: 0.085, mergeCreditCap: 80000, separateTaxRate: 0.28 },
       presets: {
         highdiv30: { divPerShare: 0.55, ratio54c: 30, freq: 4 },
         highdiv55: { divPerShare: 0.90, ratio54c: 55, freq: 4 },
@@ -829,14 +662,8 @@
     };
 
     const fmt = (n) => Math.round(n).toLocaleString('zh-TW');
-    const parseIntSafe = (v) => {
-      const n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10);
-      return Number.isFinite(n) && n >= 0 ? n : 0;
-    };
-    const parseFloatSafe = (v) => {
-      const n = parseFloat(v);
-      return Number.isFinite(n) && n >= 0 ? n : 0;
-    };
+    const parseIntSafe = (v) => { const n = parseInt(String(v || '').replace(/[^\d]/g, ''), 10); return Number.isFinite(n) && n >= 0 ? n : 0; };
+    const parseFloatSafe = (v) => { const n = parseFloat(v); return Number.isFinite(n) && n >= 0 ? n : 0; };
 
     function calculateEtfDividend({ totalShares, divPerShare, ratio54cPct, freq, remitFee, marginalTaxRate }) {
       const gross = Math.round(totalShares * divPerShare);
@@ -850,98 +677,58 @@
       const appliedRemitFee = gross > 0 ? Math.min(remitFee, gross) : 0;
       const net = Math.max(0, gross - nhiFee - appliedRemitFee);
 
-      // 安全免扣上限股數：使 amount54c <= 19,999
       const perShare54c = divPerShare * ratio54c;
-      const maxSafeShares = perShare54c > 0
-        ? Math.floor((CONFIG_ETF_2027.nhi2ndGen.threshold - 1) / perShare54c)
-        : Infinity;
+      const maxSafeShares = perShare54c > 0 ? Math.floor((CONFIG_ETF_2027.nhi2ndGen.threshold - 1) / perShare54c) : Infinity;
 
       const annualNet = net * freq;
       const annual54c = amount54c * freq;
-      const mergeCredit = Math.min(
-        Math.round(annual54c * CONFIG_ETF_2027.dividendTax.mergeCreditRate),
-        CONFIG_ETF_2027.dividendTax.mergeCreditCap
-      );
+      const mergeCredit = Math.min(Math.round(annual54c * CONFIG_ETF_2027.dividendTax.mergeCreditRate), CONFIG_ETF_2027.dividendTax.mergeCreditCap);
       const mergeTaxNet = Math.round(annual54c * marginalTaxRate) - mergeCredit;
       const separateTaxNet = Math.round(annual54c * CONFIG_ETF_2027.dividendTax.separateTaxRate);
 
-      return {
-        totalShares, divPerShare, ratio54cPct, freq, gross, amount54c, amountExempt,
-        nhiTriggered, nhiFee, appliedRemitFee, net, maxSafeShares,
-        annualNet, annual54c, mergeCredit, mergeTaxNet, separateTaxNet, marginalTaxRate
-      };
+      return { totalShares, divPerShare, ratio54cPct, freq, gross, amount54c, amountExempt, nhiTriggered, nhiFee, appliedRemitFee, net, maxSafeShares, annualNet, annual54c, mergeCredit, mergeTaxNet, separateTaxNet, marginalTaxRate };
     }
 
-    const state = {
-      lots: 50, oddShares: 0, divPerShare: 0.55, ratio54c: 30, freq: 4, remitFee: 10, marginalTaxRate: 0.12,
-      safeDiv: 0.55, safeRatio: 30, safePrice: 23.5,
-      lastResult: null
-    };
-
+    const state = { lots: 50, oddShares: 0, divPerShare: 0.55, ratio54c: 30, freq: 4, remitFee: 10, marginalTaxRate: 0.12, safeDiv: 0.55, safeRatio: 30, safePrice: 23.5, lastResult: null };
     const $ = (id) => document.getElementById(id);
     const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
     const panels = { calc: $('panel-calc'), safe: $('panel-safe'), ref: $('panel-ref') };
 
     function switchTab(key, focusTab = false) {
-      tabs.forEach((btn) => {
-        const sel = btn.dataset.tab === key;
-        btn.setAttribute('aria-selected', String(sel));
-        btn.setAttribute('tabindex', sel ? '0' : '-1');
-        if (sel && focusTab) btn.focus();
-      });
+      tabs.forEach((btn) => { const sel = btn.dataset.tab === key; btn.setAttribute('aria-selected', String(sel)); btn.setAttribute('tabindex', sel ? '0' : '-1'); if (sel && focusTab) btn.focus(); });
       Object.entries(panels).forEach(([k, el]) => { el.hidden = k !== key; });
     }
 
     let toastTimer = null;
     function showToast(msg) {
-      const t = $('copy-toast');
-      t.textContent = msg;
-      t.classList.remove('opacity-0', 'translate-y-2');
-      t.classList.add('opacity-100', 'translate-y-0');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        t.classList.add('opacity-0', 'translate-y-2');
-        t.classList.remove('opacity-100', 'translate-y-0');
-      }, 2400);
+      const t = $('copy-toast'); t.textContent = msg; t.classList.remove('opacity-0', 'translate-y-2'); t.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.classList.add('opacity-0', 'translate-y-2'); t.classList.remove('opacity-100', 'translate-y-0'); }, 2200);
     }
 
     async function copyText(text, labelEl, defaultLabel) {
       try {
         if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
-        else {
-          const ta = document.createElement('textarea');
-          ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0';
-          document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
-        }
-        labelEl.textContent = '已複製明細！';
-        showToast('已複製 ETF 配息明細，可直接貼至 LINE 或 Threads');
-        setTimeout(() => { labelEl.textContent = defaultLabel; }, 2000);
-      } catch { showToast('複製失敗，請確認瀏覽器剪貼簿權限'); }
+        else { const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); }
+        labelEl.textContent = '已複製'; showToast('已複製試算明細');
+        setTimeout(() => { labelEl.textContent = defaultLabel; }, 1800);
+      } catch { showToast('複製失敗，請確認剪貼簿權限'); }
     }
 
     function formatLotsShares(shares) {
       if (!Number.isFinite(shares)) return '無上限（免扣）';
-      const l = Math.floor(shares / 1000);
-      const s = shares % 1000;
+      const l = Math.floor(shares / 1000); const s = shares % 1000;
       return s > 0 ? `${fmt(l)} 張 ${s} 股` : `${fmt(l)} 張`;
     }
 
     function renderCalc() {
       const totalShares = state.lots * CONFIG_ETF_2027.sharesPerLot + state.oddShares;
-      const r = calculateEtfDividend({
-        totalShares, divPerShare: state.divPerShare, ratio54cPct: state.ratio54c,
-        freq: state.freq, remitFee: state.remitFee, marginalTaxRate: state.marginalTaxRate
-      });
+      const r = calculateEtfDividend({ totalShares, divPerShare: state.divPerShare, ratio54cPct: state.ratio54c, freq: state.freq, remitFee: state.remitFee, marginalTaxRate: state.marginalTaxRate });
       state.lastResult = r;
 
       document.querySelectorAll('.preset-lots-btn').forEach((btn) => {
         const active = parseInt(btn.dataset.presetLots, 10) === state.lots && state.oddShares === 0;
-        btn.classList.toggle('bg-[#0F172A]', active);
-        btn.classList.toggle('text-white', active);
-        btn.classList.toggle('border-[#0F172A]', active);
-        btn.classList.toggle('bg-slate-50', !active);
-        btn.classList.toggle('text-slate-700', !active);
-        btn.classList.toggle('border-slate-200', !active);
+        btn.classList.toggle('bg-[#0F172A]', active); btn.classList.toggle('text-white', active); btn.classList.toggle('border-[#0F172A]', active);
+        btn.classList.toggle('bg-white', !active); btn.classList.toggle('text-slate-700', !active); btn.classList.toggle('border-slate-200', !active);
       });
 
       $('label-total-shares').textContent = `共 ${fmt(totalShares)} 股`;
@@ -958,29 +745,24 @@
       $('etf-res-annual-net').textContent = fmt(r.annualNet);
       $('etf-res-annual-sub').textContent = `平均每月現金流約 ${fmt(r.annualNet / 12)} 元（全年 54C 合計 ${fmt(r.annual54c)} 元）`;
 
-      // 門檻雷達
       $('etf-radar-current').textContent = fmt(r.amount54c);
-      const pct = Math.min(100, (r.amount54c / CONFIG_ETF_2027.nhi2ndGen.threshold) * 100);
-      $('etf-radar-bar').style.width = `${pct.toFixed(1)}%`;
+      $('etf-radar-bar').style.width = `${Math.min(100, (r.amount54c / CONFIG_ETF_2027.nhi2ndGen.threshold) * 100).toFixed(1)}%`;
       if (r.nhiTriggered) {
-        $('etf-radar-bar').className = 'h-full bg-rose-500 transition-all duration-300';
-        $('etf-radar-tip').className = 'text-xs sm:text-[13px] font-medium text-rose-900 bg-rose-50 border border-rose-200 rounded-lg px-3.5 py-2.5 leading-relaxed tabular-nums';
+        $('etf-radar-bar').className = 'h-full bg-rose-600 transition-all duration-300';
         const reduceShares = Math.max(0, totalShares - r.maxSafeShares);
-        $('etf-radar-tip').textContent = `⚠️ 單筆 54C（${fmt(r.amount54c)} 元）已達 20,000 元起扣點，將預扣 2.11% 二代健保 ${fmt(r.nhiFee)} 元！若將持股控制在 ${formatLotsShares(r.maxSafeShares)} 以下（少持 ${fmt(reduceShares)} 股）即可免扣。`;
+        $('etf-radar-tip').textContent = `單筆 54C（${fmt(r.amount54c)} 元）已達 20,000 元門檻，須扣繳 2.11% 二代健保 ${fmt(r.nhiFee)} 元。若將持股控制在 ${formatLotsShares(r.maxSafeShares)} 以下（少持 ${fmt(reduceShares)} 股）可免扣。`;
         $('etf-nhi-badge').textContent = '須扣 2.11% 健保';
-        $('etf-nhi-badge').className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800';
+        $('etf-nhi-badge').className = 'text-xs font-medium text-rose-700';
       } else {
         $('etf-radar-bar').className = 'h-full bg-[#059669] transition-all duration-300';
-        $('etf-radar-tip').className = 'text-xs sm:text-[13px] font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-3.5 py-2.5 leading-relaxed tabular-nums';
         const gap = CONFIG_ETF_2027.nhi2ndGen.threshold - r.amount54c;
-        const safeText = Number.isFinite(r.maxSafeShares) ? `最多可持有 ${formatLotsShares(r.maxSafeShares)} 仍免扣二代健保` : '54C 為 0%，任何張數均免扣二代健保';
-        $('etf-radar-tip').textContent = `✅ 免扣二代健保！距離 54C 門檻（20,000 元）還有 ${fmt(gap)} 元緩衝；以目前配息結構，${safeText}。`;
+        const safeText = Number.isFinite(r.maxSafeShares) ? `最多可持有 ${formatLotsShares(r.maxSafeShares)} 仍免扣` : '54C 為 0%，任何張數均免扣';
+        $('etf-radar-tip').textContent = `免扣二代健保，距離 54C 門檻（20,000 元）還有 ${fmt(gap)} 元緩衝；以目前條件，${safeText}。`;
         $('etf-nhi-badge').textContent = '免扣二代健保';
-        $('etf-nhi-badge').className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800';
+        $('etf-nhi-badge').className = 'text-xs font-medium text-[#059669]';
       }
 
-      // 長條圖
-      $('etf-bar-total-label').textContent = `總配息 NT$ ${fmt(r.gross)}`;
+      $('etf-bar-total-label').textContent = `總配息 ${fmt(r.gross)} 元`;
       const totalCost = r.nhiFee + r.appliedRemitFee;
       const net54c = Math.max(0, r.amount54c - totalCost);
       const pExempt = r.gross > 0 ? (r.amountExempt / r.gross) * 100 : 0;
@@ -993,7 +775,6 @@
       $('etf-leg-54c').textContent = `${fmt(net54c)} 元`;
       $('etf-leg-cost').textContent = `${fmt(totalCost)} 元`;
 
-      // 明細表
       $('dt-etf-gross').textContent = `${fmt(r.gross)} 元`;
       $('dt-etf-54c').textContent = `${fmt(r.amount54c)} 元`;
       $('dt-etf-exempt').textContent = `${fmt(r.amountExempt)} 元`;
@@ -1001,70 +782,55 @@
       $('dt-etf-fee').textContent = r.appliedRemitFee > 0 ? `-${fmt(r.appliedRemitFee)} 元` : '0 元';
       $('dt-etf-net').textContent = `${fmt(r.net)} 元`;
 
-      // 報稅比較
       $('dt-tax-annual-54c').textContent = `${fmt(r.annual54c)} 元`;
       $('dt-tax-credit').textContent = `-${fmt(r.mergeCredit)} 元`;
       $('dt-tax-merge').textContent = r.mergeTaxNet < 0 ? `可退稅 ${fmt(Math.abs(r.mergeTaxNet))} 元` : `${fmt(r.mergeTaxNet)} 元`;
-      $('dt-tax-merge').className = r.mergeTaxNet < 0 ? 'font-bold text-[#059669]' : 'font-bold text-slate-900';
+      $('dt-tax-merge').className = r.mergeTaxNet < 0 ? 'font-semibold text-[#059669]' : 'font-semibold text-slate-900';
       $('dt-tax-separate').textContent = `${fmt(r.separateTaxNet)} 元`;
 
       const mergeBetter = r.mergeTaxNet <= r.separateTaxNet;
       const diff = Math.abs(r.separateTaxNet - r.mergeTaxNet);
-      $('etf-tax-rec-badge').textContent = mergeBetter ? '合併計稅較划算' : '28% 分離課稅較省';
+      $('etf-tax-rec-badge').textContent = mergeBetter ? '合併計稅較有利' : '分離課稅較有利';
       $('dt-tax-advice').textContent = mergeBetter
-        ? `以 ${Math.round(r.marginalTaxRate * 100)}% 稅率試算，選擇「合併計稅（8.5% 抵減）」比分離課稅省下 ${fmt(diff)} 元。`
-        : `以 ${Math.round(r.marginalTaxRate * 100)}% 稅率試算，選擇「28% 分離課稅」比合併計稅省下 ${fmt(diff)} 元。`;
+        ? `以 ${Math.round(r.marginalTaxRate * 100)}% 稅率試算，選合併計稅（8.5% 抵減）比分離課稅少繳 ${fmt(diff)} 元。`
+        : `以 ${Math.round(r.marginalTaxRate * 100)}% 稅率試算，選 28% 分離課稅比合併計稅少繳 ${fmt(diff)} 元。`;
     }
 
     function renderSafeTab() {
       $('safe-ratio-label').textContent = `${state.safeRatio}%`;
       const per54c = state.safeDiv * (state.safeRatio / 100);
       const maxShares = per54c > 0 ? Math.floor((CONFIG_ETF_2027.nhi2ndGen.threshold - 1) / per54c) : 0;
-      const maxGross = Math.round(maxShares * state.safeDiv);
-      const maxCap = Math.round(maxShares * state.safePrice);
       $('safe-max-lots').textContent = maxShares > 0 ? formatLotsShares(maxShares) : '請輸入配息金額';
       $('safe-max-shares').textContent = maxShares > 0 ? `（${fmt(maxShares)} 股）` : '';
-      $('safe-max-gross').textContent = `${fmt(maxGross)} 元`;
-      $('safe-max-capital').textContent = `${fmt(maxCap)} 元`;
+      $('safe-max-gross').textContent = `${fmt(Math.round(maxShares * state.safeDiv))} 元`;
+      $('safe-max-capital').textContent = `${fmt(Math.round(maxShares * state.safePrice))} 元`;
 
-      const ratios = [10, 20, 30, 50, 75, 100];
-      $('safe-compare-tbody').innerHTML = ratios.map((pct) => {
+      $('safe-compare-tbody').innerHTML = [10, 20, 30, 50, 75, 100].map((pct) => {
         const p54 = state.safeDiv * (pct / 100);
         const s = p54 > 0 ? Math.floor((CONFIG_ETF_2027.nhi2ndGen.threshold - 1) / p54) : 0;
         const lots = Math.floor(s / 1000);
-        const gross = Math.round(lots * 1000 * state.safeDiv);
-        const cap = Math.round(lots * 1000 * state.safePrice);
         return `
-          <tr class="hover:bg-slate-50">
-            <th scope="row" class="py-2.5 px-4 font-semibold text-slate-900">54C 佔 ${pct}%</th>
-            <td class="py-2.5 px-4 text-right font-extrabold text-[#059669]">${fmt(lots)} 張</td>
-            <td class="py-2.5 px-4 text-right font-semibold text-slate-800">${fmt(gross)} 元</td>
-            <td class="py-2.5 px-4 text-right text-slate-600">${fmt(cap)} 元</td>
+          <tr class="hover:bg-slate-50/70">
+            <th scope="row" class="py-2.5 px-4 font-medium text-slate-900">54C 佔 ${pct}%</th>
+            <td class="py-2.5 px-4 text-right font-bold text-[#059669]">${fmt(lots)} 張</td>
+            <td class="py-2.5 px-4 text-right font-medium text-slate-800">${fmt(Math.round(lots * 1000 * state.safeDiv))} 元</td>
+            <td class="py-2.5 px-4 text-right text-slate-600">${fmt(Math.round(lots * 1000 * state.safePrice))} 元</td>
           </tr>
         `;
       }).join('');
     }
 
     function renderRefTab() {
-      const calcNhi = (gross, pct) => {
-        const a54c = Math.round(gross * pct / 100);
-        return a54c >= CONFIG_ETF_2027.nhi2ndGen.threshold
-          ? Math.round(a54c * CONFIG_ETF_2027.nhi2ndGen.rate)
-          : 0;
-      };
+      const calcNhi = (gross, pct) => { const a54c = Math.round(gross * pct / 100); return a54c >= CONFIG_ETF_2027.nhi2ndGen.threshold ? Math.round(a54c * CONFIG_ETF_2027.nhi2ndGen.rate) : 0; };
       $('etf-ref-tbody').innerHTML = CONFIG_ETF_2027.refGrossList.map((gross) => {
-        const n30 = calcNhi(gross, 30);
-        const n50 = calcNhi(gross, 50);
-        const n100 = calcNhi(gross, 100);
+        const n30 = calcNhi(gross, 30), n50 = calcNhi(gross, 50), n100 = calcNhi(gross, 100);
         return `
-          <tr class="hover:bg-slate-50/80 transition-colors">
-            <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">NT$ ${fmt(gross)}</th>
-            <td data-label="54C 佔 30%" class="py-3.5 px-4 text-right ${n30 ? 'text-rose-700 font-bold' : 'text-[#059669] font-semibold'}">${n30 ? `扣 ${fmt(n30)} 元` : '免扣 (0 元)'}</td>
-            <td data-label="54C 佔 50%" class="py-3.5 px-4 text-right ${n50 ? 'text-rose-700 font-bold' : 'text-[#059669] font-semibold'}">${n50 ? `扣 ${fmt(n50)} 元` : '免扣 (0 元)'}</td>
-            <td data-label="54C 佔 100%" class="py-3.5 px-4 text-right ${n100 ? 'text-rose-700 font-bold' : 'text-[#059669] font-semibold'}">${n100 ? `扣 ${fmt(n100)} 元` : '免扣 (0 元)'}</td>
-            <td class="py-3.5 px-4 text-center">
-              <button type="button" data-apply-gross="${gross}" class="apply-gross-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
-            </td>
+          <tr class="hover:bg-slate-50/70">
+            <th scope="row" class="py-3 px-4 font-semibold text-slate-900">NT$ ${fmt(gross)}</th>
+            <td data-label="54C 佔 30%" class="py-3 px-4 text-right ${n30 ? 'text-rose-700 font-semibold' : 'text-[#059669]'}">${n30 ? `扣 ${fmt(n30)} 元` : '免扣 (0 元)'}</td>
+            <td data-label="54C 佔 50%" class="py-3 px-4 text-right ${n50 ? 'text-rose-700 font-semibold' : 'text-[#059669]'}">${n50 ? `扣 ${fmt(n50)} 元` : '免扣 (0 元)'}</td>
+            <td data-label="54C 佔 100%" class="py-3 px-4 text-right ${n100 ? 'text-rose-700 font-semibold' : 'text-[#059669]'}">${n100 ? `扣 ${fmt(n100)} 元` : '免扣 (0 元)'}</td>
+            <td class="py-3 px-4 text-center"><button type="button" data-apply-gross="${gross}" class="apply-gross-btn w-full sm:w-auto min-h-[34px] px-3 py-1 rounded-md border border-slate-300 bg-white hover:bg-[#0F172A] hover:text-white hover:border-[#0F172A] text-slate-700 text-xs font-medium transition cursor-pointer">帶入微調</button></td>
           </tr>
         `;
       }).join('');
@@ -1081,119 +847,73 @@
         });
       });
 
-      document.querySelectorAll('.etf-preset-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const p = CONFIG_ETF_2027.presets[btn.dataset.etfPreset];
-          if (!p) return;
-          state.divPerShare = p.divPerShare;
-          state.ratio54c = p.ratio54c;
-          state.freq = p.freq;
-          $('input-div-per-share').value = String(p.divPerShare);
-          $('input-ratio-54c').value = String(p.ratio54c);
-          $('select-frequency').value = String(p.freq);
-          renderCalc();
-        });
-      });
+      document.querySelectorAll('.etf-preset-btn').forEach((btn) => btn.addEventListener('click', () => {
+        const p = CONFIG_ETF_2027.presets[btn.dataset.etfPreset]; if (!p) return;
+        state.divPerShare = p.divPerShare; state.ratio54c = p.ratio54c; state.freq = p.freq;
+        $('input-div-per-share').value = String(p.divPerShare); $('input-ratio-54c').value = String(p.ratio54c); $('select-frequency').value = String(p.freq);
+        renderCalc();
+      }));
 
       $('input-lots').addEventListener('input', (e) => { state.lots = parseIntSafe(e.target.value); renderCalc(); });
       $('input-odd-shares').addEventListener('input', (e) => { state.oddShares = Math.min(999, parseIntSafe(e.target.value)); renderCalc(); });
-      document.querySelectorAll('.preset-lots-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.lots = parseInt(btn.dataset.presetLots, 10);
-          state.oddShares = 0;
-          $('input-lots').value = String(state.lots);
-          $('input-odd-shares').value = '0';
-          renderCalc();
-        });
-      });
+      document.querySelectorAll('.preset-lots-btn').forEach((btn) => btn.addEventListener('click', () => {
+        state.lots = parseInt(btn.dataset.presetLots, 10); state.oddShares = 0;
+        $('input-lots').value = String(state.lots); $('input-odd-shares').value = '0'; renderCalc();
+      }));
       $('input-div-per-share').addEventListener('input', (e) => { state.divPerShare = parseFloatSafe(e.target.value); renderCalc(); });
       $('input-ratio-54c').addEventListener('input', (e) => { state.ratio54c = parseIntSafe(e.target.value); renderCalc(); });
       $('select-frequency').addEventListener('change', (e) => { state.freq = parseInt(e.target.value, 10) || 4; renderCalc(); });
       $('select-tax-bracket').addEventListener('change', (e) => { state.marginalTaxRate = parseFloat(e.target.value) || 0.12; renderCalc(); });
-      document.querySelectorAll('input[name="remit_fee"]').forEach((r) => {
-        r.addEventListener('change', (e) => { state.remitFee = parseInt(e.target.value, 10) || 0; renderCalc(); });
-      });
+      document.querySelectorAll('input[name="remit_fee"]').forEach((r) => r.addEventListener('change', (e) => { state.remitFee = parseInt(e.target.value, 10) || 0; renderCalc(); }));
 
       $('btn-reset-etf').addEventListener('click', () => {
         Object.assign(state, { lots: 50, oddShares: 0, divPerShare: 0.55, ratio54c: 30, freq: 4, remitFee: 10, marginalTaxRate: 0.12 });
         $('input-lots').value = '50'; $('input-odd-shares').value = '0'; $('input-div-per-share').value = '0.55';
         $('input-ratio-54c').value = '30'; $('select-frequency').value = '4'; $('select-tax-bracket').value = '0.12';
         document.querySelectorAll('input[name="remit_fee"]').forEach((r) => { r.checked = r.value === '10'; });
-        renderCalc();
-        showToast('已重設為預設試算條件');
+        renderCalc(); showToast('已重設為預設值');
       });
 
       $('btn-copy-etf').addEventListener('click', () => {
         const r = state.lastResult;
         const txt = [
-          `【2027 ETF 配息與二代健保試算明細】`,
-          `持有股數：${formatLotsShares(r.totalShares)}（共 ${fmt(r.totalShares)} 股）`,
-          `每股配息：NT$ ${r.divPerShare}｜54C 股利佔比：${r.ratio54cPct}%`,
-          `────────────────`,
-          `✅ 單次配息實際入帳：NT$ ${fmt(r.net)}（總配息 ${fmt(r.gross)} 元）`,
-          `  • 54C 課稅股利：${fmt(r.amount54c)} 元｜免稅平準金／價差：${fmt(r.amountExempt)} 元`,
-          `  • 二代健保 (2.11%)：-${fmt(r.nhiFee)} 元`,
-          `  • 跨行匯費：-${fmt(r.appliedRemitFee)} 元`,
-          `💰 全年預估實領（${r.freq} 次/年）：NT$ ${fmt(r.annualNet)}`,
-          `🛡️ 免扣二代健保安全上限：${formatLotsShares(r.maxSafeShares)}`
+          `[2027 ETF 配息與二代健保試算]`,
+          `持有股數：${formatLotsShares(r.totalShares)}（${fmt(r.totalShares)} 股）`,
+          `每股配息：${r.divPerShare} 元｜54C 佔比：${r.ratio54cPct}%`,
+          `--------------------`,
+          `單次實際入帳：${fmt(r.net)} 元（總配息 ${fmt(r.gross)} 元）`,
+          `  - 54C 應計股利：${fmt(r.amount54c)} 元｜免稅項：${fmt(r.amountExempt)} 元`,
+          `  - 二代健保 (2.11%)：-${fmt(r.nhiFee)} 元`,
+          `  - 跨行匯費：-${fmt(r.appliedRemitFee)} 元`,
+          `全年預估實領（${r.freq} 次/年）：${fmt(r.annualNet)} 元`,
+          `免扣二代健保上限：${formatLotsShares(r.maxSafeShares)}`
         ].join('\n');
-        copyText(txt, $('copy-etf-text'), '一鍵複製試算明細');
+        copyText(txt, $('copy-etf-text'), '複製試算明細');
       });
 
-      // Tab 2
       $('safe-div-per-share').addEventListener('input', (e) => { state.safeDiv = parseFloatSafe(e.target.value); renderSafeTab(); });
       $('safe-ratio-54c').addEventListener('input', (e) => { state.safeRatio = parseIntSafe(e.target.value); renderSafeTab(); });
       $('safe-etf-price').addEventListener('input', (e) => { state.safePrice = parseFloatSafe(e.target.value); renderSafeTab(); });
 
-      // Tab 3 帶入微調
       $('etf-ref-tbody').addEventListener('click', (e) => {
-        const btn = e.target.closest('.apply-gross-btn');
-        if (!btn) return;
+        const btn = e.target.closest('.apply-gross-btn'); if (!btn) return;
         const gross = parseInt(btn.dataset.applyGross, 10);
-        state.divPerShare = 1.0;
-        state.lots = Math.floor(gross / 1000);
-        state.oddShares = gross % 1000;
-        $('input-div-per-share').value = '1';
-        $('input-lots').value = String(state.lots);
-        $('input-odd-shares').value = String(state.oddShares);
-        renderCalc();
-        switchTab('calc', false);
-        $('tab-btn-calc').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        showToast(`已帶入單次配息 NT$ ${fmt(gross)} 至試算表`);
+        state.divPerShare = 1.0; state.lots = Math.floor(gross / 1000); state.oddShares = gross % 1000;
+        $('input-div-per-share').value = '1'; $('input-lots').value = String(state.lots); $('input-odd-shares').value = String(state.oddShares);
+        renderCalc(); switchTab('calc', false); $('tab-btn-calc').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast(`已帶入單次配息 ${fmt(gross)} 元`);
       });
 
-      // FAQ toggle
       const faqItems = Array.from(document.querySelectorAll('#faq-section .faq-item'));
       const toggleFaqBtn = $('btn-toggle-all-faq');
-      const syncFaq = () => {
-        const allOpen = faqItems.every((d) => d.open);
-        toggleFaqBtn.setAttribute('aria-expanded', String(allOpen));
-        toggleFaqBtn.textContent = allOpen ? '全部收合' : '全部展開';
-      };
-      toggleFaqBtn.addEventListener('click', () => {
-        const open = toggleFaqBtn.getAttribute('aria-expanded') !== 'true';
-        faqItems.forEach((d) => { d.open = open; });
-        syncFaq();
-      });
+      const syncFaq = () => { const allOpen = faqItems.every((d) => d.open); toggleFaqBtn.setAttribute('aria-expanded', String(allOpen)); toggleFaqBtn.textContent = allOpen ? '全部收合' : '全部展開'; };
+      toggleFaqBtn.addEventListener('click', () => { const open = toggleFaqBtn.getAttribute('aria-expanded') !== 'true'; faqItems.forEach((d) => { d.open = open; }); syncFaq(); });
       faqItems.forEach((d) => d.addEventListener('toggle', syncFaq));
 
-      // Modals
-      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const dlg = $(btn.dataset.openModal);
-          if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
-        });
-      });
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => btn.addEventListener('click', () => { const dlg = $(btn.dataset.openModal); if (dlg && typeof dlg.showModal === 'function') dlg.showModal(); }));
       if (!('closedBy' in HTMLDialogElement.prototype)) {
-        const outside = (e, dlg) => {
-          const r = dlg.getBoundingClientRect();
-          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-        };
-        document.querySelectorAll('dialog[closedby="any"]').forEach((dlg) => {
-          let downOut = false;
-          dlg.addEventListener('pointerdown', (e) => { downOut = outside(e, dlg); });
-          dlg.addEventListener('pointerup', (e) => { if (downOut && outside(e, dlg)) dlg.close(); });
-        });
+        const outside = (e, dlg) => { const r = dlg.getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; };
+        document.querySelectorAll('dialog[closedby="any"]').forEach((dlg) => { let downOut = false; dlg.addEventListener('pointerdown', (e) => { downOut = outside(e, dlg); }); dlg.addEventListener('pointerup', (e) => { if (downOut && outside(e, dlg)) dlg.close(); }); });
       }
 
       $('etf-form').addEventListener('submit', (e) => e.preventDefault());

@@ -3,33 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MoneyCalc 台灣理財試算中心（2027 最新）｜薪資勞健保・ETF 配息二代健保・台股手續費計算機</title>
-  <meta name="description" content="免費線上 2027（民國 116 年）台灣薪資與投資理財試算工具總覽！一站整合薪資勞健保與年終獎金實領計算機、ETF 配息與二代健保 54C 試算機、台股手續費與損益試算機，純前端即時試算、資料絕不上傳。">
-  <meta name="keywords" content="台灣理財試算,2027薪資計算機,116年勞健保計算機,ETF配息二代健保,54C股利試算,台股手續費計算機,當沖降稅0.15%,年終獎金實領試算">
+  <title>MoneyCalc 台灣理財試算｜2027 薪資勞健保・ETF 配息二代健保・台股手續費</title>
+  <meta name="description" content="整理 2027（民國 116 年）台灣常用財稅與投資試算工具：每月薪資勞健保與年終獎金計算機、ETF 配息與二代健保 54C 試算、台股手續費與損益試算，免登入、本機即時計算。">
+  <meta name="keywords" content="台灣薪資計算機,2027勞健保,116年最低工資30900,ETF配息二代健保,54C股利試算,台股手續費計算機,當沖降稅0.15%,年終獎金扣稅">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0F172A">
+  <meta name="theme-color" content="#FFFFFF">
 
-  <!-- 正式首頁網址（GitHub Pages；若改綁自訂網域請同步更新各子頁與 sitemap.xml） -->
   <link rel="canonical" href="https://luoboso.github.io/moneycalc/">
 
-  <!-- Open Graph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
   <meta property="og:site_name" content="MoneyCalc 台灣理財試算">
-  <meta property="og:title" content="MoneyCalc 台灣理財試算中心（2027 最新）｜薪資・ETF 配息・台股損益免費計算機">
-  <meta property="og:description" content="集中台灣上班族與存股族最常用的三大財稅計算機：2027 薪資勞健保與年終獎金、ETF 配息與二代健保 54C 試算、台股手續費與損益兩平價計算。">
+  <meta property="og:title" content="MoneyCalc 台灣理財試算｜2027 薪資勞健保・ETF 配息・台股手續費">
+  <meta property="og:description" content="2027 台灣薪資勞健保與年終獎金、ETF 配息二代健保 54C、台股手續費與保本賣價線上試算工具。">
   <meta property="og:url" content="https://luoboso.github.io/moneycalc/">
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MoneyCalc 台灣理財試算中心（2027 最新法規）">
-  <meta name="twitter:description" content="一站完成台灣薪資勞健保、ETF 配息二代健保與台股手續費損益即時試算。">
+  <meta name="twitter:title" content="MoneyCalc 台灣理財試算（2027 法規基準）">
+  <meta name="twitter:description" content="台灣薪資勞健保、ETF 配息二代健保與台股手續費損益線上試算。">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Crect x='14' y='14' width='36' height='10' rx='3' fill='%23059669'/%3E%3Crect x='14' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='40' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='14' y='42' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='42' width='23' height='8' rx='2' fill='%2334D399'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='30' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -37,19 +34,18 @@
       theme: {
         extend: {
           colors: {
-            navy: { DEFAULT: '#0F172A', 800: '#1E293B', 700: '#334155' },
-            emeraldBrand: { DEFAULT: '#059669', dark: '#047857', light: '#ECFDF5' },
-            surface: '#F8FAFC'
+            ink: '#0F172A',
+            accent: '#059669',
+            canvas: '#F8FAFC'
           },
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+            sans: ['"Noto Sans TC"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif']
           }
         }
       }
     };
   </script>
 
-  <!-- JSON-LD 結構化資料：WebSite + CollectionPage + ItemList（強化子路徑網域權重集中） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,38 +53,23 @@
       {
         "@type": "WebSite",
         "@id": "https://luoboso.github.io/moneycalc/#website",
-        "name": "MoneyCalc 台灣理財試算中心",
+        "name": "MoneyCalc 台灣理財試算",
         "url": "https://luoboso.github.io/moneycalc/",
         "inLanguage": "zh-Hant-TW",
-        "description": "專為台灣上班族與投資人打造的免費線上財稅試算中心，涵蓋 2027 薪資勞健保計算機、ETF 配息與二代健保試算、台股手續費與損益試算。"
+        "description": "台灣薪資勞健保、ETF 配息與二代健保、台股手續費與損益線上試算工具。"
       },
       {
         "@type": "CollectionPage",
         "@id": "https://luoboso.github.io/moneycalc/#collection",
         "url": "https://luoboso.github.io/moneycalc/",
-        "name": "台灣薪資與投資理財試算工具總覽（2027 最新法規）",
+        "name": "台灣薪資與投資試算工具總覽（2027 法規基準）",
         "isPartOf": { "@id": "https://luoboso.github.io/moneycalc/#website" },
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機",
-              "url": "https://luoboso.github.io/moneycalc/salary/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "ETF 配息與二代健保補充保費試算機",
-              "url": "https://luoboso.github.io/moneycalc/etf-dividend/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "台股手續費、證交稅與買賣損益試算機",
-              "url": "https://luoboso.github.io/moneycalc/stock-fee/"
-            }
+            { "@type": "ListItem", "position": 1, "name": "2027 台灣薪資、勞健保與年終獎金計算機", "url": "https://luoboso.github.io/moneycalc/salary/" },
+            { "@type": "ListItem", "position": 2, "name": "ETF 配息與二代健保試算", "url": "https://luoboso.github.io/moneycalc/etf-dividend/" },
+            { "@type": "ListItem", "position": 3, "name": "台股手續費與損益試算", "url": "https://luoboso.github.io/moneycalc/stock-fee/" }
           ]
         }
       }
@@ -97,214 +78,182 @@
   </script>
 
   <style>
-    :root { --navy: #0F172A; --emerald: #059669; --surface: #F8FAFC; }
-    html { scroll-behavior: smooth; }
-    body { background-color: var(--surface); color: var(--navy); -webkit-font-smoothing: antialiased; }
+    body { background-color: #F8FAFC; color: #0F172A; -webkit-font-smoothing: antialiased; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
-    .tablist-scroll { overflow-x: auto; scrollbar-width: none; }
-    .tablist-scroll::-webkit-scrollbar { display: none; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #059669; outline-offset: 2px; }
-    dialog:modal {
-      overscroll-behavior: contain; max-height: min(85dvh, 720px); width: min(92vw, 680px);
-      margin: auto; padding: 0; border: 1px solid #E2E8F0; border-radius: 1rem;
-      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35); background: #FFFFFF; color: #0F172A;
+    .nav-scroll { overflow-x: auto; scrollbar-width: none; }
+    .nav-scroll::-webkit-scrollbar { display: none; }
+    .nav-link { position: relative; white-space: nowrap; }
+    .nav-link[aria-current="page"] { color: #0F172A; font-weight: 700; }
+    .nav-link[aria-current="page"]::after {
+      content: ""; position: absolute; inset-inline: 0; inset-block-end: -1px; border-block-end: 2px solid #059669;
     }
-    dialog::backdrop { background: rgba(15, 23, 42, 0.58); backdrop-filter: blur(3px); overflow: hidden; overscroll-behavior: contain; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #059669; outline-offset: 2px; }
+    dialog:modal {
+      overscroll-behavior: contain; max-height: min(85dvh, 700px); width: min(92vw, 640px);
+      margin: auto; padding: 0; border: 1px solid #CBD5E1; border-radius: 0.75rem;
+      box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.22); background: #FFFFFF; color: #0F172A;
+    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.45); overflow: hidden; overscroll-behavior: contain; }
     dialog[open] { display: flex; flex-direction: column; }
     .adsense-slot { contain: layout style; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col font-sans text-slate-900">
 
-  <!-- 全站統一子路徑導覽列 -->
-  <nav aria-label="全站工具導覽" class="bg-[#0B1222] text-slate-200 border-b border-slate-800/90 sticky top-0 z-40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
-      <a href="./" class="inline-flex items-center gap-2 font-extrabold tracking-tight text-white hover:text-emerald-300 transition shrink-0">
-        <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#059669] text-white text-xs font-black">M</span>
-        <span class="text-sm sm:text-base">MoneyCalc <span class="hidden sm:inline font-medium text-slate-400 text-xs">台灣理財試算</span></span>
+  <!-- 簡潔白底頂部導覽列 -->
+  <nav aria-label="全站工具導覽" class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <a href="./" class="text-base font-bold tracking-tight text-slate-900 shrink-0">
+        MoneyCalc<span class="hidden sm:inline font-normal text-slate-400 text-xs ml-2">台灣理財試算</span>
       </a>
-      <div class="tablist-scroll flex items-center gap-1 sm:gap-1.5 text-xs sm:text-sm font-semibold">
-        <a href="./" aria-current="page" class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 whitespace-nowrap">工具總覽</a>
-        <a href="./salary/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">薪資勞健保</a>
-        <a href="./etf-dividend/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">ETF 配息健保</a>
-        <a href="./stock-fee/" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 whitespace-nowrap transition">台股手續費</a>
+      <div class="nav-scroll flex items-center gap-5 sm:gap-6 h-full text-sm">
+        <a href="./" aria-current="page" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">工具總覽</a>
+        <a href="./salary/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">薪資勞健保</a>
+        <a href="./etf-dividend/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">ETF 配息健保</a>
+        <a href="./stock-fee/" class="nav-link h-full inline-flex items-center text-slate-600 hover:text-slate-900">台股手續費</a>
       </div>
     </div>
   </nav>
 
-  <!-- 首頁 Hero 區塊 -->
-  <header class="bg-[#0F172A] text-white border-b border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
-      <div class="max-w-3xl">
-        <div class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 rounded-md px-2.5 py-1 mb-4">
-          2027（民國 116 年）最新台灣財稅法規同步更新
-        </div>
-        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
-          台灣薪資、勞健保與投資理財免費試算中心
-        </h1>
-        <p class="mt-3.5 text-sm sm:text-base text-slate-300 leading-relaxed">
-          為台灣上班族、中小企業主與存股投資人打造的純前端精算工具集。無須註冊登入、所有數字皆於本機瀏覽器即時運算，從每月實領薪資、年終獎金到 ETF 配息與台股交易成本，一站算清楚每一筆錢。
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="./salary/" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-bold shadow-sm transition">
-            <span>立即試算 2027 實領薪資</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <a href="#tools-grid" class="inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-semibold transition">
-            <span>瀏覽全部試算工具</span>
-          </a>
-        </div>
-      </div>
+  <!-- 輕量標頭 -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      <p class="text-xs font-medium text-slate-500 mb-2">2027（民國 116 年）法規基準・純前端本機試算</p>
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 leading-snug">
+        台灣薪資、勞健保與股市交易試算工具
+      </h1>
+      <p class="mt-2.5 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
+        整理台灣上班族與投資人日常會用到的三款計算工具。免註冊、所有輸入金額只在瀏覽器本機計算，方便核對薪資單、配息通知書與券商對帳單。
+      </p>
     </div>
   </header>
 
-  <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-9 space-y-8">
+  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
 
     <!-- AdSense Slot 1 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（首頁上方 Leaderboard 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
 
-    <!-- 核心三大工具總覽卡片 -->
-    <section id="tools-grid" aria-labelledby="tools-heading" class="space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-        <div>
-          <h2 id="tools-heading" class="text-xl sm:text-2xl font-bold text-slate-900">精選免費理財計算機（子路徑專屬工具）</h2>
-          <p class="mt-1 text-sm text-slate-600">所有計算機均依 2027（民國 116 年）台灣法定費率建置，支援手機與桌面打字即算、一鍵複製結果。</p>
-        </div>
-      </div>
+    <!-- 三大工具列表 -->
+    <section aria-labelledby="tools-heading" class="space-y-4">
+      <h2 id="tools-heading" class="text-lg font-bold text-slate-900">試算工具</h2>
 
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <!-- 工具 1：薪資勞健保計算機 -->
-        <article class="flex flex-col justify-between bg-white rounded-2xl border border-slate-200 hover:border-[#059669] shadow-sm hover:shadow-md transition p-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <article class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 hover:border-slate-400 transition p-5">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-emerald-50 text-[#059669] border border-emerald-200 text-xs font-bold">職場本業必備</span>
-              <code class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded">/salary/</code>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 leading-snug">
-              <a href="./salary/" class="hover:text-[#059669] transition">2027 薪資、勞健保與年終獎金實領計算機</a>
+            <div class="text-xs font-medium text-slate-500">薪資與報稅</div>
+            <h3 class="mt-1 text-base font-bold text-slate-900">
+              <a href="./salary/" class="hover:text-[#059669]">2027 薪資、勞健保與年終計算機</a>
             </h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              同步 116 年最低工資 30,900 元、勞保費率調漲 13% 與健保 5.17%，同時呈現上班族實領淨額與雇主隱藏總成本。
+              套用 116 年最低工資 30,900 元與勞保費率 13%，即時試算每月實領、勞退自提、雇主負擔成本及年終獎金扣繳門檻。
             </p>
-            <ul class="mt-4 space-y-2 text-xs text-slate-600">
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>每月實領現金、勞退自提 0~6% 與免稅伙食費試算</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>年終／三節獎金 5% 預扣稅與二代健保 4 倍門檻雷達</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>內建 30,900～100,000 元常見月薪實領速查表</span></li>
+            <ul class="mt-3.5 pt-3.5 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
+              <li>・勞保 10 級／健保 57 級自動對照</li>
+              <li>・年終 5% 預扣稅與二代健保 4 倍計算</li>
+              <li>・30,900～100,000 元常見月薪速查表</li>
             </ul>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100">
-            <a href="./salary/" class="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-xl bg-[#0F172A] hover:bg-[#059669] text-white text-sm font-bold transition">
-              <span>開啟薪資勞健保計算機</span>
-              <span aria-hidden="true">→</span>
+          <div class="mt-5">
+            <a href="./salary/" class="w-full inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition">
+              開始試算
             </a>
           </div>
         </article>
 
-        <!-- 工具 2：ETF 配息與二代健保試算 -->
-        <article class="flex flex-col justify-between bg-white rounded-2xl border border-slate-200 hover:border-[#059669] shadow-sm hover:shadow-md transition p-6">
+        <article class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 hover:border-slate-400 transition p-5">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 text-xs font-bold">存股領息必備</span>
-              <code class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded">/etf-dividend/</code>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 leading-snug">
-              <a href="./etf-dividend/" class="hover:text-[#059669] transition">ETF 配息與二代健保補充保費試算機</a>
+            <div class="text-xs font-medium text-slate-500">存股與領息</div>
+            <h3 class="mt-1 text-base font-bold text-slate-900">
+              <a href="./etf-dividend/" class="hover:text-[#059669]">ETF 配息與二代健保試算</a>
             </h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              精準拆解 54C 國內股利所得、收益平準金與 76W 資本利得，不再誤判單筆 20,000 元二代健保起扣門檻。
+              依配息通知書拆出 54C 股利所得、收益平準金與資本利得，計算單筆 2 萬元門檻、2.11% 補充保費與跨行匯費。
             </p>
-            <ul class="mt-4 space-y-2 text-xs text-slate-600">
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>單次／全年實領配息、2.11% 補充保費與 10 元匯費試算</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>一鍵反推「免扣二代健保最多可存幾張」與本金估算</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>自動比較股利合併計稅 8.5% 抵減 vs 28% 分離課稅</span></li>
+            <ul class="mt-3.5 pt-3.5 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
+              <li>・反推免扣二代健保最多可持有張數</li>
+              <li>・合併計稅 8.5% 抵減與 28% 分離比較</li>
+              <li>・不同 54C 佔比扣繳金額速查表</li>
             </ul>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100">
-            <a href="./etf-dividend/" class="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-xl bg-[#0F172A] hover:bg-[#059669] text-white text-sm font-bold transition">
-              <span>開啟 ETF 配息與健保試算</span>
-              <span aria-hidden="true">→</span>
+          <div class="mt-5">
+            <a href="./etf-dividend/" class="w-full inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition">
+              開始試算
             </a>
           </div>
         </article>
 
-        <!-- 工具 3：台股手續費與損益試算 -->
-        <article class="flex flex-col justify-between bg-white rounded-2xl border border-slate-200 hover:border-[#059669] shadow-sm hover:shadow-md transition p-6">
+        <article class="flex flex-col justify-between bg-white rounded-xl border border-slate-200 hover:border-slate-400 transition p-5">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 text-xs font-bold">股票進出必備</span>
-              <code class="text-[11px] font-semibold text-slate-400 bg-slate-100 px-2 py-0.5 rounded">/stock-fee/</code>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 leading-snug">
-              <a href="./stock-fee/" class="hover:text-[#059669] transition">台股手續費、證交稅與買賣損益試算機</a>
+            <div class="text-xs font-medium text-slate-500">台股交易成本</div>
+            <h3 class="mt-1 text-base font-bold text-slate-900">
+              <a href="./stock-fee/" class="hover:text-[#059669]">台股手續費與損益試算</a>
             </h3>
             <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-              整合整股與盤中零股、電子下單折數與低消、當沖減半 0.15% 與債券 ETF 免稅，下單前秒懂保本價與實賺金額。
+              支援整股與零股、券商電子折數、一般股 0.3%、當沖 0.15%、股票 ETF 0.1% 與債券 ETF 免稅，計算交割款與保本價。
             </p>
-            <ul class="mt-4 space-y-2 text-xs text-slate-600">
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>一般股票 0.3%、當沖 0.15%、股票 ETF 0.1%、債券 ETF 0%</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>即時反推損益兩平保本價與下一個台股起賺升降檔位</span></li>
-              <li class="flex items-start gap-2"><span class="text-[#059669] font-bold">✓</span><span>內建 ±10% 漲跌停損益階梯表與券商折數省錢比較</span></li>
+            <ul class="mt-3.5 pt-3.5 border-t border-slate-100 space-y-1.5 text-xs text-slate-600">
+              <li>・自動算損益兩平賣價與下一個起賺檔位</li>
+              <li>・±10% 漲跌停價位損益階梯模擬</li>
+              <li>・常見券商折數單趟手續費對照</li>
             </ul>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100">
-            <a href="./stock-fee/" class="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2 rounded-xl bg-[#0F172A] hover:bg-[#059669] text-white text-sm font-bold transition">
-              <span>開啟台股手續費損益試算</span>
-              <span aria-hidden="true">→</span>
+          <div class="mt-5">
+            <a href="./stock-fee/" class="w-full inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition">
+              開始試算
             </a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 2027（民國 116 年）台灣核心財稅費率速查總覽 -->
-    <section aria-labelledby="rates-summary-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
-      <div class="pb-4 border-b border-slate-100">
-        <h2 id="rates-summary-heading" class="text-lg sm:text-xl font-bold text-slate-900">2027（民國 116 年）台灣核心財稅與交易費率速查總表</h2>
-        <p class="mt-1 text-xs sm:text-sm text-slate-500">一站掌握今年度影響上班族與投資人荷包的法定費率與門檻，點選右側連結可直接進入精算。</p>
+    <!-- 2027 台灣核心法規費率參考表 -->
+    <section aria-labelledby="rates-summary-heading" class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200">
+        <h2 id="rates-summary-heading" class="text-base font-bold text-slate-900">2027（民國 116 年）常用費率與扣繳門檻一覽</h2>
       </div>
-      <div class="overflow-x-auto mt-3">
+      <div class="overflow-x-auto">
         <table class="w-full text-left border-collapse text-sm tabular-nums">
-          <thead class="bg-slate-50 border-y border-slate-200 text-xs font-bold text-slate-600">
+          <thead class="bg-slate-50 border-b border-slate-200 text-xs font-semibold text-slate-600">
             <tr>
-              <th scope="col" class="py-3 px-4">法規項目</th>
-              <th scope="col" class="py-3 px-4">2027 適用標準</th>
-              <th scope="col" class="py-3 px-4">重點說明</th>
-              <th scope="col" class="py-3 px-4 text-right">對應計算機</th>
+              <th scope="col" class="py-3 px-5">項目</th>
+              <th scope="col" class="py-3 px-5">現行／2027 標準</th>
+              <th scope="col" class="py-3 px-5">備註</th>
+              <th scope="col" class="py-3 px-5 text-right">工具</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-100">
-            <tr class="hover:bg-slate-50/70">
-              <th scope="row" class="py-3 px-4 font-bold text-slate-900">法定最低工資</th>
-              <td class="py-3 px-4 font-bold text-[#059669]">月薪 30,900 元／時薪 205 元</td>
-              <td class="py-3 px-4 text-slate-600">勞保、災保與健保第 1 級同步調整為 30,900 元起</td>
-              <td class="py-3 px-4 text-right"><a href="./salary/" class="font-semibold text-[#059669] hover:underline whitespace-nowrap">薪資計算機 →</a></td>
+            <tr class="hover:bg-slate-50/60">
+              <th scope="row" class="py-3 px-5 font-medium text-slate-900">最低工資</th>
+              <td class="py-3 px-5 font-semibold text-slate-900">月薪 30,900 元／時薪 205 元</td>
+              <td class="py-3 px-5 text-slate-600">勞健保第 1 級下限同步調為 30,900 元</td>
+              <td class="py-3 px-5 text-right"><a href="./salary/" class="text-[#059669] font-medium hover:underline whitespace-nowrap">薪資試算</a></td>
             </tr>
-            <tr class="hover:bg-slate-50/70">
-              <th scope="row" class="py-3 px-4 font-bold text-slate-900">勞保普通費率（含就保）</th>
-              <td class="py-3 px-4 font-bold text-slate-900">13.0%（勞 20%／資 70%）</td>
-              <td class="py-3 px-4 text-slate-600">較 2026 年調升 0.5%，上限級距維持 45,800 元</td>
-              <td class="py-3 px-4 text-right"><a href="./salary/" class="font-semibold text-[#059669] hover:underline whitespace-nowrap">薪資計算機 →</a></td>
+            <tr class="hover:bg-slate-50/60">
+              <th scope="row" class="py-3 px-5 font-medium text-slate-900">勞保費率（含就保 1%）</th>
+              <td class="py-3 px-5 font-semibold text-slate-900">13%（勞工 20%／雇主 70%）</td>
+              <td class="py-3 px-5 text-slate-600">投保上限 45,800 元；較 2026 年增 0.5%</td>
+              <td class="py-3 px-5 text-right"><a href="./salary/" class="text-[#059669] font-medium hover:underline whitespace-nowrap">薪資試算</a></td>
             </tr>
-            <tr class="hover:bg-slate-50/70">
-              <th scope="row" class="py-3 px-4 font-bold text-slate-900">年終獎金扣繳門檻</th>
-              <td class="py-3 px-4 font-bold text-slate-900">所得稅 90,501 元／健保 4 倍</td>
-              <td class="py-3 px-4 text-slate-600">達門檻全額預扣 5%；逾投保額 4 倍部分扣 2.11%</td>
-              <td class="py-3 px-4 text-right"><a href="./salary/" class="font-semibold text-[#059669] hover:underline whitespace-nowrap">年終試算 →</a></td>
+            <tr class="hover:bg-slate-50/60">
+              <th scope="row" class="py-3 px-5 font-medium text-slate-900">年終／三節獎金扣繳</th>
+              <td class="py-3 px-5 font-semibold text-slate-900">預扣 5%（90,501 元起）／健保 2.11%</td>
+              <td class="py-3 px-5 text-slate-600">累計獎金超過投保額 4 倍部分計收 2.11%</td>
+              <td class="py-3 px-5 text-right"><a href="./salary/" class="text-[#059669] font-medium hover:underline whitespace-nowrap">獎金試算</a></td>
             </tr>
-            <tr class="hover:bg-slate-50/70">
-              <th scope="row" class="py-3 px-4 font-bold text-slate-900">ETF 股利二代健保</th>
-              <td class="py-3 px-4 font-bold text-slate-900">單筆 54C 達 20,000 元扣 2.11%</td>
-              <td class="py-3 px-4 text-slate-600">收益平準金與資本利得（76W）免扣補充保費與所得稅</td>
-              <td class="py-3 px-4 text-right"><a href="./etf-dividend/" class="font-semibold text-[#059669] hover:underline whitespace-nowrap">ETF 配息試算 →</a></td>
+            <tr class="hover:bg-slate-50/60">
+              <th scope="row" class="py-3 px-5 font-medium text-slate-900">ETF 股利二代健保</th>
+              <td class="py-3 px-5 font-semibold text-slate-900">單筆 54C 滿 20,000 元扣 2.11%</td>
+              <td class="py-3 px-5 text-slate-600">收益平準金與資本利得 76W 不計入</td>
+              <td class="py-3 px-5 text-right"><a href="./etf-dividend/" class="text-[#059669] font-medium hover:underline whitespace-nowrap">ETF 配息</a></td>
             </tr>
-            <tr class="hover:bg-slate-50/70">
-              <th scope="row" class="py-3 px-4 font-bold text-slate-900">台股手續費與證交稅</th>
-              <td class="py-3 px-4 font-bold text-slate-900">0.1425% × 折數｜稅 0%～0.3%</td>
-              <td class="py-3 px-4 text-slate-600">一般股 0.3%、當沖 0.15%（至 2027 底）、債券 ETF 0%</td>
-              <td class="py-3 px-4 text-right"><a href="./stock-fee/" class="font-semibold text-[#059669] hover:underline whitespace-nowrap">台股損益試算 →</a></td>
+            <tr class="hover:bg-slate-50/60">
+              <th scope="row" class="py-3 px-5 font-medium text-slate-900">台股手續費與證交稅</th>
+              <td class="py-3 px-5 font-semibold text-slate-900">手續費 0.1425% × 折數｜稅 0%～0.3%</td>
+              <td class="py-3 px-5 text-slate-600">一般股 0.3%、當沖 0.15%、股票 ETF 0.1%、債券 ETF 0%</td>
+              <td class="py-3 px-5 text-right"><a href="./stock-fee/" class="text-[#059669] font-medium hover:underline whitespace-nowrap">台股損益</a></td>
             </tr>
           </tbody>
         </table>
@@ -312,32 +261,33 @@
     </section>
 
     <!-- AdSense Slot 2 -->
-    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+    <aside aria-label="廣告版位" class="adsense-slot w-full min-h-[90px] rounded-lg border border-dashed border-slate-300 bg-slate-100/60 flex items-center justify-center px-4 text-center">
       <!-- AdSense Slot -->
-      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（頁尾上方 Banner 90px）</span>
+      <span class="text-xs text-slate-400">廣告版位</span>
     </aside>
   </main>
 
-  <footer class="mt-8 bg-[#0F172A] text-slate-300 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="space-y-1">
-          <div class="text-sm font-bold text-white">MoneyCalc 台灣理財試算中心</div>
-          <p class="text-xs text-slate-400">以子路徑架構整合台灣職場薪資與股市投資計算機，純前端免費開源、不蒐集個人財務資料。</p>
+  <footer class="mt-10 bg-white border-t border-slate-200 text-slate-600">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="text-xs text-slate-500">
+          <span class="font-semibold text-slate-800">MoneyCalc 台灣理財試算</span>
+          <span class="mx-2 text-slate-300">|</span>
+          <span>試算結果僅供參考，實際金額依政府公告、薪資單及對帳單為準。</span>
         </div>
-        <nav aria-label="網站法規與政策資訊" class="flex flex-wrap items-center gap-2 sm:gap-3">
-          <button type="button" data-open-modal="modal-about" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">關於本站</button>
-          <button type="button" data-open-modal="modal-privacy" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">隱私權政策</button>
-          <button type="button" data-open-modal="modal-disclaimer" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 cursor-pointer">免責聲明</button>
+        <nav aria-label="網站政策" class="flex flex-wrap items-center gap-4 text-xs font-medium">
+          <button type="button" data-open-modal="modal-about" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">關於本站</button>
+          <button type="button" data-open-modal="modal-privacy" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">隱私權政策</button>
+          <button type="button" data-open-modal="modal-disclaimer" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">免責聲明</button>
         </nav>
       </div>
-      <div class="mt-6 pt-5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-500">
-        <span>&copy; 2026–2027 MoneyCalc 台灣理財試算. All rights reserved.</span>
-        <div class="flex flex-wrap gap-3">
-          <a href="./" class="hover:text-slate-300">工具總覽</a>
-          <a href="./salary/" class="hover:text-slate-300">薪資勞健保計算機</a>
-          <a href="./etf-dividend/" class="hover:text-slate-300">ETF 配息二代健保</a>
-          <a href="./stock-fee/" class="hover:text-slate-300">台股手續費損益</a>
+      <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
+        <span>&copy; 2026–2027 MoneyCalc</span>
+        <div class="flex flex-wrap gap-4">
+          <a href="./" class="hover:text-slate-700">工具總覽</a>
+          <a href="./salary/" class="hover:text-slate-700">薪資勞健保</a>
+          <a href="./etf-dividend/" class="hover:text-slate-700">ETF 配息健保</a>
+          <a href="./stock-fee/" class="hover:text-slate-700">台股手續費</a>
         </div>
       </div>
     </div>
@@ -345,43 +295,43 @@
 
   <!-- 合規彈窗 -->
   <dialog id="modal-about" closedby="any" aria-labelledby="modal-about-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-about-title" class="text-lg font-bold text-slate-900">關於本站</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0">
+      <h2 id="modal-about-title" class="text-base font-bold text-slate-900">關於本站</h2>
+      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form>
     </div>
     <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p><strong>MoneyCalc 台灣理財試算中心</strong>整合台灣 2027（民國 116 年）最新薪資勞健保、年終獎金、ETF 配息二代健保與台股交易手續費試算工具。</p>
-      <p>本站採純前端靜態架構，所有輸入數值僅於瀏覽器本地即時計算，不經伺服器傳輸亦不儲存個資。</p>
+      <p>MoneyCalc 整理台灣 2027（民國 116 年）薪資勞健保、年終獎金、ETF 配息二代健保與台股手續費等線上計算機，方便快速查表與核對帳務。</p>
+      <p>所有計算邏輯皆於瀏覽器本地端執行，無須登入，也不會將您輸入的薪資或投資數字傳送到伺服器。</p>
     </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0">
+      <form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form>
     </div>
   </dialog>
 
   <dialog id="modal-privacy" closedby="any" aria-labelledby="modal-privacy-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-privacy-title" class="text-lg font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0">
+      <h2 id="modal-privacy-title" class="text-base font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2>
+      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form>
     </div>
     <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>本站不蒐集使用者於各計算機輸入之薪資、持股與交易金額；所有資料僅於瀏覽器本機端處理。</p>
-      <p>為維持免費服務營運，本站可能使用 Google AdSense 等第三方廣告聯播網並透過 Cookie（含 DoubleClick DART Cookie）放送相關廣告。您可隨時至 https://adssettings.google.com/ 管理個人化廣告偏好，或透過瀏覽器關閉 Cookie。部分理財工具推薦按鈕可能含聯盟行銷合作連結，不會增加您的任何費用。</p>
+      <p>您在本站各工具輸入的金額與條件僅留存在裝置瀏覽器記憶體中供即時試算，本站不會蒐集、儲存或上傳任何個人財務資料。</p>
+      <p>本站可能使用 Google AdSense 等第三方廣告服務，供應商會使用 Cookie（含 DoubleClick DART Cookie）依瀏覽紀錄放送廣告。您可隨時前往 https://adssettings.google.com/ 停用個人化廣告，或由瀏覽器停用 Cookie。站內部分金融比較連結可能含合作分潤，但不會增加您的費用，亦不影響工具試算結果。</p>
     </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">關閉視窗</button></form>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0">
+      <form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">關閉</button></form>
     </div>
   </dialog>
 
   <dialog id="modal-disclaimer" closedby="any" aria-labelledby="modal-disclaimer-title">
-    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
-      <h2 id="modal-disclaimer-title" class="text-lg font-bold text-slate-900">免責聲明</h2>
-      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 font-bold cursor-pointer">✕</button></form>
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 shrink-0">
+      <h2 id="modal-disclaimer-title" class="text-base font-bold text-slate-900">免責聲明</h2>
+      <form method="dialog"><button type="submit" aria-label="關閉視窗" autofocus class="w-8 h-8 rounded hover:bg-slate-100 text-slate-500 font-bold cursor-pointer">✕</button></form>
     </div>
     <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3">
-      <p>本站各工具之試算數據均依台灣現行或預定施行之公開法規費率估算，僅供個人財務規劃參考，不構成正式法律、稅務或投資建議。實際金額請一律以主管機關最新公告、公司薪資單、投信收益分配通知書及券商對帳單為準。</p>
+      <p>本站各項計算結果係依據台灣主管機關公開或預定施行之法規費率模擬估算，僅供個人財務規劃參考，不構成法律、稅務或投資建議。實際金額請以政府最新公告、公司薪資單、投信收益分配通知書及券商對帳單為準。</p>
     </div>
-    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
-      <form method="dialog"><button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-semibold cursor-pointer">我已了解</button></form>
+    <div class="px-6 py-3 border-t border-slate-100 flex justify-end shrink-0">
+      <form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-[#0F172A] text-white text-sm font-medium cursor-pointer">了解</button></form>
     </div>
   </dialog>
 
