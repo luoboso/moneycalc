@@ -1,0 +1,2669 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機｜月薪實領・雇主成本・二代健保即時試算</title>
+  <meta name="description" content="最新 2027（民國 116 年）台灣薪資實領計算機！同步最低工資 30,900 元、勞保費率 13%、健保 5.17% 與勞退自提 0~6%，打字即算每月實領淨額、雇主隱藏總成本、年終獎金 5% 預扣稅與二代健保 2.11% 補充保費，附常見月薪實領速查表。">
+  <meta name="keywords" content="2027薪資計算機,116年勞健保計算機,2027最低工資30900,勞保費率13%,年終獎金二代健保,薪資實領速查表,勞退自提節稅,雇主隱藏成本,台灣薪水計算機">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- 正式網頁網址（GitHub Pages；若改綁自訂網域請同步更新） -->
+  <link rel="canonical" href="https://luoboso.github.io/moneycalc/">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="2027 台灣薪資與勞健保實領計算機">
+  <meta property="og:title" content="2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機">
+  <meta property="og:description" content="最新 116 年法規基準：最低工資 30,900 元、勞保 13%、健保 5.17%、二代健保 2.11%。即時試算每月實領現金、勞退自提、雇主隱藏總成本與年終獎金扣繳門檻。">
+  <meta property="og:url" content="https://luoboso.github.io/moneycalc/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機">
+  <meta name="twitter:description" content="同步 2027 最低工資 30,900 元與勞保 13% 新制，一鍵試算每月實領淨額、雇主總成本與年終獎金扣繳明細。">
+
+  <!-- Inline SVG Favicon（避免額外網路請求與 404） -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Crect x='14' y='14' width='36' height='10' rx='3' fill='%23059669'/%3E%3Crect x='14' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='40' y='30' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='14' y='42' width='10' height='8' rx='2' fill='%23E2E8F0'/%3E%3Crect x='27' y='42' width='23' height='8' rx='2' fill='%2334D399'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Noto Sans TC + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F172A',
+              800: '#1E293B',
+              700: '#334155'
+            },
+            emeraldBrand: {
+              DEFAULT: '#059669',
+              dark: '#047857',
+              light: '#ECFDF5'
+            },
+            surface: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- JSON-LD 結構化資料：同時包含 WebApplication 與 FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://luoboso.github.io/moneycalc/#webapp",
+        "name": "2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機",
+        "alternateName": "116 年台灣月薪實領與雇主成本試算工具",
+        "url": "https://luoboso.github.io/moneycalc/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "zh-Hant-TW",
+        "description": "依據台灣 2027（民國 116 年）最新最低工資 30,900 元、勞保費率 13%、全民健保 5.17%、勞退新制 6% 與二代健保 2.11% 規則打造的免費線上薪資與年終獎金實領試算工具。",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TWD"
+        },
+        "featureList": [
+          "2027 每月實領薪資與全年預估淨額即時試算",
+          "勞保 13%（含就保 1%）與健保 5.17% 自動級距對照",
+          "勞退自提 0%～6% 薪資比例視覺化分析",
+          "雇主隱藏總成本（勞保、健保、6% 勞退、職災墊償）對照表",
+          "年終與三節獎金 5% 預扣稅及二代健保 2.11% 補充保費門檻試算",
+          "2027 常見月薪 30,900 至 100,000 元實領速查表"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://luoboso.github.io/moneycalc/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "2027（民國 116 年）勞保費率調漲至 13%，上班族與雇主每月實際多付多少錢？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "依《勞工保險條例》規定，自 2027 年（民國 116 年）1 月 1 日起，勞保普通事故保險費率（含就業保險 1%）由 12.5% 調升 0.5% 至 13%。按勞工負擔 20%、雇主負擔 70% 計算：以第 1 級投保薪資 30,900 元為例，員工每月自付勞保費為 804 元、雇主負擔 2,812 元；以最高投保上限 45,800 元為例，員工每月自付 1,191 元（較 2026 年每月多 46 元、全年多 552 元），雇主每月負擔 4,168 元（較 2026 年每月多 160 元、全年多 1,920 元）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2027 最低工資調升至 30,900 元（時薪 205 元），新版勞健保投保級距表有哪些變動？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2027 年最低工資調整為月薪 30,900 元、時薪 205 元後，勞動部同步修正投保薪資分級表，正式移除舊制 29,500 元與 30,300 元兩級。新版一般全時勞工勞保分級表縮減為 10 級（30,900 元至 45,800 元），職災保險分級表為 20 級（30,900 元至 72,800 元），健保投保金額下限同步起跳 30,900 元（最高 313,000 元）。原投保 29,500 元或 30,300 元的員工，勞保局與健保署將主動辦理逕調作業，企業無須逐筆重新申報。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "勞工退休金自願提繳（勞退自提）1%～6% 真的划算嗎？節稅效益怎麼算？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "勞退自提最大的優勢是「當年度自提金額不計入薪資所得課稅」，且最高提繳工資上限為 150,000 元（每月最多自提 9,000 元、全年最多 108,000 元免稅額）。以月提繳級距 60,800 元、自提 6%（每月 3,648 元、全年 43,776 元）為例：若適用 12% 綜所稅率，隔年報稅可直接省下約 5,253 元所得稅；若適用 20% 稅率則可省下 8,755 元。此外，勞退個人專戶享有政府兩年定期存款最低保證收益與勞動基金年度分紅，對中高所得上班族而言兼具強迫儲蓄與穩定節稅效果。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "年終獎金與三節獎金要扣多少稅？二代健保 2.11% 補充保費與 5% 預扣門檻怎麼算？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "年終與三節獎金屬「非每月給付之薪資」，可能涉及兩項扣款，計算邏輯完全不同：第一是「薪資所得稅預扣 5%」，單次發放金額達起扣門檻（預設 90,501 元）時，會針對「獎金全額」先預扣 5%，但這只是預繳稅款，隔年 5 月申報綜合所得稅時會併入總所得核算並多退少補；第二是「二代健保補充保費 2.11%」，僅針對當年度累計獎金「超過當月健保投保金額 4 倍」的超額部分計收 2.11%（單次計費上限 1,000 萬元），且此筆屬於健保費，隔年報稅不會退還。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "每月 3,000 元免稅伙食費如何影響實領薪資與所得稅？實務上需要注意什麼？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "依財政部規定，營利事業給付員工之伙食費在每人每月 3,000 元限額內免視為員工薪資所得，可於申報綜合所得稅時直接降低應稅所得（全年最高減少 36,000 元應稅收入，適用 12% 稅率可省稅 4,320 元）。本工具支援將 3,000 元免稅伙食費排除於投保級距與應稅薪資之外，並提供切換為 0 元的選項；實務上須留意，依勞動部見解，若公司將伙食津貼列為每月固定給付之經常性給與，勞資實務仍常計入勞健保與加班費計算基礎，建議對照個人薪資單確認公司申報投保級距。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0F172A;
+      --emerald: #059669;
+      --surface: #F8FAFC;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--surface);
+      color: var(--navy);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 確保數字即時變動時寬度對齊不抖動 */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 隱藏 number input 原生上下微調箭頭 */
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    /* 客製滑桿樣式 */
+    input[type="range"].fintech-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 9999px;
+      background: #E2E8F0;
+      outline: none;
+    }
+    input[type="range"].fintech-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      background: #0F172A;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.28);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"].fintech-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.08);
+      background: #059669;
+    }
+    input[type="range"].fintech-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 9999px;
+      background: #0F172A;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.28);
+      cursor: pointer;
+    }
+    input[type="range"].fintech-slider:focus-visible {
+      outline: 3px solid #059669;
+      outline-offset: 4px;
+    }
+
+    /* 無障礙 Tab 選中態（不僅靠顏色，具備底線與對比） */
+    .tab-btn {
+      position: relative;
+      flex: none;
+      white-space: nowrap;
+    }
+    .tab-btn[aria-selected="true"] {
+      color: #0F172A;
+    }
+    .tab-btn[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      border-block-end: 3px solid #059669;
+    }
+    .tab-btn:focus-visible,
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #059669;
+      outline-offset: 2px;
+    }
+
+    /* 橫向滾動 Tab 容器（避免小螢幕換行） */
+    .tablist-scroll {
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: inline proximity;
+    }
+    .tablist-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* 原生 <details> FAQ 展開動畫與箭頭旋轉 */
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-chevron {
+      transition: transform 0.2s ease;
+    }
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .faq-item::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+        transition: block-size 0.25s ease, content-visibility 0.25s ease;
+        transition-behavior: allow-discrete;
+      }
+      .faq-item:not([open])::details-content {
+        block-size: 0;
+      }
+    }
+
+    /* 原生 <dialog> Modal 現代滾動隔離規範 */
+    dialog:modal {
+      overscroll-behavior: contain;
+      max-height: min(85dvh, 720px);
+      width: min(92vw, 680px);
+      margin: auto;
+      padding: 0;
+      border: 1px solid #E2E8F0;
+      border-radius: 1rem;
+      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.35);
+      background: #FFFFFF;
+      color: #0F172A;
+    }
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(3px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 響應式速查表：支援窄容器自動轉換或橫向捲動 */
+    .quick-table-wrapper {
+      container-type: inline-size;
+      overflow-x: auto;
+      max-inline-size: 100%;
+    }
+    @container (max-width: 680px) {
+      .responsive-salary-table,
+      .responsive-salary-table tbody,
+      .responsive-salary-table tr,
+      .responsive-salary-table th,
+      .responsive-salary-table td {
+        display: block;
+      }
+      .responsive-salary-table thead {
+        display: none;
+      }
+      .responsive-salary-table tbody tr {
+        margin-block-end: 0.875rem;
+        border: 1px solid #E2E8F0;
+        border-radius: 0.75rem;
+        background: #FFFFFF;
+        overflow: hidden;
+      }
+      .responsive-salary-table tbody th {
+        background: #F8FAFC;
+        border-bottom: 1px solid #E2E8F0;
+        padding: 0.75rem 1rem;
+        text-align: left;
+      }
+      .responsive-salary-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.625rem 1rem;
+        border-bottom: 1px solid #F1F5F9;
+        text-align: right;
+      }
+      .responsive-salary-table tbody td:last-child {
+        border-bottom: none;
+        justify-content: stretch;
+        padding-top: 0.75rem;
+        padding-bottom: 0.875rem;
+      }
+      .responsive-salary-table tbody td[data-label]::before {
+        content: attr(data-label);
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: #64748B;
+        text-align: left;
+      }
+      .responsive-salary-table tbody td:last-child::before {
+        content: none;
+      }
+    }
+
+    /* AdSense 防版面跳動容器隔離 */
+    .adsense-slot {
+      contain: layout style;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans text-slate-900">
+
+  <!-- 頂部權威深海藍標頭 -->
+  <header class="bg-[#0F172A] text-white border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+        <div class="max-w-3xl">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-emerald-300 mb-2.5">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-400/30">民國 116 年（2027）最新法規基準</span>
+            <span class="text-slate-400">純前端即時試算・資料絕不上傳</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white leading-snug">
+            2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機
+          </h1>
+          <p class="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
+            同步最低工資 <strong class="text-white font-semibold tabular-nums">30,900</strong> 元（時薪 205 元）、勞保費率 <strong class="text-white font-semibold tabular-nums">13%</strong>、健保 <strong class="text-white font-semibold tabular-nums">5.17%</strong> 與二代健保 <strong class="text-white font-semibold tabular-nums">2.11%</strong>，一次掌握上班族實領現金與雇主隱藏成本。
+          </p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-2 text-xs shrink-0">
+          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
+            <div class="text-slate-400">2027 最低月薪</div>
+            <div class="font-bold text-emerald-400 text-sm tabular-nums mt-0.5">NT$ 30,900</div>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
+            <div class="text-slate-400">勞保總費率</div>
+            <div class="font-bold text-white text-sm tabular-nums mt-0.5">13.0% <span class="text-[11px] font-normal text-slate-400">(含就保1%)</span></div>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
+            <div class="text-slate-400">健保一般費率</div>
+            <div class="font-bold text-white text-sm tabular-nums mt-0.5">5.17% <span class="text-[11px] font-normal text-slate-400">(眷口1.56)</span></div>
+          </div>
+          <div class="bg-slate-800/80 border border-slate-700/80 rounded-lg px-3 py-2">
+            <div class="text-slate-400">獎金預扣起扣</div>
+            <div class="font-bold text-white text-sm tabular-nums mt-0.5">NT$ 90,501</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+
+    <!-- AdSense Slot 1: 標題下方橫幅廣告預留位（Zero-CLS 固定最小高度） -->
+    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+      <!-- AdSense Slot -->
+      <!-- 將 Google AdSense 橫幅廣告代碼 <ins class="adsbygoogle" ...> 貼入此區塊 -->
+      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（標題下方 Leaderboard 90px）</span>
+    </aside>
+
+    <!-- 主要功能分頁容器 -->
+    <section aria-label="薪資與獎金試算工具" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+      <!-- 分頁導覽列 -->
+      <div class="border-b border-slate-200 bg-slate-50/70 px-3 sm:px-6">
+        <div role="tablist" aria-label="試算功能分頁" class="tablist-scroll flex items-center gap-1 sm:gap-2 -mb-px">
+          <button
+            type="button"
+            role="tab"
+            id="tab-btn-monthly"
+            data-tab="monthly"
+            aria-selected="true"
+            tabindex="0"
+            class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+          >
+            1. 每月實領薪資試算
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-btn-bonus"
+            data-tab="bonus"
+            aria-selected="false"
+            tabindex="-1"
+            class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+          >
+            2. 年終／三節獎金試算
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-btn-table"
+            data-tab="table"
+            aria-selected="false"
+            tabindex="-1"
+            class="tab-btn px-4 sm:px-5 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+          >
+            3. 2027 常見月薪實領速查表
+          </button>
+        </div>
+      </div>
+
+      <!-- ===================================================================== -->
+      <!-- TAB 1：每月實領薪資試算（預設開啟）                                        -->
+      <!-- ===================================================================== -->
+      <div role="tabpanel" id="panel-monthly" aria-labelledby="tab-btn-monthly">
+        <div class="p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+
+          <!-- 左側輸入區 -->
+          <form id="monthly-form" class="lg:col-span-5 space-y-5" aria-labelledby="monthly-input-heading">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <h2 id="monthly-input-heading" class="text-base font-bold text-slate-900">薪資條件設定</h2>
+              <button type="button" id="btn-reset-monthly" class="text-xs font-medium text-slate-500 hover:text-slate-800 underline underline-offset-2">
+                重設預設值
+              </button>
+            </div>
+
+            <!-- 月薪總額 -->
+            <div>
+              <label for="input-monthly-salary" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                月薪總額（新台幣 / 月）
+              </label>
+              <div class="relative">
+                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm font-semibold text-slate-500">NT$</span>
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  id="input-monthly-salary"
+                  name="monthly_salary"
+                  value="45000"
+                  autocomplete="off"
+                  aria-describedby="monthly-salary-hint"
+                  class="w-full min-h-[48px] pl-12 pr-12 py-2.5 text-lg font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669] focus:ring-2 focus:ring-emerald-500/20 transition"
+                  placeholder="例如：45000"
+                >
+                <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">元</span>
+              </div>
+              <!-- 快速金額按鈕 -->
+              <div class="mt-2.5 flex flex-wrap gap-1.5" role="group" aria-label="常用月薪快速填入">
+                <button type="button" data-preset-salary="30900" class="preset-salary-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-400 hover:bg-slate-100 transition">30,900</button>
+                <button type="button" data-preset-salary="38000" class="preset-salary-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-400 hover:bg-slate-100 transition">38,000</button>
+                <button type="button" data-preset-salary="45000" class="preset-salary-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-400 hover:bg-slate-100 transition">45,000</button>
+                <button type="button" data-preset-salary="60000" class="preset-salary-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-400 hover:bg-slate-100 transition">60,000</button>
+                <button type="button" data-preset-salary="80000" class="preset-salary-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-400 hover:bg-slate-100 transition">80,000</button>
+              </div>
+              <p id="monthly-salary-hint" class="mt-1.5 text-xs text-slate-500">
+                輸入本薪與固定津貼總額；低於 30,900 元將以 2027 全時第 1 級投保薪資試算。
+              </p>
+              <p id="min-wage-warning" class="hidden mt-1.5 text-xs font-medium text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2" role="status"></p>
+            </div>
+
+            <!-- 內含免稅伙食費 -->
+            <fieldset>
+              <legend class="block text-sm font-semibold text-slate-800 mb-1.5">
+                內含免稅伙食費（上限 3,000 元/月）
+              </legend>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="relative flex items-center justify-center gap-2 min-h-[46px] px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition">
+                  <input type="radio" name="meal_allowance" value="3000" checked class="sr-only">
+                  <span class="text-sm font-semibold tabular-nums">3,000 元（預設）</span>
+                </label>
+                <label class="relative flex items-center justify-center gap-2 min-h-[46px] px-3 py-2 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition">
+                  <input type="radio" name="meal_allowance" value="0" class="sr-only">
+                  <span class="text-sm font-semibold tabular-nums">0 元（不含伙食費）</span>
+                </label>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-500">
+                免稅伙食費不計入本工具之勞健保投保級距與應稅薪資。
+              </p>
+            </fieldset>
+
+            <!-- 健保眷屬人數 -->
+            <fieldset>
+              <legend class="block text-sm font-semibold text-slate-800 mb-1.5">
+                健保依附眷屬人數（最多計收 3 口）
+              </legend>
+              <div class="grid grid-cols-4 gap-2">
+                <label class="flex flex-col items-center justify-center min-h-[48px] px-2 py-1.5 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                  <input type="radio" name="nhi_dependents" value="0" checked class="sr-only">
+                  <span class="text-sm font-bold tabular-nums">0 口</span>
+                  <span class="text-[11px] opacity-75">僅本人</span>
+                </label>
+                <label class="flex flex-col items-center justify-center min-h-[48px] px-2 py-1.5 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                  <input type="radio" name="nhi_dependents" value="1" class="sr-only">
+                  <span class="text-sm font-bold tabular-nums">1 口</span>
+                  <span class="text-[11px] opacity-75">共 2 人</span>
+                </label>
+                <label class="flex flex-col items-center justify-center min-h-[48px] px-2 py-1.5 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                  <input type="radio" name="nhi_dependents" value="2" class="sr-only">
+                  <span class="text-sm font-bold tabular-nums">2 口</span>
+                  <span class="text-[11px] opacity-75">共 3 人</span>
+                </label>
+                <label class="flex flex-col items-center justify-center min-h-[48px] px-2 py-1.5 rounded-xl border border-slate-300 bg-white cursor-pointer has-[:checked]:border-[#0F172A] has-[:checked]:bg-slate-900 has-[:checked]:text-white has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-[#059669] has-[:focus-visible]:ring-offset-2 transition text-center">
+                  <input type="radio" name="nhi_dependents" value="3" class="sr-only">
+                  <span class="text-sm font-bold tabular-nums">3 口以上</span>
+                  <span class="text-[11px] opacity-75">上限 4 人</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- 勞工自願提繳退休金滑桿 -->
+            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <label for="input-pension-self" class="text-sm font-semibold text-slate-800">
+                  勞工自提退休金比例
+                </label>
+                <div class="flex items-baseline gap-1.5">
+                  <span id="label-pension-self-pct" class="text-base font-extrabold text-blue-700 tabular-nums">0%</span>
+                  <span id="label-pension-self-amt" class="text-xs font-semibold text-slate-500 tabular-nums">（每月 $0）</span>
+                </div>
+              </div>
+              <input
+                type="range"
+                id="input-pension-self"
+                name="pension_self_pct"
+                min="0"
+                max="6"
+                step="1"
+                value="0"
+                class="fintech-slider"
+                aria-describedby="pension-self-desc"
+              >
+              <div class="flex justify-between text-[11px] font-medium text-slate-400 tabular-nums mt-1.5 px-0.5" aria-hidden="true">
+                <span>0%</span><span>1%</span><span>2%</span><span>3%</span><span>4%</span><span>5%</span><span>6%</span>
+              </div>
+              <p id="pension-self-desc" class="mt-2 text-xs text-slate-600 leading-relaxed">
+                自提金額存入個人勞退專戶，全額不計入當年綜合所得稅課稅。
+              </p>
+            </div>
+
+            <!-- 預估年終獎金月數（連動全年實領總額） -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="input-year-end-months" class="text-sm font-semibold text-slate-800">
+                  預估年終獎金月數（計算全年實領用）
+                </label>
+                <span id="label-year-end-gross" class="text-xs font-semibold text-slate-500 tabular-nums">約 NT$ 90,000</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <div class="relative w-28 shrink-0">
+                  <input
+                    type="number"
+                    inputmode="decimal"
+                    id="input-year-end-months"
+                    name="year_end_months"
+                    value="2"
+                    min="0"
+                    max="24"
+                    step="0.5"
+                    class="w-full min-h-[44px] pl-3 pr-9 py-2 text-sm font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]"
+                  >
+                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">個月</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5" role="group" aria-label="年終月數快速選擇">
+                  <button type="button" data-preset-months="0" class="preset-months-btn min-h-[36px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">0</button>
+                  <button type="button" data-preset-months="1" class="preset-months-btn min-h-[36px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">1 個月</button>
+                  <button type="button" data-preset-months="1.5" class="preset-months-btn min-h-[36px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">1.5</button>
+                  <button type="button" data-preset-months="2" class="preset-months-btn min-h-[36px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">2 個月</button>
+                  <button type="button" data-preset-months="3" class="preset-months-btn min-h-[36px] px-2.5 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">3 個月</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <!-- 右側即時輸出區 -->
+          <div class="lg:col-span-7 space-y-5">
+            <!-- 核心數據卡片：每月實際入帳淨額 + 全年預估實領總額 -->
+            <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white p-5 sm:p-6 shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-700/80">
+                <div>
+                  <span class="text-xs font-medium text-slate-400">2027 實領試算結果（即時更新）</span>
+                  <div class="flex flex-wrap items-center gap-2 mt-1 text-xs text-slate-300 tabular-nums">
+                    <span>投保基礎：<strong id="res-insurable-base" class="text-white">42,000</strong></span>
+                    <span class="text-slate-600">|</span>
+                    <span>勞保級距：<strong id="res-labor-bracket" class="text-white">42,000</strong></span>
+                    <span class="text-slate-600">|</span>
+                    <span>健保級距：<strong id="res-nhi-bracket" class="text-white">42,000</strong></span>
+                    <span class="text-slate-600">|</span>
+                    <span>勞退級距：<strong id="res-pension-bracket" class="text-white">42,000</strong></span>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  id="btn-copy-monthly"
+                  class="inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition cursor-pointer"
+                >
+                  <span aria-hidden="true">📋</span>
+                  <span id="copy-monthly-text">一鍵複製試算明細</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-5">
+                <div>
+                  <div class="text-xs font-medium text-slate-300">每月實際入帳淨額</div>
+                  <div class="mt-1 flex items-baseline gap-1.5">
+                    <span class="text-sm font-semibold text-emerald-400">NT$</span>
+                    <output id="res-monthly-net" for="input-monthly-salary input-pension-self" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-emerald-400 tabular-nums">43,257</output>
+                  </div>
+                  <div class="mt-1.5 text-xs text-slate-300 tabular-nums">
+                    實領比例 <strong id="res-net-ratio" class="text-white">96.1%</strong>（每月扣除 <span id="res-total-deduction">1,743</span> 元）
+                  </div>
+                </div>
+
+                <div class="sm:border-l sm:border-slate-700/80 sm:pl-5 pt-4 sm:pt-0 border-t sm:border-t-0 border-slate-700/80">
+                  <div class="text-xs font-medium text-slate-300">
+                    全年預估實領總額（含 <span id="res-annual-months" class="tabular-nums">2</span> 個月年終）
+                  </div>
+                  <div class="mt-1 flex items-baseline gap-1.5">
+                    <span class="text-sm font-semibold text-white/80">NT$</span>
+                    <output id="res-annual-net" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white tabular-nums">609,084</output>
+                  </div>
+                  <div id="res-annual-sub" class="mt-1.5 text-xs text-slate-300 tabular-nums leading-relaxed">
+                    12 個月薪資 519,084 ＋ 年終實領 90,000
+                  </div>
+                </div>
+              </div>
+
+              <!-- 高薪月預扣提示 -->
+              <div id="monthly-tax-notice" class="hidden mt-4 text-xs text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg px-3 py-2 leading-relaxed"></div>
+            </div>
+
+            <!-- 視覺化比例長條圖 -->
+            <div class="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <h3 class="text-sm font-bold text-slate-900">每月薪資去向比例</h3>
+                <span class="text-xs text-slate-500 tabular-nums">月薪總額 NT$ <strong id="bar-gross-label" class="text-slate-700">45,000</strong></span>
+              </div>
+
+              <!-- Stacked Horizontal Bar -->
+              <div class="w-full h-5 rounded-full bg-slate-100 overflow-hidden flex" role="img" id="salary-bar-chart" aria-label="每月薪資佔比長條圖">
+                <div id="bar-seg-net" class="bg-[#059669] h-full transition-all duration-300" style="width: 96.13%"></div>
+                <div id="bar-seg-insurance" class="bg-amber-500 h-full transition-all duration-300" style="width: 3.87%"></div>
+                <div id="bar-seg-pension" class="bg-blue-600 h-full transition-all duration-300" style="width: 0%"></div>
+              </div>
+
+              <!-- Legend -->
+              <div class="mt-3.5 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
+                <div class="flex items-center justify-between sm:justify-start gap-2 bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-2">
+                  <span class="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span class="w-2.5 h-2.5 rounded-full bg-[#059669] shrink-0"></span>實領現金
+                  </span>
+                  <span class="font-bold text-[#059669] tabular-nums ml-auto"><span id="legend-net-amt">43,257</span> (<span id="legend-net-pct">96.1%</span>)</span>
+                </div>
+                <div class="flex items-center justify-between sm:justify-start gap-2 bg-amber-50/70 border border-amber-100 rounded-lg px-3 py-2">
+                  <span class="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-500 shrink-0"></span>勞健保自付
+                  </span>
+                  <span class="font-bold text-amber-700 tabular-nums ml-auto"><span id="legend-ins-amt">1,743</span> (<span id="legend-ins-pct">3.9%</span>)</span>
+                </div>
+                <div class="flex items-center justify-between sm:justify-start gap-2 bg-blue-50/70 border border-blue-100 rounded-lg px-3 py-2">
+                  <span class="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span class="w-2.5 h-2.5 rounded-full bg-blue-600 shrink-0"></span>勞退自提專戶
+                  </span>
+                  <span class="font-bold text-blue-700 tabular-nums ml-auto"><span id="legend-pen-amt">0</span> (<span id="legend-pen-pct">0.0%</span>)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 勞資雙方明細對照表 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <!-- 員工自付明細 -->
+              <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
+                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <h3 class="text-sm font-bold text-slate-900">員工每月自付明細</h3>
+                  <span class="text-[11px] font-medium text-slate-500">上班族視角</span>
+                </div>
+                <dl class="divide-y divide-slate-100 text-sm px-4">
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">月薪總額</dt>
+                    <dd id="dt-emp-gross" class="font-semibold tabular-nums text-slate-900">45,000 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      勞保費（含就保 1%）
+                      <span class="block text-[11px] text-slate-400">費率 13% × 自付 20%</span>
+                    </dt>
+                    <dd id="dt-emp-labor" class="font-semibold tabular-nums text-amber-700">-1,092 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      健保費（<span id="dt-nhi-count-label">僅本人</span>）
+                      <span class="block text-[11px] text-slate-400">費率 5.17% × 自付 30%</span>
+                    </dt>
+                    <dd id="dt-emp-nhi" class="font-semibold tabular-nums text-amber-700">-651 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      勞退自提（<span id="dt-self-pen-rate">0%</span>）
+                      <span class="block text-[11px] text-slate-400">存進個人專戶・免稅</span>
+                    </dt>
+                    <dd id="dt-emp-pension" class="font-semibold tabular-nums text-blue-700">0 元</dd>
+                  </div>
+                  <div class="py-3 flex justify-between gap-2 bg-emerald-50/60 -mx-4 px-4">
+                    <dt class="font-bold text-slate-900">每月實際入帳淨額</dt>
+                    <dd id="dt-emp-net" class="font-extrabold tabular-nums text-[#059669] text-base">43,257 元</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <!-- 雇主隱藏總成本 -->
+              <div class="rounded-xl border border-slate-200 bg-white overflow-hidden">
+                <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                  <h3 class="text-sm font-bold text-slate-900">雇主隱藏總成本</h3>
+                  <span class="text-[11px] font-medium text-slate-500">企業／小老闆視角</span>
+                </div>
+                <dl class="divide-y divide-slate-100 text-sm px-4">
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">給付員工月薪</dt>
+                    <dd id="dt-er-gross" class="font-semibold tabular-nums text-slate-900">45,000 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      雇主負擔勞保（70%）
+                      <span class="block text-[11px] text-slate-400">普通事故 12% ＋ 就保 1%</span>
+                    </dt>
+                    <dd id="dt-er-labor" class="font-semibold tabular-nums text-slate-800">+3,822 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      雇主負擔健保（60%）
+                      <span class="block text-[11px] text-slate-400">乘以平均眷口係數 1.56</span>
+                    </dt>
+                    <dd id="dt-er-nhi" class="font-semibold tabular-nums text-slate-800">+2,032 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      雇主強制勞退（6%）
+                      <span class="block text-[11px] text-slate-400">法定最低強制提撥</span>
+                    </dt>
+                    <dd id="dt-er-pension" class="font-semibold tabular-nums text-slate-800">+2,520 元</dd>
+                  </div>
+                  <div class="py-2.5 flex justify-between gap-2">
+                    <dt class="text-slate-600">
+                      職災保險＋工資墊償
+                      <span class="block text-[11px] text-slate-400">職災 0.20% ＋ 墊償 0.025%</span>
+                    </dt>
+                    <dd id="dt-er-accident" class="font-semibold tabular-nums text-slate-800">+95 元</dd>
+                  </div>
+                  <div class="py-3 flex justify-between items-baseline gap-2 bg-slate-900 text-white -mx-4 px-4">
+                    <dt class="font-bold">
+                      雇主實質總支出
+                      <span id="dt-er-extra-pct" class="ml-1 text-xs font-medium text-emerald-300 tabular-nums">(+18.8%)</span>
+                    </dt>
+                    <dd id="dt-er-total" class="font-extrabold tabular-nums text-base">53,469 元</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <!-- 退休金專戶與節稅摘要列 -->
+            <div class="rounded-xl bg-blue-50/70 border border-blue-200/80 px-4 py-3 text-xs sm:text-sm text-slate-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <div>
+                <strong class="text-slate-900">個人勞退專戶每月累積：</strong>
+                雇主 6%（<span id="summary-er-pen" class="font-semibold tabular-nums">2,520</span> 元）＋ 自提（<span id="summary-self-pen" class="font-semibold tabular-nums">0</span> 元）＝
+                <strong id="summary-total-pen" class="text-blue-700 tabular-nums">2,520 元／月</strong>
+              </div>
+              <div id="summary-tax-saving" class="text-xs font-semibold text-blue-800 tabular-nums">
+                開啟自提 6% 全年最多減少應稅所得 30,240 元
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================== -->
+      <!-- TAB 2：年終／三節獎金實領試算                                              -->
+      <!-- ===================================================================== -->
+      <div role="tabpanel" id="panel-bonus" aria-labelledby="tab-btn-bonus" hidden>
+        <div class="p-4 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+
+          <!-- 左側獎金輸入區 -->
+          <form id="bonus-form" class="lg:col-span-5 space-y-5" aria-labelledby="bonus-input-heading">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+              <h2 id="bonus-input-heading" class="text-base font-bold text-slate-900">年終／三節獎金條件</h2>
+              <button type="button" id="btn-sync-from-tab1" class="text-xs font-medium text-[#059669] hover:text-emerald-800 underline underline-offset-2">
+                同步 Tab 1 月薪
+              </button>
+            </div>
+
+            <!-- 獎金總額 -->
+            <div>
+              <label for="input-bonus-amount" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                單次發放獎金總額（新台幣）
+              </label>
+              <div class="relative">
+                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm font-semibold text-slate-500">NT$</span>
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  id="input-bonus-amount"
+                  name="bonus_amount"
+                  value="100000"
+                  autocomplete="off"
+                  class="w-full min-h-[48px] pl-12 pr-12 py-2.5 text-lg font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669] focus:ring-2 focus:ring-emerald-500/20 transition"
+                  placeholder="例如：100000"
+                >
+                <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">元</span>
+              </div>
+              <div class="mt-2.5 flex flex-wrap gap-1.5" role="group" aria-label="常用獎金快速填入">
+                <button type="button" data-preset-bonus="50000" class="preset-bonus-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">50,000</button>
+                <button type="button" data-preset-bonus="90500" class="preset-bonus-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">90,500</button>
+                <button type="button" data-preset-bonus="100000" class="preset-bonus-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">100,000</button>
+                <button type="button" data-preset-bonus="150000" class="preset-bonus-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">150,000</button>
+                <button type="button" data-preset-bonus="200000" class="preset-bonus-btn min-h-[34px] px-2.5 py-1 text-xs font-semibold tabular-nums rounded-lg border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100">200,000</button>
+              </div>
+            </div>
+
+            <!-- 個人月薪（用於自動推算投保級距） -->
+            <div>
+              <label for="input-bonus-salary" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                個人月薪（自動推算健保投保級距）
+              </label>
+              <div class="relative">
+                <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-sm font-semibold text-slate-500">NT$</span>
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  id="input-bonus-salary"
+                  name="bonus_salary"
+                  value="45000"
+                  autocomplete="off"
+                  class="w-full min-h-[46px] pl-12 pr-12 py-2 text-base font-bold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]"
+                >
+                <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3.5 text-sm text-slate-400">元</span>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-500">
+                自動依 2027 健保級距表（扣除免稅伙食費設定）對應；若已知實際投保金額可直接於下方覆寫。
+              </p>
+            </div>
+
+            <!-- 健保投保金額級距（可手動覆寫） -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="select-bonus-nhi-bracket" class="text-sm font-semibold text-slate-800">
+                  當月健保投保金額級距
+                </label>
+                <span id="bonus-bracket-mode-badge" class="text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-50 text-[#059669] border border-emerald-200">自動帶入</span>
+              </div>
+              <select
+                id="select-bonus-nhi-bracket"
+                name="bonus_nhi_bracket"
+                class="w-full min-h-[46px] px-3.5 py-2 text-sm font-semibold tabular-nums text-slate-900 bg-white border border-slate-300 rounded-xl focus:border-[#059669]"
+              >
+                <option value="auto">自動依個人月薪對應級距</option>
+                <!-- 由 JS 依 CONFIG_2027.nhi.brackets 自動完整注入 57 級選項 -->
+              </select>
+              <p class="mt-1.5 text-xs text-slate-500 tabular-nums">
+                目前套用健保投保金額：<strong id="bonus-active-nhi-bracket" class="text-slate-800">42,000 元</strong>（4 倍門檻 ＝ <strong id="bonus-active-4x" class="text-slate-800">168,000 元</strong>）
+              </p>
+            </div>
+
+            <!-- 進階可調參數：本年度累計已領獎金 & 預扣門檻微調 -->
+            <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-4 space-y-3.5">
+              <div class="text-xs font-bold text-slate-700">進階試算參數（選填／可自訂）</div>
+              <div>
+                <label for="input-bonus-prev" class="block text-xs font-semibold text-slate-700 mb-1">
+                  同年度先前已領獎金累計（計算二代健保 4 倍累計用）
+                </label>
+                <div class="relative">
+                  <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-xs font-semibold text-slate-400">NT$</span>
+                  <input
+                    type="text"
+                    inputmode="numeric"
+                    id="input-bonus-prev"
+                    name="bonus_prev"
+                    value="0"
+                    class="w-full min-h-[40px] pl-10 pr-10 py-1.5 text-sm font-semibold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]"
+                  >
+                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">元</span>
+                </div>
+              </div>
+              <div>
+                <label for="input-tax-threshold" class="block text-xs font-semibold text-slate-700 mb-1">
+                  薪資所得稅 5% 預扣起扣門檻（預設 90,501 元）
+                </label>
+                <div class="relative">
+                  <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-xs font-semibold text-slate-400">NT$</span>
+                  <input
+                    type="text"
+                    inputmode="numeric"
+                    id="input-tax-threshold"
+                    name="tax_threshold"
+                    value="90501"
+                    class="w-full min-h-[40px] pl-10 pr-10 py-1.5 text-sm font-semibold tabular-nums bg-white border border-slate-300 rounded-lg focus:border-[#059669]"
+                  >
+                  <span class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-xs text-slate-400">元</span>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <!-- 右側獎金輸出區 -->
+          <div class="lg:col-span-7 space-y-5">
+            <!-- 獎金實領 Hero 卡片 -->
+            <div class="rounded-2xl bg-gradient-to-br from-[#0F172A] to-[#1E293B] text-white p-5 sm:p-6 shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-700/80">
+                <div>
+                  <span class="text-xs font-medium text-slate-400">單次獎金實領結果</span>
+                  <div class="text-xs text-slate-300 mt-0.5 tabular-nums">
+                    獎金總額 NT$ <strong id="bonus-res-gross" class="text-white">100,000</strong>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  id="btn-copy-bonus"
+                  class="inline-flex items-center gap-1.5 min-h-[38px] px-3.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition cursor-pointer"
+                >
+                  <span aria-hidden="true">📋</span>
+                  <span id="copy-bonus-text">一鍵複製試算明細</span>
+                </button>
+              </div>
+
+              <div class="pt-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div>
+                  <div class="text-xs font-medium text-slate-300">獎金實際入帳金額</div>
+                  <div class="mt-1 flex items-baseline gap-1.5">
+                    <span class="text-sm font-semibold text-emerald-400">NT$</span>
+                    <output id="bonus-res-net" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-emerald-400 tabular-nums">95,000</output>
+                  </div>
+                </div>
+                <div class="text-left sm:text-right text-xs text-slate-300 tabular-nums space-y-1">
+                  <div>實領比例：<strong id="bonus-res-ratio" class="text-white">95.0%</strong></div>
+                  <div>當次總計扣除：<strong id="bonus-res-total-deduct" class="text-amber-300">5,000 元</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 兩大扣繳明細卡片 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="rounded-xl border border-slate-200 bg-white p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-slate-500">預扣 5% 薪資所得稅</span>
+                  <span id="bonus-tax-status" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">達門檻預扣</span>
+                </div>
+                <div id="bonus-res-tax" class="mt-2 text-2xl font-extrabold tabular-nums text-slate-900">-5,000 元</div>
+                <p id="bonus-tax-formula" class="mt-1.5 text-xs text-slate-500 leading-relaxed tabular-nums">
+                  單次達 90,501 元，按全額預扣 5%（隔年 5 月報稅多退少補）。
+                </p>
+              </div>
+
+              <div class="rounded-xl border border-slate-200 bg-white p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-slate-500">二代健保 2.11% 補充保費</span>
+                  <span id="bonus-nhi-status" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">免扣繳</span>
+                </div>
+                <div id="bonus-res-nhi" class="mt-2 text-2xl font-extrabold tabular-nums text-slate-900">0 元</div>
+                <p id="bonus-nhi-formula" class="mt-1.5 text-xs text-slate-500 leading-relaxed tabular-nums">
+                  未超過 4 倍健保投保金額門檻（168,000 元），免計收補充保費。
+                </p>
+              </div>
+            </div>
+
+            <!-- 貼心門檻雷達提示 -->
+            <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5 space-y-4">
+              <h3 class="text-sm font-bold text-slate-900">扣稅／補充保費門檻雷達</h3>
+
+              <!-- 門檻 1：5% 預扣稅 -->
+              <div>
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                  <span class="font-semibold text-slate-700">所得稅 5% 預扣門檻</span>
+                  <span id="radar-tax-cap" class="font-bold tabular-nums text-slate-600">門檻 NT$ 90,501</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-slate-200 overflow-hidden">
+                  <div id="radar-tax-bar" class="h-full bg-amber-500 transition-all duration-300" style="width: 100%"></div>
+                </div>
+                <p id="radar-tax-tip" class="mt-2 text-xs sm:text-[13px] font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums"></p>
+              </div>
+
+              <!-- 門檻 2：二代健保 4 倍 -->
+              <div>
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                  <span class="font-semibold text-slate-700">二代健保 2.11% 門檻（投保金額 × 4 倍）</span>
+                  <span id="radar-nhi-cap" class="font-bold tabular-nums text-slate-600">門檻 NT$ 168,000</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-slate-200 overflow-hidden">
+                  <div id="radar-nhi-bar" class="h-full bg-[#059669] transition-all duration-300" style="width: 59.5%"></div>
+                </div>
+                <p id="radar-nhi-tip" class="mt-2 text-xs sm:text-[13px] font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================== -->
+      <!-- TAB 3：2027 常見月薪實領速查表（SEO 長尾關鍵字區塊）                         -->
+      <!-- ===================================================================== -->
+      <div role="tabpanel" id="panel-table" aria-labelledby="tab-btn-table" hidden>
+        <div class="p-4 sm:p-6 lg:p-8 space-y-5">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <h2 id="quick-table-caption" class="text-lg font-bold text-slate-900">
+                2027（民國 116 年）常見月薪實領與雇主總成本速查表
+              </h2>
+              <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                以單身無眷屬、勞保費率 13%（含就保 1%）、健保 5.17% 與職災墊償 0.225% 試算；點擊任一列「帶入微調」可立即回 Tab 1 調整眷屬或年終月數。
+              </p>
+            </div>
+            <!-- 速查表伙食費條件切換 -->
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 self-start md:self-auto shrink-0" role="group" aria-label="速查表免稅伙食費設定">
+              <button type="button" id="table-meal-3000" data-table-meal="3000" aria-pressed="true" class="min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm transition cursor-pointer">
+                含免稅伙食費 3,000 元
+              </button>
+              <button type="button" id="table-meal-0" data-table-meal="0" aria-pressed="false" class="min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer">
+                不含伙食費（0 元）
+              </button>
+            </div>
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="quick-table-caption" class="quick-table-wrapper rounded-xl border border-slate-200 bg-white">
+            <table class="responsive-salary-table w-full text-left border-collapse">
+              <caption class="sr-only">2027（民國 116 年）台灣常見月薪 30,900 至 100,000 元在無自提與自提 6% 下之每月實領金額與雇主總成本速查表</caption>
+              <thead class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-600">
+                <tr>
+                  <th scope="col" class="py-3.5 px-4">月薪總額（勞／健保級距）</th>
+                  <th scope="col" class="py-3.5 px-4 text-right">勞健保自付</th>
+                  <th scope="col" class="py-3.5 px-4 text-right">無自提（0%）每月實領</th>
+                  <th scope="col" class="py-3.5 px-4 text-right">自提 6% 每月實領</th>
+                  <th scope="col" class="py-3.5 px-4 text-right">雇主隱藏總成本</th>
+                  <th scope="col" class="py-3.5 px-4 text-center">操作</th>
+                </tr>
+              </thead>
+              <!-- 預先靜態渲染 2027 精確試算列（利於 SEO 爬蟲索引），JS 切換條件時同步更新 -->
+              <tbody id="quick-salary-tbody" class="divide-y divide-slate-100 text-sm tabular-nums">
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 30,900
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 30,900 ／ 健保 30,900</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-1,283 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">29,617 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">27,763 元<span class="block text-[11px] font-normal text-blue-600">自提存 1,854</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">37,131 元<span class="block text-[11px] font-normal text-slate-500">+20.2%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="30900" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 35,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 33,300 ／ 健保 33,300</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-1,382 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">33,618 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">31,620 元<span class="block text-[11px] font-normal text-blue-600">自提存 1,998</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">41,714 元<span class="block text-[11px] font-normal text-slate-500">+19.2%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="35000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 40,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 38,200 ／ 健保 38,200</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-1,585 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">38,415 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">36,123 元<span class="block text-[11px] font-normal text-blue-600">自提存 2,292</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">47,703 元<span class="block text-[11px] font-normal text-slate-500">+19.3%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="40000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 45,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 42,000 ／ 健保 42,000</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-1,743 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">43,257 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">40,737 元<span class="block text-[11px] font-normal text-blue-600">自提存 2,520</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">53,469 元<span class="block text-[11px] font-normal text-slate-500">+18.8%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="45000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 50,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 45,800 ／ 健保 48,200</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-1,939 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">48,061 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">45,169 元<span class="block text-[11px] font-normal text-blue-600">自提存 2,892</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">59,499 元<span class="block text-[11px] font-normal text-slate-500">+19.0%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="50000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 60,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 45,800 ／ 健保 57,800</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-2,087 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">57,913 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">54,445 元<span class="block text-[11px] font-normal text-blue-600">自提存 3,468</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">70,560 元<span class="block text-[11px] font-normal text-slate-500">+17.6%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="60000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 70,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 45,800 ／ 健保 69,800</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-2,274 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">67,726 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">63,538 元<span class="block text-[11px] font-normal text-blue-600">自提存 4,188</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">81,885 元<span class="block text-[11px] font-normal text-slate-500">+17.0%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="70000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 80,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 45,800 ／ 健保 80,200</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-2,435 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">77,565 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">72,753 元<span class="block text-[11px] font-normal text-blue-600">自提存 4,812</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">93,018 元<span class="block text-[11px] font-normal text-slate-500">+16.3%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="80000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50/80 transition-colors">
+                  <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+                    NT$ 100,000
+                    <span class="block text-[11px] font-normal text-slate-500">勞保 45,800 ／ 健保 101,100</span>
+                  </th>
+                  <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-2,759 元</td>
+                  <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">97,241 元</td>
+                  <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">91,175 元<span class="block text-[11px] font-normal text-blue-600">自提存 6,066</span></td>
+                  <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">115,283 元<span class="block text-[11px] font-normal text-slate-500">+15.3%</span></td>
+                  <td class="py-3.5 px-4 text-center">
+                    <button type="button" data-apply-salary="100000" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 高單價金融／工具分潤導購卡片（位於計算結果正下方） -->
+    <section aria-labelledby="affiliate-card-title" class="rounded-2xl bg-[#0F172A] text-white p-5 sm:p-7 shadow-sm border border-slate-800">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 text-[11px] font-semibold tracking-wide text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 rounded-md px-2.5 py-0.5">
+            精選理財工具・含合作推薦連結
+          </div>
+          <h2 id="affiliate-card-title" class="text-lg sm:text-xl font-bold text-white leading-snug">
+            💡 領到薪水與年終先別花光！2027 高利活存數位帳戶與報稅神卡整理
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            把每月實領薪資與年終獎金放入高利活存數位帳戶，活存利率最高可達一般定存 2 倍以上；搭配 5 月報稅高回饋分期神卡，輕鬆放大每一分辛苦錢的實際收益。
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 lg:w-72">
+          <!-- 請將 href="#affiliate-link-1" 與 "#affiliate-link-2" 替換為您的金融聯盟行銷分潤連結 -->
+          <a
+            href="#affiliate-link-1"
+            rel="noopener noreferrer sponsored"
+            class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-sm font-bold shadow-sm transition text-center"
+          >
+            <span>2027 高利活存數位帳戶評比</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="#affiliate-link-2"
+            rel="noopener noreferrer sponsored"
+            class="inline-flex items-center justify-center gap-2 min-h-[46px] px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-[#0F172A] text-sm font-bold transition text-center"
+          >
+            <span>2027 繳稅回饋神卡＆分期推薦</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AdSense Slot 2: 計算結果卡片下方矩形／自適應廣告預留位（Zero-CLS 固定最小高度） -->
+    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[250px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-6 text-center">
+      <!-- AdSense Slot -->
+      <!-- 將 Google AdSense 內容中段矩形／回應式廣告代碼 <ins class="adsbygoogle" ...> 貼入此區塊 -->
+      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（計算結果下方 Responsive Display 250px）</span>
+    </aside>
+
+    <!-- SEO 高品質 FAQ 專區（與 JSON-LD FAQPage 內容完整對應） -->
+    <section id="faq-section" aria-labelledby="faq-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+        <div>
+          <h2 id="faq-heading" class="text-xl font-bold text-slate-900">
+            2027（民國 116 年）薪資、勞健保與年終獎金常見問題（FAQ）
+          </h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-500">
+            深入解析 116 年新制勞保 13% 費率、30,900 元最低工資級距、勞退自提節稅與二代健保計算規則。
+          </p>
+        </div>
+        <button
+          type="button"
+          id="btn-toggle-all-faq"
+          aria-expanded="false"
+          class="self-start sm:self-auto min-h-[38px] px-3.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 transition cursor-pointer shrink-0"
+        >
+          全部展開
+        </button>
+      </div>
+
+      <div class="divide-y divide-slate-200 mt-1">
+        <!-- FAQ 1 -->
+        <details class="faq-item py-4" open>
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors">
+            <span>Q1：2027（民國 116 年）勞保費率調漲至 13%，上班族與雇主每月實際多付多少錢？</span>
+            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-3 text-sm text-slate-600 leading-relaxed space-y-2">
+            <p>
+              依《勞工保險條例》法定費率調升機制，自 <strong>2027 年（民國 116 年）1 月 1 日</strong>起，勞工保險普通事故保險費率（含就業保險 1%）由 12.5% 調升 0.5 個百分點至 <strong class="text-slate-900">13%</strong>（即普通事故 12% ＋ 就保 1%）。
+            </p>
+            <p>
+              按法定負擔比例「勞工 20%、雇主 70%、政府 10%」試算：若投保薪資為第 1 級 <strong>30,900 元</strong>，勞工每月自付勞保費為 <strong>804 元</strong>、雇主負擔 <strong>2,812 元</strong>；若投保最高上限 <strong>45,800 元</strong>，勞工每月自付 <strong>1,191 元</strong>（相較 2026 年的 1,145 元，每月多 46 元、全年多 552 元），雇主則由 4,008 元增加至 <strong>4,168 元</strong>（每人每月多 160 元、全年多 1,920 元）。
+            </p>
+          </div>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="faq-item py-4">
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors">
+            <span>Q2：2027 最低工資調升至 30,900 元（時薪 205 元），新版勞健保投保級距表有哪些變動？</span>
+            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-3 text-sm text-slate-600 leading-relaxed space-y-2">
+            <p>
+              配合 2027 年最低工資調整為月薪 <strong>30,900 元</strong>、時薪 <strong>205 元</strong>，勞動部正式修正《勞工保險投保薪資分級表》、《勞工職業災害保險投保薪資分級表》與《勞工退休金月提繳分級表》，<strong>移除舊制 29,500 元與 30,300 元兩級距</strong>，並將一般全時受僱者第 1 級下限統一調高至 30,900 元。
+            </p>
+            <p>
+              修正後，一般勞工勞保分級表縮減為 <strong>10 級</strong>（30,900 ～ 45,800 元）、職災保險為 <strong>20 級</strong>（30,900 ～ 72,800 元）、健保分級表第 1 級同步起跳 30,900 元（最高 313,000 元）。凡原本投保 29,500 元或 30,300 元之在職全時員工，勞保局與健保署皆會於 116 年 1 月 1 日起主動辦理「逕調作業」，雇主無須另行申報，但仍需核對 1 月份計費清單。
+            </p>
+          </div>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="faq-item py-4">
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors">
+            <span>Q3：勞工退休金自願提繳（勞退自提）1%～6% 真的划算嗎？節稅效益怎麼算？</span>
+            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-3 text-sm text-slate-600 leading-relaxed space-y-2">
+            <p>
+              依《勞工退休金條例》，勞工可在每月工資 <strong>1% 至 6%</strong> 範圍內自願提繳退休金（提繳上限級距為 150,000 元，每月最多自提 9,000 元、全年最多 108,000 元）。這筆資金會直接存入個人退休金專戶，且<strong>全額不計入當年度薪資所得課稅</strong>。
+            </p>
+            <p>
+              以提繳級距 60,800 元、自提 6%（每月 3,648 元、全年 43,776 元）為例：若您的綜合所得稅邊際稅率為 <strong>12%</strong>，隔年報稅就能直接少繳約 <strong>5,253 元</strong>稅金；若邊際稅率為 <strong>20%</strong>，則直接省稅 <strong>8,755 元</strong>！加上勞退專戶享有不低於兩年定存利率之最低收益保證與每年基金盈餘分紅，對 12% 以上稅率族群極具節稅複利優勢。
+            </p>
+          </div>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="faq-item py-4">
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors">
+            <span>Q4：年終獎金與三節獎金要扣多少稅？二代健保 2.11% 補充保費與 5% 預扣門檻怎麼算？</span>
+            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-3 text-sm text-slate-600 leading-relaxed space-y-2">
+            <p>
+              年終與三節獎金在稅法上屬於「非每月給付之薪資」，可能觸發兩筆截然不同的扣款：
+            </p>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li>
+                <strong class="text-slate-900">薪資所得稅預扣 5%（全額課徵、可退稅）：</strong>單次發放金額達起扣門檻（預設 <strong>90,501 元</strong>）時，公司必須針對「<strong>獎金全額 × 5%</strong>」先預扣稅款。例如發放 90,500 元預扣 0 元，發放 90,501 元則預扣 4,525 元。但此款項僅為預先繳納，隔年 5 月報稅時會併入年度總所得結算，多退少補。
+              </li>
+              <li>
+                <strong class="text-slate-900">二代健保補充保費 2.11%（僅超額計收、不退還）：</strong>以同一年度累計獎金「超過當月健保投保金額 <strong>4 倍</strong>」的<strong>超過部分</strong>計收 2.11%（單次計費上限 1,000 萬元）。例如健保級距 42,000 元，4 倍門檻為 168,000 元，若領到 200,000 元年終，僅就超出的 32,000 元收取 2.11%（即 675 元）。需特別注意，補充保費屬健保保費，隔年報稅不會退還。
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- FAQ 5 -->
+        <details class="faq-item py-4">
+          <summary class="flex items-center justify-between gap-4 text-sm sm:text-base font-bold text-slate-900 hover:text-[#059669] transition-colors">
+            <span>Q5：每月 3,000 元免稅伙食費如何影響實領薪資與所得稅？實務上需要注意什麼？</span>
+            <svg class="faq-chevron w-5 h-5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-3 text-sm text-slate-600 leading-relaxed space-y-2">
+            <p>
+              財政部已將員工免稅伙食費上限調高至每人每月 <strong>3,000 元</strong>（全年最高 36,000 元免列入薪資所得課稅）。若公司將薪資結構拆分出 3,000 元免稅伙食津貼，對上班族而言，隔年報稅可直接少算 36,000 元應稅所得（以 12% 稅率計，全年省稅 4,320 元）。
+            </p>
+            <p>
+              本計算機依設定將免稅伙食費自投保級距與應稅薪資中扣除，並提供一鍵切換為 0 元的功能。實務提醒：依勞動部解釋，若伙食津貼屬於「每月固定發放之經常性給與」，在勞基法實務上多仍計入勞健保與勞退投保薪資，建議您核對個人薪資條上公司實際申報的投保級距，即可透過本工具切換伙食費選項獲得最精確的實領數字。
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- AdSense Slot 3: 頁尾上方橫幅廣告預留位（Zero-CLS 固定最小高度） -->
+    <aside aria-label="廣告版位預留" class="adsense-slot w-full min-h-[90px] rounded-xl border border-dashed border-slate-300 bg-slate-100/80 flex flex-col items-center justify-center px-4 py-3 text-center">
+      <!-- AdSense Slot -->
+      <!-- 將 Google AdSense 頁尾上方廣告代碼 <ins class="adsbygoogle" ...> 貼入此區塊 -->
+      <span class="text-xs font-medium tracking-wide text-slate-400 uppercase">Advertisement · 廣告版位預留（頁尾上方 Banner 90px）</span>
+    </aside>
+
+  </main>
+
+  <!-- 頁尾（含 AdSense 合規三按鈕） -->
+  <footer class="mt-8 bg-[#0F172A] text-slate-300 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-sm font-bold text-white">2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機</div>
+          <p class="text-xs text-slate-400">
+            依據台灣 116 年度最低工資、勞工保險、全民健康保險及勞工退休金法規參數製作，僅供財務試算參考。
+          </p>
+        </div>
+        <nav aria-label="網站法規與政策資訊" class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <button type="button" data-open-modal="modal-about" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 transition cursor-pointer">
+            關於本站
+          </button>
+          <button type="button" data-open-modal="modal-privacy" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 transition cursor-pointer">
+            隱私權政策
+          </button>
+          <button type="button" data-open-modal="modal-disclaimer" class="min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-200 hover:text-white hover:bg-slate-800 border border-slate-700 transition cursor-pointer">
+            免責聲明
+          </button>
+        </nav>
+      </div>
+      <div class="mt-6 pt-5 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-500">
+        <span>&copy; 2026–2027 台灣薪資與勞健保實領計算機. All rights reserved.</span>
+        <span>法規資料版本：2027（民國 116 年）適用基準</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- AdSense 合規彈窗（原生 <dialog> 元素，支援 Esc 與點擊外部輕量關閉）           -->
+  <!-- ========================================================================= -->
+
+  <!-- Modal 1：關於本站 -->
+  <dialog id="modal-about" closedby="any" aria-labelledby="modal-about-title">
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
+      <h2 id="modal-about-title" class="text-lg font-bold text-slate-900">關於本站</h2>
+      <form method="dialog">
+        <button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </form>
+    </div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-4">
+      <p>
+        「<strong>2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機</strong>」是一個專為台灣上班族、求職談薪者、人資專員與中小企業主打造的免費純前端薪資試算工具。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">資料依據與設計理念</h3>
+      <ul class="list-disc pl-5 space-y-1.5">
+        <li>整合 2027（民國 116 年）最低工資月薪 30,900 元、時薪 205 元與最新勞保 10 級、職災 20 級、勞退與健保投保分級表。</li>
+        <li>同步納入勞保普通事故費率調升至 13%（含就業保險 1%）、全民健保 5.17%（雇主平均眷口係數 1.56）與二代健保 2.11% 補充保費規則。</li>
+        <li>所有試算邏輯皆於您的瀏覽器本機端即時執行，無須登入、不傳輸任何個人薪資資料至遠端伺服器，確保隱私與流暢體驗。</li>
+      </ul>
+      <h3 class="text-base font-bold text-slate-900">聯絡我們</h3>
+      <p>
+        若您發現法規公告更新、級距微調建議或有任何商務合作需求，歡迎來信至：<span class="font-semibold text-slate-900">contact@example.com</span>（部署後請更換為您的實際聯絡信箱）。
+      </p>
+    </div>
+    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
+      <form method="dialog">
+        <button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-semibold cursor-pointer">了解，關閉視窗</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Modal 2：隱私權政策（含 Cookie 與 Google AdSense 廣告合規說明） -->
+  <dialog id="modal-privacy" closedby="any" aria-labelledby="modal-privacy-title">
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
+      <h2 id="modal-privacy-title" class="text-lg font-bold text-slate-900">隱私權政策（含 Cookie 與廣告說明）</h2>
+      <form method="dialog">
+        <button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </form>
+    </div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-4">
+      <p>
+        本站非常重視您的個人隱私權。本政策說明您在使用本薪資計算機服務時，資訊如何被處理與保護。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">1. 本地端運算與個資不蒐集原則</h3>
+      <p>
+        您於本站輸入的所有金額（包含月薪、年終獎金、眷屬人數與勞退自提比例）皆僅於您的裝置瀏覽器記憶體內進行即時試算，本站<strong>不會</strong>收集、儲存或傳輸您的薪資數據至任何伺服器或第三方資料庫。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">2. Cookie 與第三方廣告服務（Google AdSense）</h3>
+      <p>
+        為維持網站免費營運，本站可能使用 Google AdSense 等第三方廣告聯播網提供廣告服務。包含 Google 在內的第三方供應商會使用 Cookie（例如 DoubleClick DART Cookie），根據使用者先前造訪本站或其他網站的紀錄來放送相關廣告。
+      </p>
+      <p>
+        您可以隨時前往 Google 廣告設定頁面（<span class="font-medium text-slate-800">https://adssettings.google.com/</span>）選擇停用個人化廣告，或透過您的瀏覽器設定管理與拒絕 Cookie 存取；您亦可參閱 Google 隱私權與條款了解合作夥伴網站如何使用資料。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">3. 聯盟行銷連結揭露</h3>
+      <p>
+        本站頁面中之理財工具或金融商品推薦按鈕可能包含聯盟行銷（Affiliate）合作連結。若您透過該連結完成申請或申辦，本站可能獲得合作夥伴提供之合理分潤報酬，該報酬<strong>不會</strong>增加您的任何費用，亦不影響本計算機之中立試算結果。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">4. 政策修訂</h3>
+      <p>
+        本站保留因應法令或服務調整修訂本隱私權政策之權利，修訂後將直接公告於本頁面，不另行個別通知。
+      </p>
+    </div>
+    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
+      <form method="dialog">
+        <button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-semibold cursor-pointer">關閉視窗</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Modal 3：免責聲明 -->
+  <dialog id="modal-disclaimer" closedby="any" aria-labelledby="modal-disclaimer-title">
+    <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50 shrink-0">
+      <h2 id="modal-disclaimer-title" class="text-lg font-bold text-slate-900">免責聲明</h2>
+      <form method="dialog">
+        <button type="submit" aria-label="關閉視窗" autofocus class="min-w-[36px] min-h-[36px] rounded-lg hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </form>
+    </div>
+    <div class="p-6 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-4">
+      <p>
+        本站提供之 2027（民國 116 年）薪資、勞健保、勞退、雇主成本與獎金扣繳試算結果，均係依據勞動部、衛生福利部中央健康保險署及財政部已公告或預定施行之法定費率與分級表進行模擬計算，<strong>僅供個人財務規劃與一般知識參考之用</strong>，不構成正式法律、會計或稅務申報意見。
+      </p>
+      <h3 class="text-base font-bold text-slate-900">實務差異說明</h3>
+      <ul class="list-disc pl-5 space-y-1.5">
+        <li><strong>行業職災費率差異：</strong>雇主成本中之職業災害保險費係以一般行業參考費率（0.20%）估算，實際費率依各公司所屬行業別及實績費率而異（約 0.11%～0.97%）。</li>
+        <li><strong>非整月在職與特殊身分：</strong>月中到離職之勞保與勞退按日計費，健保則原則以月底在保單位計收全月；65 歲以上、外籍移工、部分工時或特定減免身分（如身心障礙補助）之保費計算規則另依主管機關規定辦理。</li>
+        <li><strong>薪資所得扣繳與伙食費認定：</strong>公司發薪時可能另依員工婚姻／扶養申報狀況按《薪資所得扣繳稅額表》代扣所得稅，或扣除福委會職工福利金、請假扣薪與團體保險費等項目。</li>
+      </ul>
+      <p>
+        若未來主管機關針對 116 年度健保費率、平均眷口數、投保級距或所得稅扣繳標準有最新修正，一切應以政府機關最新正式公告及您所屬任職單位之薪資單為準。本站不對因依賴本試算結果所衍生之任何直接或間接損失承擔法律責任。
+      </p>
+    </div>
+    <div class="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex justify-end shrink-0">
+      <form method="dialog">
+        <button type="submit" class="min-h-[40px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-semibold cursor-pointer">我已了解</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- 複製成功無障礙狀態通知 Toast -->
+  <div
+    id="copy-toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs sm:text-sm font-semibold shadow-lg border border-slate-700 opacity-0 translate-y-2 transition-all duration-200"
+  ></div>
+
+  <script>
+    /**
+     * ============================================================================
+     * CONFIG_2027：2027（民國 116 年）台灣薪資、勞健保、勞退與獎金扣繳核心法規參數
+     * ----------------------------------------------------------------------------
+     * 獨立抽離至腳本最頂端，未來每年公告新制時只需調整此常數物件即可全面生效。
+     * ============================================================================
+     */
+    const CONFIG_2027 = {
+      // 適用年度資訊
+      year: 2027,
+      rocYear: 116,
+
+      // 2027（民國 116 年）法定最低工資（原稱基本工資）
+      minWage: {
+        monthly: 30900, // 每月最低工資（元），勞健保第 1 級同步起跳 30,900 元
+        hourly: 205     // 每小時最低工資（元）
+      },
+
+      // 免稅伙食費法定上限（元/月；依本計算機規則不計入勞健保投保級距與應稅薪資）
+      mealAllowance: {
+        defaultAmount: 3000,
+        maxTaxFree: 3000
+      },
+
+      // 勞工保險（含就業保險 1%）
+      laborInsurance: {
+        totalRate: 0.13,               // 2027 總費率 13%（普通事故 12% + 就業保險 1%）
+        employmentInsuranceRate: 0.01, // 內含就業保險費率 1%
+        employeeRatio: 0.20,           // 勞工自付比例 20%
+        employerRatio: 0.70,           // 雇主負擔比例 70%
+        governmentRatio: 0.10,         // 政府補助比例 10%
+        maxInsuredSalary: 45800,       // 投保薪資上限（元）
+        // 2027 一般全時勞工勞保投保薪資分級表（共 10 級，已移除舊制 29,500 與 30,300 級距）
+        brackets: [
+          30900, 31800, 33300, 34800, 36300,
+          38200, 40100, 42000, 43900, 45800
+        ]
+      },
+
+      // 全民健康保險
+      nhi: {
+        rate: 0.0517,                  // 一般保險費率 5.17%
+        employeeRatio: 0.30,           // 勞工自付比例 30%
+        employerRatio: 0.60,           // 雇主負擔比例 60%
+        governmentRatio: 0.10,         // 政府補助比例 10%
+        employerAvgDependents: 1.56,   // 雇主計費眷口係數（本人 1 + 平均眷屬 0.56 = 1.56）
+        maxEmployeeDependents: 3,      // 員工依附眷屬計費上限（超過 3 口以 3 口計）
+        maxInsuredSalary: 313000,      // 健保投保金額上限（元）
+        // 2027 全民健康保險投保金額分級表（完整 57 級，自 30,900 元起跳至 313,000 元）
+        brackets: [
+          30900, 31800, 33300, 34800, 36300,
+          38200, 40100, 42000, 43900, 45800,
+          48200, 50600, 53000, 55400, 57800,
+          60800, 63800, 66800, 69800, 72800,
+          76500, 80200, 83900, 87600, 92100,
+          96600, 101100, 105600, 110100, 115500,
+          120900, 126300, 131700, 137100, 142500,
+          147900, 150000, 156400, 162800, 169200,
+          175600, 182000, 189500, 197000, 204500,
+          212000, 219500, 228200, 236900, 245600,
+          254300, 263000, 273000, 283000, 293000,
+          303000, 313000
+        ]
+      },
+
+      // 勞工退休金（新制）
+      laborPension: {
+        employerRate: 0.06,            // 雇主強制提繳 6%
+        employeeMinRate: 0.00,         // 勞工自願提繳下限 0%
+        employeeMaxRate: 0.06,         // 勞工自願提繳上限 6%
+        maxInsuredSalary: 150000,      // 月提繳工資上限（元）
+        // 2027 全時勞工勞退月提繳分級表（30,900 元起至 150,000 元，共 37 級）
+        brackets: [
+          30900, 31800, 33300, 34800, 36300,
+          38200, 40100, 42000, 43900, 45800,
+          48200, 50600, 53000, 55400, 57800,
+          60800, 63800, 66800, 69800, 72800,
+          76500, 80200, 83900, 87600, 92100,
+          96600, 101100, 105600, 110100, 115500,
+          120900, 126300, 131700, 137100, 142500,
+          147900, 150000
+        ]
+      },
+
+      // 雇主全額負擔之職災保險與積欠工資墊償基金
+      employerExtra: {
+        occupationalAccidentRate: 0.002, // 職災保險一般行業平均參考費率 0.20%（依行業別介於 0.11%~0.97%）
+        wageArrearsFundRate: 0.00025,    // 積欠工資墊償基金法定費率萬分之 2.5（依勞保級距計算）
+        accidentMaxInsuredSalary: 72800, // 職災保險投保上限（元）
+        // 2027 勞工職業災害保險投保薪資分級表（完整 20 級，30,900 ~ 72,800 元）
+        accidentBrackets: [
+          30900, 31800, 33300, 34800, 36300,
+          38200, 40100, 42000, 43900, 45800,
+          48200, 50600, 53000, 55400, 57800,
+          60800, 63800, 66800, 69800, 72800
+        ]
+      },
+
+      // 年終／三節獎金扣繳門檻設定
+      bonus: {
+        incomeTaxRate: 0.05,             // 薪資所得稅預扣稅率 5%（達門檻按全額預扣）
+        incomeTaxThreshold: 90501,       // 單次發放起扣門檻（元，頁面中亦可手動微調）
+        nhi2ndGenRate: 0.0211,           // 二代健保補充保費費率 2.11%
+        nhi2ndGenMultiplier: 4,          // 累計獎金超過當月健保投保金額之倍數門檻（4 倍）
+        nhi2ndGenSingleCap: 10000000     // 二代健保單次計費金額上限（1,000 萬元）
+      },
+
+      // Tab 3 速查表常用月薪清單
+      quickTableSalaries: [
+        30900, 35000, 40000, 45000, 50000, 60000, 70000, 80000, 100000
+      ]
+    };
+
+    /**
+     * ============================================================================
+     * 核心工具函式與法規計算引擎
+     * ============================================================================
+     */
+    const fmt = (num) => Math.round(num).toLocaleString('zh-TW');
+    const fmtPct = (num) => `${Number(num).toFixed(1)}%`;
+
+    function parseMoneyInput(val) {
+      if (typeof val === 'number') return Number.isFinite(val) && val > 0 ? Math.floor(val) : 0;
+      const cleaned = String(val || '').replace(/[^\d]/g, '');
+      const parsed = parseInt(cleaned, 10);
+      return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+    }
+
+    function parseDecimalInput(val) {
+      const parsed = parseFloat(val);
+      return Number.isFinite(parsed) && parsed >= 0 ? parsed : 0;
+    }
+
+    /**
+     * 根據薪資查詢對應投保級距（取大於等於該薪資之最小級距，並套用上限）
+     */
+    function findBracket(salary, brackets, maxCap) {
+      const cap = typeof maxCap === 'number' ? maxCap : brackets[brackets.length - 1];
+      for (let i = 0; i < brackets.length; i++) {
+        if (salary <= brackets[i]) {
+          return Math.min(brackets[i], cap);
+        }
+      }
+      return Math.min(brackets[brackets.length - 1], cap);
+    }
+
+    /**
+     * 計算單次獎金之所得稅預扣與二代健保補充保費
+     */
+    function calculateBonus({
+      bonusGross,
+      nhiBracket,
+      prevBonus = 0,
+      taxThreshold = CONFIG_2027.bonus.incomeTaxThreshold
+    }) {
+      if (bonusGross <= 0) {
+        const nhiThreshold = nhiBracket * CONFIG_2027.bonus.nhi2ndGenMultiplier;
+        return {
+          bonusGross: 0,
+          nhiBracket,
+          prevBonus,
+          taxThreshold,
+          taxTriggered: false,
+          incomeTaxWithheld: 0,
+          taxGapToTrigger: taxThreshold,
+          nhiThreshold,
+          nhiExcess: 0,
+          nhiTriggered: false,
+          nhiSupplement: 0,
+          nhiGapToTrigger: Math.max(0, nhiThreshold - prevBonus) + 1,
+          totalDeduction: 0,
+          netBonus: 0,
+          netRatio: 100
+        };
+      }
+
+      // 1. 薪資所得稅預扣 5%（達起扣門檻按全額無條件捨去至元）
+      const taxTriggered = bonusGross >= taxThreshold;
+      const incomeTaxWithheld = taxTriggered
+        ? Math.floor(bonusGross * CONFIG_2027.bonus.incomeTaxRate)
+        : 0;
+      const taxGapToTrigger = taxTriggered ? 0 : (taxThreshold - bonusGross);
+
+      // 2. 二代健保補充保費 2.11%（全年累計超過 4 倍投保金額之超過部分，單次計費上限 1,000 萬）
+      const nhiThreshold = nhiBracket * CONFIG_2027.bonus.nhi2ndGenMultiplier;
+      const cumulativeBonus = prevBonus + bonusGross;
+      const rawExcess = Math.max(0, cumulativeBonus - nhiThreshold);
+      // 當次獎金中落於超過 4 倍門檻之應計費金額（不會大於當次獎金本身）
+      const taxableExcess = Math.min(
+        bonusGross,
+        rawExcess,
+        CONFIG_2027.bonus.nhi2ndGenSingleCap
+      );
+      const nhiTriggered = taxableExcess > 0;
+      const nhiSupplement = nhiTriggered
+        ? Math.round(taxableExcess * CONFIG_2027.bonus.nhi2ndGenRate)
+        : 0;
+      const nhiGapToTrigger = nhiTriggered ? 0 : (nhiThreshold - cumulativeBonus + 1);
+
+      const totalDeduction = incomeTaxWithheld + nhiSupplement;
+      const netBonus = Math.max(0, bonusGross - totalDeduction);
+      const netRatio = (netBonus / bonusGross) * 100;
+
+      return {
+        bonusGross,
+        nhiBracket,
+        prevBonus,
+        taxThreshold,
+        taxTriggered,
+        incomeTaxWithheld,
+        taxGapToTrigger,
+        nhiThreshold,
+        nhiExcess: taxableExcess,
+        nhiTriggered,
+        nhiSupplement,
+        nhiGapToTrigger,
+        totalDeduction,
+        netBonus,
+        netRatio
+      };
+    }
+
+    /**
+     * 計算每月實領薪資、勞健保、勞退、雇主隱藏總成本與全年預估實領
+     */
+    function calculateMonthly({
+      grossSalary,
+      mealAllowance = CONFIG_2027.mealAllowance.defaultAmount,
+      dependents = 0,
+      selfPensionRate = 0,
+      yearEndMonths = 2
+    }) {
+      if (grossSalary <= 0) {
+        return {
+          grossSalary: 0,
+          appliedMealAllowance: 0,
+          insurableBase: 0,
+          taxableMonthly: 0,
+          laborBracket: 0,
+          nhiBracket: 0,
+          pensionBracket: 0,
+          accidentBracket: 0,
+          employeeLabor: 0,
+          employeeNhi: 0,
+          employeeInsuranceTotal: 0,
+          employeePension: 0,
+          employeeTotalDeduction: 0,
+          monthlyNet: 0,
+          netRatio: 0,
+          insuranceRatio: 0,
+          pensionRatio: 0,
+          employerLabor: 0,
+          employerNhi: 0,
+          employerPension: 0,
+          employerAccident: 0,
+          employerWageFund: 0,
+          employerAccidentAndFund: 0,
+          employerExtraTotal: 0,
+          employerTotalCost: 0,
+          employerExtraPct: 0,
+          yearEndMonths,
+          yearEndGross: 0,
+          yearEndCalc: calculateBonus({ bonusGross: 0, nhiBracket: CONFIG_2027.nhi.brackets[0] }),
+          annualNetTotal: 0
+        };
+      }
+
+      const appliedMealAllowance = Math.min(
+        Math.max(0, mealAllowance),
+        CONFIG_2027.mealAllowance.maxTaxFree,
+        grossSalary
+      );
+      const insurableBase = Math.max(0, grossSalary - appliedMealAllowance);
+
+      const laborBracket = findBracket(
+        insurableBase,
+        CONFIG_2027.laborInsurance.brackets,
+        CONFIG_2027.laborInsurance.maxInsuredSalary
+      );
+      const nhiBracket = findBracket(
+        insurableBase,
+        CONFIG_2027.nhi.brackets,
+        CONFIG_2027.nhi.maxInsuredSalary
+      );
+      const pensionBracket = findBracket(
+        insurableBase,
+        CONFIG_2027.laborPension.brackets,
+        CONFIG_2027.laborPension.maxInsuredSalary
+      );
+      const accidentBracket = findBracket(
+        insurableBase,
+        CONFIG_2027.employerExtra.accidentBrackets,
+        CONFIG_2027.employerExtra.accidentMaxInsuredSalary
+      );
+
+      // 勞保費（依勞保局官方公式：普通事故與就保分別計算後四捨五入再加總）
+      const ordinaryRate = Math.max(
+        0,
+        CONFIG_2027.laborInsurance.totalRate - CONFIG_2027.laborInsurance.employmentInsuranceRate
+      );
+      const empInsRate = CONFIG_2027.laborInsurance.employmentInsuranceRate;
+
+      const employeeLabor =
+        Math.round(laborBracket * ordinaryRate * CONFIG_2027.laborInsurance.employeeRatio) +
+        Math.round(laborBracket * empInsRate * CONFIG_2027.laborInsurance.employeeRatio);
+
+      const employerLabor =
+        Math.round(laborBracket * ordinaryRate * CONFIG_2027.laborInsurance.employerRatio) +
+        Math.round(laborBracket * empInsRate * CONFIG_2027.laborInsurance.employerRatio);
+
+      // 健保費（依健保署官方公式：單人四捨五入後乘以投保總口數；眷屬上限 3 口）
+      const cappedDependents = Math.min(
+        Math.max(0, Math.floor(dependents)),
+        CONFIG_2027.nhi.maxEmployeeDependents
+      );
+      const employeeNhiSingle = Math.round(
+        nhiBracket * CONFIG_2027.nhi.rate * CONFIG_2027.nhi.employeeRatio
+      );
+      const employeeNhi = employeeNhiSingle * (1 + cappedDependents);
+
+      const employerNhi = Math.round(
+        nhiBracket *
+        CONFIG_2027.nhi.rate *
+        CONFIG_2027.nhi.employerRatio *
+        CONFIG_2027.nhi.employerAvgDependents
+      );
+
+      // 勞工退休金（新制）
+      const clampedSelfRate = Math.min(
+        Math.max(selfPensionRate, CONFIG_2027.laborPension.employeeMinRate),
+        CONFIG_2027.laborPension.employeeMaxRate
+      );
+      const employeePension = Math.round(pensionBracket * clampedSelfRate);
+      const employerPension = Math.round(pensionBracket * CONFIG_2027.laborPension.employerRate);
+
+      // 職災保險 + 工資墊償基金（雇主全額負擔）
+      const employerAccident = Math.round(
+        accidentBracket * CONFIG_2027.employerExtra.occupationalAccidentRate
+      );
+      const employerWageFund = Math.round(
+        laborBracket * CONFIG_2027.employerExtra.wageArrearsFundRate
+      );
+      const employerAccidentAndFund = employerAccident + employerWageFund;
+
+      // 彙總員工與雇主金額
+      const employeeInsuranceTotal = employeeLabor + employeeNhi;
+      const employeeTotalDeduction = employeeInsuranceTotal + employeePension;
+      const monthlyNet = Math.max(0, grossSalary - employeeTotalDeduction);
+      const taxableMonthly = Math.max(0, grossSalary - appliedMealAllowance - employeePension);
+
+      const netRatio = (monthlyNet / grossSalary) * 100;
+      const insuranceRatio = Math.min(100 - netRatio, (employeeInsuranceTotal / grossSalary) * 100);
+      const pensionRatio = Math.max(0, 100 - netRatio - insuranceRatio);
+
+      const employerExtraTotal =
+        employerLabor + employerNhi + employerPension + employerAccidentAndFund;
+      const employerTotalCost = grossSalary + employerExtraTotal;
+      const employerExtraPct = (employerExtraTotal / grossSalary) * 100;
+
+      // 全年預估實領總額（12 個月實領 + 自選年終月數實領）
+      const yearEndGross = Math.round(grossSalary * Math.max(0, yearEndMonths));
+      const yearEndCalc = calculateBonus({
+        bonusGross: yearEndGross,
+        nhiBracket,
+        prevBonus: 0,
+        taxThreshold: CONFIG_2027.bonus.incomeTaxThreshold
+      });
+      const annualNetTotal = monthlyNet * 12 + yearEndCalc.netBonus;
+
+      return {
+        grossSalary,
+        appliedMealAllowance,
+        insurableBase,
+        taxableMonthly,
+        laborBracket,
+        nhiBracket,
+        pensionBracket,
+        accidentBracket,
+        employeeLabor,
+        employeeNhi,
+        employeeInsuranceTotal,
+        employeePension,
+        employeeTotalDeduction,
+        monthlyNet,
+        netRatio,
+        insuranceRatio,
+        pensionRatio,
+        employerLabor,
+        employerNhi,
+        employerPension,
+        employerAccident,
+        employerWageFund,
+        employerAccidentAndFund,
+        employerExtraTotal,
+        employerTotalCost,
+        employerExtraPct,
+        yearEndMonths,
+        yearEndGross,
+        yearEndCalc,
+        annualNetTotal
+      };
+    }
+
+    /**
+     * ============================================================================
+     * UI 狀態管理、事件綁定與畫面渲染
+     * ============================================================================
+     */
+    const state = {
+      activeTab: 'monthly',
+      monthly: {
+        grossSalary: 45000,
+        mealAllowance: CONFIG_2027.mealAllowance.defaultAmount,
+        dependents: 0,
+        selfPensionPct: 0,
+        yearEndMonths: 2
+      },
+      bonus: {
+        bonusGross: 100000,
+        monthlySalary: 45000,
+        nhiOverride: 'auto',
+        prevBonus: 0,
+        taxThreshold: CONFIG_2027.bonus.incomeTaxThreshold
+      },
+      quickTableMealAllowance: CONFIG_2027.mealAllowance.defaultAmount,
+      lastMonthlyResult: null,
+      lastBonusResult: null
+    };
+
+    // DOM 元素參考
+    const dom = {
+      tabs: Array.from(document.querySelectorAll('[role="tab"]')),
+      panels: {
+        monthly: document.getElementById('panel-monthly'),
+        bonus: document.getElementById('panel-bonus'),
+        table: document.getElementById('panel-table')
+      },
+      // Tab 1 Inputs
+      monthlySalary: document.getElementById('input-monthly-salary'),
+      presetSalaryBtns: Array.from(document.querySelectorAll('.preset-salary-btn')),
+      mealRadios: Array.from(document.querySelectorAll('input[name="meal_allowance"]')),
+      depRadios: Array.from(document.querySelectorAll('input[name="nhi_dependents"]')),
+      pensionSlider: document.getElementById('input-pension-self'),
+      yearEndMonths: document.getElementById('input-year-end-months'),
+      presetMonthsBtns: Array.from(document.querySelectorAll('.preset-months-btn')),
+      resetMonthlyBtn: document.getElementById('btn-reset-monthly'),
+      // Tab 1 Outputs
+      minWageWarning: document.getElementById('min-wage-warning'),
+      labelPensionPct: document.getElementById('label-pension-self-pct'),
+      labelPensionAmt: document.getElementById('label-pension-self-amt'),
+      labelYearEndGross: document.getElementById('label-year-end-gross'),
+      resInsurableBase: document.getElementById('res-insurable-base'),
+      resLaborBracket: document.getElementById('res-labor-bracket'),
+      resNhiBracket: document.getElementById('res-nhi-bracket'),
+      resPensionBracket: document.getElementById('res-pension-bracket'),
+      resMonthlyNet: document.getElementById('res-monthly-net'),
+      resNetRatio: document.getElementById('res-net-ratio'),
+      resTotalDeduction: document.getElementById('res-total-deduction'),
+      resAnnualMonths: document.getElementById('res-annual-months'),
+      resAnnualNet: document.getElementById('res-annual-net'),
+      resAnnualSub: document.getElementById('res-annual-sub'),
+      monthlyTaxNotice: document.getElementById('monthly-tax-notice'),
+      barGrossLabel: document.getElementById('bar-gross-label'),
+      barSegNet: document.getElementById('bar-seg-net'),
+      barSegInsurance: document.getElementById('bar-seg-insurance'),
+      barSegPension: document.getElementById('bar-seg-pension'),
+      legendNetAmt: document.getElementById('legend-net-amt'),
+      legendNetPct: document.getElementById('legend-net-pct'),
+      legendInsAmt: document.getElementById('legend-ins-amt'),
+      legendInsPct: document.getElementById('legend-ins-pct'),
+      legendPenAmt: document.getElementById('legend-pen-amt'),
+      legendPenPct: document.getElementById('legend-pen-pct'),
+      dtEmpGross: document.getElementById('dt-emp-gross'),
+      dtEmpLabor: document.getElementById('dt-emp-labor'),
+      dtNhiCountLabel: document.getElementById('dt-nhi-count-label'),
+      dtEmpNhi: document.getElementById('dt-emp-nhi'),
+      dtSelfPenRate: document.getElementById('dt-self-pen-rate'),
+      dtEmpPension: document.getElementById('dt-emp-pension'),
+      dtEmpNet: document.getElementById('dt-emp-net'),
+      dtErGross: document.getElementById('dt-er-gross'),
+      dtErLabor: document.getElementById('dt-er-labor'),
+      dtErNhi: document.getElementById('dt-er-nhi'),
+      dtErPension: document.getElementById('dt-er-pension'),
+      dtErAccident: document.getElementById('dt-er-accident'),
+      dtErExtraPct: document.getElementById('dt-er-extra-pct'),
+      dtErTotal: document.getElementById('dt-er-total'),
+      summaryErPen: document.getElementById('summary-er-pen'),
+      summarySelfPen: document.getElementById('summary-self-pen'),
+      summaryTotalPen: document.getElementById('summary-total-pen'),
+      summaryTaxSaving: document.getElementById('summary-tax-saving'),
+      copyMonthlyBtn: document.getElementById('btn-copy-monthly'),
+      copyMonthlyText: document.getElementById('copy-monthly-text'),
+      // Tab 2 Inputs & Outputs
+      bonusAmount: document.getElementById('input-bonus-amount'),
+      presetBonusBtns: Array.from(document.querySelectorAll('.preset-bonus-btn')),
+      bonusSalary: document.getElementById('input-bonus-salary'),
+      bonusNhiSelect: document.getElementById('select-bonus-nhi-bracket'),
+      bonusBracketModeBadge: document.getElementById('bonus-bracket-mode-badge'),
+      bonusActiveNhiBracket: document.getElementById('bonus-active-nhi-bracket'),
+      bonusActive4x: document.getElementById('bonus-active-4x'),
+      bonusPrev: document.getElementById('input-bonus-prev'),
+      taxThreshold: document.getElementById('input-tax-threshold'),
+      syncFromTab1Btn: document.getElementById('btn-sync-from-tab1'),
+      bonusResGross: document.getElementById('bonus-res-gross'),
+      bonusResNet: document.getElementById('bonus-res-net'),
+      bonusResRatio: document.getElementById('bonus-res-ratio'),
+      bonusResTotalDeduct: document.getElementById('bonus-res-total-deduct'),
+      bonusTaxStatus: document.getElementById('bonus-tax-status'),
+      bonusResTax: document.getElementById('bonus-res-tax'),
+      bonusTaxFormula: document.getElementById('bonus-tax-formula'),
+      bonusNhiStatus: document.getElementById('bonus-nhi-status'),
+      bonusResNhi: document.getElementById('bonus-res-nhi'),
+      bonusNhiFormula: document.getElementById('bonus-nhi-formula'),
+      radarTaxCap: document.getElementById('radar-tax-cap'),
+      radarTaxBar: document.getElementById('radar-tax-bar'),
+      radarTaxTip: document.getElementById('radar-tax-tip'),
+      radarNhiCap: document.getElementById('radar-nhi-cap'),
+      radarNhiBar: document.getElementById('radar-nhi-bar'),
+      radarNhiTip: document.getElementById('radar-nhi-tip'),
+      copyBonusBtn: document.getElementById('btn-copy-bonus'),
+      copyBonusText: document.getElementById('copy-bonus-text'),
+      // Tab 3
+      tableMeal3000Btn: document.getElementById('table-meal-3000'),
+      tableMeal0Btn: document.getElementById('table-meal-0'),
+      quickSalaryTbody: document.getElementById('quick-salary-tbody'),
+      // FAQ & Toast
+      toggleAllFaqBtn: document.getElementById('btn-toggle-all-faq'),
+      faqItems: Array.from(document.querySelectorAll('#faq-section .faq-item')),
+      toast: document.getElementById('copy-toast')
+    };
+
+    /**
+     * 顯示短暫提示 Toast
+     */
+    let toastTimer = null;
+    function showToast(message) {
+      dom.toast.textContent = message;
+      dom.toast.classList.remove('opacity-0', 'translate-y-2');
+      dom.toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        dom.toast.classList.add('opacity-0', 'translate-y-2');
+        dom.toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    /**
+     * 安全複製純文字至剪貼簿（含舊版瀏覽器備援）
+     */
+    async function copyPlainText(text, labelEl, defaultLabel) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        labelEl.textContent = '已複製明細！';
+        showToast('已複製試算明細！可直接貼到 LINE 或 Threads 分享');
+        setTimeout(() => {
+          labelEl.textContent = defaultLabel;
+        }, 2000);
+      } catch (err) {
+        showToast('複製失敗，請手動選取文字或確認瀏覽器剪貼簿權限');
+      }
+    }
+
+    /**
+     * 切換 Tab 分頁（支援鍵盤與無障礙 ARIA 狀態）
+     */
+    function switchTab(tabKey, focusTab = false) {
+      state.activeTab = tabKey;
+      dom.tabs.forEach((btn) => {
+        const isSelected = btn.dataset.tab === tabKey;
+        btn.setAttribute('aria-selected', String(isSelected));
+        btn.setAttribute('tabindex', isSelected ? '0' : '-1');
+        if (isSelected && focusTab) {
+          btn.focus();
+          btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
+      });
+      Object.entries(dom.panels).forEach(([key, panel]) => {
+        panel.hidden = key !== tabKey;
+      });
+    }
+
+    /**
+     * 初始化 Tab 2 健保 57 級下拉選單
+     */
+    function populateNhiBracketSelect() {
+      const frag = document.createDocumentFragment();
+      CONFIG_2027.nhi.brackets.forEach((amount, idx) => {
+        const opt = document.createElement('option');
+        opt.value = String(amount);
+        opt.textContent = `第 ${idx + 1} 級：NT$ ${fmt(amount)}（4 倍門檻 ${fmt(amount * CONFIG_2027.bonus.nhi2ndGenMultiplier)}）`;
+        frag.appendChild(opt);
+      });
+      dom.bonusNhiSelect.appendChild(frag);
+    }
+
+    /**
+     * 渲染 Tab 1 每月實領結果
+     */
+    function renderMonthly() {
+      const m = state.monthly;
+      const res = calculateMonthly({
+        grossSalary: m.grossSalary,
+        mealAllowance: m.mealAllowance,
+        dependents: m.dependents,
+        selfPensionRate: m.selfPensionPct / 100,
+        yearEndMonths: m.yearEndMonths
+      });
+      state.lastMonthlyResult = res;
+
+      // 高亮對應快速金額按鈕
+      dom.presetSalaryBtns.forEach((btn) => {
+        const active = parseInt(btn.dataset.presetSalary, 10) === m.grossSalary;
+        btn.classList.toggle('bg-[#0F172A]', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-[#0F172A]', active);
+        btn.classList.toggle('bg-slate-50', !active);
+        btn.classList.toggle('text-slate-700', !active);
+        btn.classList.toggle('border-slate-200', !active);
+      });
+
+      dom.presetMonthsBtns.forEach((btn) => {
+        const active = parseFloat(btn.dataset.presetMonths) === m.yearEndMonths;
+        btn.classList.toggle('bg-[#0F172A]', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-[#0F172A]', active);
+        btn.classList.toggle('bg-slate-50', !active);
+        btn.classList.toggle('text-slate-700', !active);
+        btn.classList.toggle('border-slate-200', !active);
+      });
+
+      // 低於最低工資提示
+      if (m.grossSalary > 0 && m.grossSalary < CONFIG_2027.minWage.monthly) {
+        dom.minWageWarning.textContent = `提醒：輸入金額低於 2027 全時最低工資（${fmt(CONFIG_2027.minWage.monthly)} 元），目前已按第 1 級投保薪資 ${fmt(CONFIG_2027.minWage.monthly)} 元試算。`;
+        dom.minWageWarning.classList.remove('hidden');
+      } else {
+        dom.minWageWarning.classList.add('hidden');
+      }
+
+      // 滑桿與年終預估副標
+      dom.labelPensionPct.textContent = `${m.selfPensionPct}%`;
+      dom.labelPensionAmt.textContent = `（每月 $${fmt(res.employeePension)}）`;
+      dom.labelYearEndGross.textContent = `約 NT$ ${fmt(res.yearEndGross)}`;
+
+      // 級距摘要
+      dom.resInsurableBase.textContent = fmt(res.insurableBase);
+      dom.resLaborBracket.textContent = fmt(res.laborBracket);
+      dom.resNhiBracket.textContent = fmt(res.nhiBracket);
+      dom.resPensionBracket.textContent = fmt(res.pensionBracket);
+
+      // 核心實領數字
+      dom.resMonthlyNet.textContent = fmt(res.monthlyNet);
+      dom.resNetRatio.textContent = fmtPct(res.netRatio);
+      dom.resTotalDeduction.textContent = fmt(res.employeeTotalDeduction);
+
+      dom.resAnnualMonths.textContent = String(m.yearEndMonths);
+      dom.resAnnualNet.textContent = fmt(res.annualNetTotal);
+      if (m.yearEndMonths > 0 && res.grossSalary > 0) {
+        const bonusDeductText = res.yearEndCalc.totalDeduction > 0
+          ? `（年終預扣/補充保費 -${fmt(res.yearEndCalc.totalDeduction)}）`
+          : '（年終未達扣繳門檻）';
+        dom.resAnnualSub.textContent = `12 個月實領 ${fmt(res.monthlyNet * 12)} ＋ 年終實領 ${fmt(res.yearEndCalc.netBonus)} ${bonusDeductText}`;
+      } else {
+        dom.resAnnualSub.textContent = `以 12 個月實領薪資計算（未計入年終獎金）`;
+      }
+
+      // 高月薪所得稅月扣繳友善提示
+      if (res.taxableMonthly >= CONFIG_2027.bonus.incomeTaxThreshold) {
+        dom.monthlyTaxNotice.textContent = `💡 您的每月應稅薪資為 NT$ ${fmt(res.taxableMonthly)}（達起扣標準），公司可能依《薪資所得扣繳稅額表》按月預扣所得稅，該筆稅款於隔年 5 月報稅時多退少補。`;
+        dom.monthlyTaxNotice.classList.remove('hidden');
+      } else {
+        dom.monthlyTaxNotice.classList.add('hidden');
+      }
+
+      // 視覺化長條圖
+      dom.barGrossLabel.textContent = fmt(res.grossSalary);
+      dom.barSegNet.style.width = `${res.netRatio.toFixed(2)}%`;
+      dom.barSegInsurance.style.width = `${res.insuranceRatio.toFixed(2)}%`;
+      dom.barSegPension.style.width = `${res.pensionRatio.toFixed(2)}%`;
+
+      dom.legendNetAmt.textContent = fmt(res.monthlyNet);
+      dom.legendNetPct.textContent = fmtPct(res.netRatio);
+      dom.legendInsAmt.textContent = fmt(res.employeeInsuranceTotal);
+      dom.legendInsPct.textContent = fmtPct(res.insuranceRatio);
+      dom.legendPenAmt.textContent = fmt(res.employeePension);
+      dom.legendPenPct.textContent = fmtPct(res.pensionRatio);
+
+      // 員工明細
+      const depLabels = ['僅本人', '本人＋1 眷口', '本人＋2 眷口', '本人＋3 眷口上限'];
+      dom.dtEmpGross.textContent = `${fmt(res.grossSalary)} 元`;
+      dom.dtEmpLabor.textContent = res.employeeLabor > 0 ? `-${fmt(res.employeeLabor)} 元` : '0 元';
+      dom.dtNhiCountLabel.textContent = depLabels[Math.min(3, m.dependents)];
+      dom.dtEmpNhi.textContent = res.employeeNhi > 0 ? `-${fmt(res.employeeNhi)} 元` : '0 元';
+      dom.dtSelfPenRate.textContent = `${m.selfPensionPct}%`;
+      dom.dtEmpPension.textContent = res.employeePension > 0 ? `-${fmt(res.employeePension)} 元` : '0 元';
+      dom.dtEmpNet.textContent = `${fmt(res.monthlyNet)} 元`;
+
+      // 雇主隱藏總成本明細
+      dom.dtErGross.textContent = `${fmt(res.grossSalary)} 元`;
+      dom.dtErLabor.textContent = `+${fmt(res.employerLabor)} 元`;
+      dom.dtErNhi.textContent = `+${fmt(res.employerNhi)} 元`;
+      dom.dtErPension.textContent = `+${fmt(res.employerPension)} 元`;
+      dom.dtErAccident.textContent = `+${fmt(res.employerAccidentAndFund)} 元`;
+      dom.dtErExtraPct.textContent = `(+${res.employerExtraPct.toFixed(1)}%)`;
+      dom.dtErTotal.textContent = `${fmt(res.employerTotalCost)} 元`;
+
+      // 個人勞退專戶與節稅提示
+      dom.summaryErPen.textContent = fmt(res.employerPension);
+      dom.summarySelfPen.textContent = fmt(res.employeePension);
+      dom.summaryTotalPen.textContent = `${fmt(res.employerPension + res.employeePension)} 元／月`;
+      if (m.selfPensionPct > 0 && res.employeePension > 0) {
+        const annualSelf = res.employeePension * 12;
+        const save12 = Math.round(annualSelf * 0.12);
+        const save20 = Math.round(annualSelf * 0.20);
+        dom.summaryTaxSaving.textContent = `年減應稅所得 ${fmt(annualSelf)} 元（12% 稅率省稅約 ${fmt(save12)} 元／20% 省 ${fmt(save20)} 元）`;
+      } else {
+        const maxSelfAnnual = Math.round(res.pensionBracket * 0.06) * 12;
+        dom.summaryTaxSaving.textContent = `若改為自提 6%，全年可減少應稅所得 ${fmt(maxSelfAnnual)} 元`;
+      }
+    }
+
+    /**
+     * 渲染 Tab 2 年終／三節獎金結果
+     */
+    function renderBonus() {
+      const b = state.bonus;
+
+      // 決定健保投保金額級距（自動依月薪扣除伙食費對應，或手動覆寫）
+      let activeNhiBracket;
+      if (b.nhiOverride === 'auto') {
+        const baseForNhi = Math.max(0, b.monthlySalary - Math.min(state.monthly.mealAllowance, b.monthlySalary));
+        activeNhiBracket = findBracket(
+          baseForNhi,
+          CONFIG_2027.nhi.brackets,
+          CONFIG_2027.nhi.maxInsuredSalary
+        );
+        dom.bonusBracketModeBadge.textContent = '自動帶入';
+        dom.bonusBracketModeBadge.className = 'text-[11px] font-semibold px-2 py-0.5 rounded bg-emerald-50 text-[#059669] border border-emerald-200';
+      } else {
+        activeNhiBracket = parseInt(b.nhiOverride, 10) || CONFIG_2027.nhi.brackets[0];
+        dom.bonusBracketModeBadge.textContent = '手動覆寫';
+        dom.bonusBracketModeBadge.className = 'text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200';
+      }
+
+      const res = calculateBonus({
+        bonusGross: b.bonusGross,
+        nhiBracket: activeNhiBracket,
+        prevBonus: b.prevBonus,
+        taxThreshold: b.taxThreshold > 0 ? b.taxThreshold : CONFIG_2027.bonus.incomeTaxThreshold
+      });
+      state.lastBonusResult = res;
+
+      // 高亮對應快速獎金按鈕
+      dom.presetBonusBtns.forEach((btn) => {
+        const active = parseInt(btn.dataset.presetBonus, 10) === b.bonusGross;
+        btn.classList.toggle('bg-[#0F172A]', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('border-[#0F172A]', active);
+        btn.classList.toggle('bg-slate-50', !active);
+        btn.classList.toggle('text-slate-700', !active);
+        btn.classList.toggle('border-slate-200', !active);
+      });
+
+      dom.bonusActiveNhiBracket.textContent = `${fmt(activeNhiBracket)} 元`;
+      dom.bonusActive4x.textContent = `${fmt(res.nhiThreshold)} 元`;
+
+      dom.bonusResGross.textContent = fmt(res.bonusGross);
+      dom.bonusResNet.textContent = fmt(res.netBonus);
+      dom.bonusResRatio.textContent = fmtPct(res.netRatio);
+      dom.bonusResTotalDeduct.textContent = `${fmt(res.totalDeduction)} 元`;
+
+      // 所得稅預扣卡片
+      if (res.taxTriggered) {
+        dom.bonusTaxStatus.textContent = '達門檻預扣';
+        dom.bonusTaxStatus.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800';
+        dom.bonusResTax.textContent = `-${fmt(res.incomeTaxWithheld)} 元`;
+        dom.bonusResTax.className = 'mt-2 text-2xl font-extrabold tabular-nums text-amber-700';
+        dom.bonusTaxFormula.textContent = `單次達 ${fmt(res.taxThreshold)} 元，全額預扣 5%（${fmt(res.bonusGross)} × 5%），隔年 5 月報稅多退少補。`;
+      } else {
+        dom.bonusTaxStatus.textContent = '未達門檻免扣';
+        dom.bonusTaxStatus.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800';
+        dom.bonusResTax.textContent = '0 元';
+        dom.bonusResTax.className = 'mt-2 text-2xl font-extrabold tabular-nums text-[#059669]';
+        dom.bonusTaxFormula.textContent = `低於起扣標準 ${fmt(res.taxThreshold)} 元，當次免預扣所得稅。`;
+      }
+
+      // 二代健保補充保費卡片
+      if (res.nhiTriggered) {
+        dom.bonusNhiStatus.textContent = '超出 4 倍計收';
+        dom.bonusNhiStatus.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800';
+        dom.bonusResNhi.textContent = `-${fmt(res.nhiSupplement)} 元`;
+        dom.bonusResNhi.className = 'mt-2 text-2xl font-extrabold tabular-nums text-rose-700';
+        dom.bonusNhiFormula.textContent = `超出 4 倍門檻計費金額 ${fmt(res.nhiExcess)} 元 × 2.11%（屬健保費，隔年報稅不退還）。`;
+      } else {
+        dom.bonusNhiStatus.textContent = '免扣繳';
+        dom.bonusNhiStatus.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800';
+        dom.bonusResNhi.textContent = '0 元';
+        dom.bonusResNhi.className = 'mt-2 text-2xl font-extrabold tabular-nums text-[#059669]';
+        dom.bonusNhiFormula.textContent = `累計獎金未超過 4 倍投保金額門檻（${fmt(res.nhiThreshold)} 元），免計收 2.11%。`;
+      }
+
+      // 門檻雷達 1：所得稅 5%
+      dom.radarTaxCap.textContent = `門檻 NT$ ${fmt(res.taxThreshold)}`;
+      const taxPct = Math.min(100, (res.bonusGross / res.taxThreshold) * 100);
+      dom.radarTaxBar.style.width = `${taxPct.toFixed(1)}%`;
+      if (res.taxTriggered) {
+        dom.radarTaxBar.className = 'h-full bg-amber-500 transition-all duration-300';
+        const overAmt = res.bonusGross - (res.taxThreshold - 1);
+        dom.radarTaxTip.className = 'mt-2 text-xs sm:text-[13px] font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums';
+        dom.radarTaxTip.textContent = `⚠️ 已跨越 5% 所得稅預扣門檻！若單次發放金額減少 ${fmt(overAmt)} 元（控制在 ${fmt(res.taxThreshold - 1)} 元以下），當次即可免預扣 ${fmt(res.incomeTaxWithheld)} 元（提醒：預扣稅隔年報稅仍可折抵或退稅）。`;
+      } else {
+        dom.radarTaxBar.className = 'h-full bg-[#059669] transition-all duration-300';
+        dom.radarTaxTip.className = 'mt-2 text-xs sm:text-[13px] font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums';
+        dom.radarTaxTip.textContent = `✅ 尚未觸發 5% 預扣稅！再多領 ${fmt(res.taxGapToTrigger)} 元（達 ${fmt(res.taxThreshold)} 元）才會跨越全額 5% 預扣門檻。`;
+      }
+
+      // 門檻雷達 2：二代健保 4 倍
+      dom.radarNhiCap.textContent = `門檻 NT$ ${fmt(res.nhiThreshold)}`;
+      const cumulative = res.prevBonus + res.bonusGross;
+      const nhiPct = Math.min(100, (cumulative / res.nhiThreshold) * 100);
+      dom.radarNhiBar.style.width = `${nhiPct.toFixed(1)}%`;
+      if (res.nhiTriggered) {
+        dom.radarNhiBar.className = 'h-full bg-rose-500 transition-all duration-300';
+        dom.radarNhiTip.className = 'mt-2 text-xs sm:text-[13px] font-medium text-rose-900 bg-rose-50 border border-rose-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums';
+        dom.radarNhiTip.textContent = `⚠️ 本年度累計獎金（${fmt(cumulative)} 元）已超過 4 倍門檻，超額部分 ${fmt(res.nhiExcess)} 元須繳納 2.11% 二代健保補充保費 ${fmt(res.nhiSupplement)} 元。`;
+      } else {
+        dom.radarNhiBar.className = 'h-full bg-[#059669] transition-all duration-300';
+        dom.radarNhiTip.className = 'mt-2 text-xs sm:text-[13px] font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2 leading-relaxed tabular-nums';
+        dom.radarNhiTip.textContent = `✅ 免扣二代健保補充保費！距離 4 倍門檻（${fmt(res.nhiThreshold)} 元）還差 ${fmt(res.nhiGapToTrigger)} 元才會開始針對超額部分計收 2.11%。`;
+      }
+    }
+
+    /**
+     * 渲染 Tab 3：2027 常見月薪實領速查表
+     */
+    function renderQuickTable() {
+      const meal = state.quickTableMealAllowance;
+      const isMeal3000 = meal === CONFIG_2027.mealAllowance.defaultAmount;
+
+      dom.tableMeal3000Btn.setAttribute('aria-pressed', String(isMeal3000));
+      dom.tableMeal3000Btn.className = isMeal3000
+        ? 'min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm transition cursor-pointer'
+        : 'min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer';
+
+      dom.tableMeal0Btn.setAttribute('aria-pressed', String(!isMeal3000));
+      dom.tableMeal0Btn.className = !isMeal3000
+        ? 'min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg bg-white text-slate-900 shadow-sm transition cursor-pointer'
+        : 'min-h-[36px] px-3 py-1.5 text-xs font-semibold rounded-lg text-slate-600 hover:text-slate-900 transition cursor-pointer';
+
+      const rowsHtml = CONFIG_2027.quickTableSalaries.map((salary) => {
+        const r0 = calculateMonthly({ grossSalary: salary, mealAllowance: meal, dependents: 0, selfPensionRate: 0, yearEndMonths: 0 });
+        const r6 = calculateMonthly({ grossSalary: salary, mealAllowance: meal, dependents: 0, selfPensionRate: 0.06, yearEndMonths: 0 });
+        return `
+          <tr class="hover:bg-slate-50/80 transition-colors">
+            <th scope="row" class="py-3.5 px-4 font-bold text-slate-900">
+              NT$ ${fmt(salary)}
+              <span class="block text-[11px] font-normal text-slate-500">勞保 ${fmt(r0.laborBracket)} ／ 健保 ${fmt(r0.nhiBracket)}</span>
+            </th>
+            <td data-label="勞健保自付" class="py-3.5 px-4 text-right text-amber-700 font-medium">-${fmt(r0.employeeInsuranceTotal)} 元</td>
+            <td data-label="無自提（0%）每月實領" class="py-3.5 px-4 text-right font-extrabold text-[#059669]">${fmt(r0.monthlyNet)} 元</td>
+            <td data-label="自提 6% 每月實領" class="py-3.5 px-4 text-right font-bold text-slate-800">${fmt(r6.monthlyNet)} 元<span class="block text-[11px] font-normal text-blue-600">自提存 ${fmt(r6.employeePension)}</span></td>
+            <td data-label="雇主隱藏總成本" class="py-3.5 px-4 text-right font-semibold text-slate-900">${fmt(r0.employerTotalCost)} 元<span class="block text-[11px] font-normal text-slate-500">+${r0.employerExtraPct.toFixed(1)}%</span></td>
+            <td class="py-3.5 px-4 text-center">
+              <button type="button" data-apply-salary="${salary}" class="apply-salary-btn w-full sm:w-auto min-h-[36px] px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-[#059669] text-white text-xs font-semibold transition cursor-pointer">帶入微調</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      dom.quickSalaryTbody.innerHTML = rowsHtml;
+    }
+
+    /**
+     * 產生排版整齊的純文字試算結果（適合貼至 LINE / Threads 討論）
+     */
+    function buildMonthlyCopyText() {
+      const m = state.monthly;
+      const r = state.lastMonthlyResult;
+      const depText = m.dependents === 0 ? '0 口（僅本人）' : `${m.dependents} 口`;
+      return [
+        `【2027（116 年）台灣薪資實領試算明細】`,
+        `月薪總額：NT$ ${fmt(r.grossSalary)}（免稅伙食費 ${fmt(r.appliedMealAllowance)} 元）`,
+        `對應級距：勞保 ${fmt(r.laborBracket)} ／ 健保 ${fmt(r.nhiBracket)} ／ 勞退 ${fmt(r.pensionBracket)}`,
+        `────────────────`,
+        `✅ 每月實際入帳淨額：NT$ ${fmt(r.monthlyNet)}（實領 ${r.netRatio.toFixed(1)}%）`,
+        `  • 勞保自付 (13%×20%)：-${fmt(r.employeeLabor)} 元`,
+        `  • 健保自付 (眷屬 ${depText})：-${fmt(r.employeeNhi)} 元`,
+        `  • 勞退自提 (${m.selfPensionPct}%)：-${fmt(r.employeePension)} 元（存進個人專戶）`,
+        `💰 全年預估實領（含 ${m.yearEndMonths} 個月年終）：NT$ ${fmt(r.annualNetTotal)}`,
+        `────────────────`,
+        `🏢 雇主每月隱藏總成本：NT$ ${fmt(r.employerTotalCost)}（附加負擔 +${r.employerExtraPct.toFixed(1)}%）`,
+        `  • 雇主勞保 ${fmt(r.employerLabor)} ＋ 健保 ${fmt(r.employerNhi)} ＋ 6% 勞退 ${fmt(r.employerPension)} ＋ 職災墊償 ${fmt(r.employerAccidentAndFund)}`,
+        `※ 依 2027 年最低工資 30,900 元與勞保 13% 新制基準試算`
+      ].join('\n');
+    }
+
+    function buildBonusCopyText() {
+      const r = state.lastBonusResult;
+      return [
+        `【2027（116 年）年終／三節獎金實領試算】`,
+        `獎金發放總額：NT$ ${fmt(r.bonusGross)}`,
+        `健保投保級距：NT$ ${fmt(r.nhiBracket)}（4 倍門檻 ${fmt(r.nhiThreshold)} 元）`,
+        `────────────────`,
+        `✅ 獎金實際入帳金額：NT$ ${fmt(r.netBonus)}（實領 ${r.netRatio.toFixed(1)}%）`,
+        `  • 預扣 5% 薪資所得稅：-${fmt(r.incomeTaxWithheld)} 元（起扣門檻 ${fmt(r.taxThreshold)}）`,
+        `  • 二代健保 2.11% 補充保費：-${fmt(r.nhiSupplement)} 元`,
+        r.prevBonus > 0 ? `  • 同年度先前累計獎金：${fmt(r.prevBonus)} 元` : null,
+        `※ 5% 預扣稅於隔年 5 月報稅多退少補；2.11% 補充保費不退還`
+      ].filter(Boolean).join('\n');
+    }
+
+    /**
+     * ============================================================================
+     * 事件監聽綁定（全程採用 addEventListener，符合嚴格 CSP 規範）
+     * ============================================================================
+     */
+    function bindEvents() {
+      // 1. Tab 點擊與鍵盤左右方向鍵切換
+      dom.tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => switchTab(tab.dataset.tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (index + 1) % dom.tabs.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (index - 1 + dom.tabs.length) % dom.tabs.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = dom.tabs.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            switchTab(dom.tabs[nextIdx].dataset.tab, true);
+          }
+        });
+      });
+
+      // 2. Tab 1 打字即算事件
+      dom.monthlySalary.addEventListener('input', (e) => {
+        state.monthly.grossSalary = parseMoneyInput(e.target.value);
+        if (state.bonus.nhiOverride === 'auto') {
+          state.bonus.monthlySalary = state.monthly.grossSalary;
+          dom.bonusSalary.value = state.monthly.grossSalary ? String(state.monthly.grossSalary) : '';
+          renderBonus();
+        }
+        renderMonthly();
+      });
+
+      dom.presetSalaryBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = parseInt(btn.dataset.presetSalary, 10);
+          state.monthly.grossSalary = val;
+          dom.monthlySalary.value = String(val);
+          if (state.bonus.nhiOverride === 'auto') {
+            state.bonus.monthlySalary = val;
+            dom.bonusSalary.value = String(val);
+            renderBonus();
+          }
+          renderMonthly();
+        });
+      });
+
+      dom.mealRadios.forEach((radio) => {
+        radio.addEventListener('change', (e) => {
+          state.monthly.mealAllowance = parseInt(e.target.value, 10) || 0;
+          renderMonthly();
+          if (state.bonus.nhiOverride === 'auto') renderBonus();
+        });
+      });
+
+      dom.depRadios.forEach((radio) => {
+        radio.addEventListener('change', (e) => {
+          state.monthly.dependents = parseInt(e.target.value, 10) || 0;
+          renderMonthly();
+        });
+      });
+
+      dom.pensionSlider.addEventListener('input', (e) => {
+        state.monthly.selfPensionPct = parseInt(e.target.value, 10) || 0;
+        renderMonthly();
+      });
+
+      dom.yearEndMonths.addEventListener('input', (e) => {
+        state.monthly.yearEndMonths = Math.min(24, parseDecimalInput(e.target.value));
+        renderMonthly();
+      });
+
+      dom.presetMonthsBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = parseFloat(btn.dataset.presetMonths);
+          state.monthly.yearEndMonths = val;
+          dom.yearEndMonths.value = String(val);
+          renderMonthly();
+        });
+      });
+
+      dom.resetMonthlyBtn.addEventListener('click', () => {
+        state.monthly = {
+          grossSalary: 45000,
+          mealAllowance: CONFIG_2027.mealAllowance.defaultAmount,
+          dependents: 0,
+          selfPensionPct: 0,
+          yearEndMonths: 2
+        };
+        dom.monthlySalary.value = '45000';
+        dom.mealRadios.forEach((r) => { r.checked = parseInt(r.value, 10) === 3000; });
+        dom.depRadios.forEach((r) => { r.checked = parseInt(r.value, 10) === 0; });
+        dom.pensionSlider.value = '0';
+        dom.yearEndMonths.value = '2';
+        renderMonthly();
+        showToast('已重設為預設試算條件');
+      });
+
+      dom.copyMonthlyBtn.addEventListener('click', () => {
+        copyPlainText(buildMonthlyCopyText(), dom.copyMonthlyText, '一鍵複製試算明細');
+      });
+
+      // 3. Tab 2 打字即算事件
+      dom.bonusAmount.addEventListener('input', (e) => {
+        state.bonus.bonusGross = parseMoneyInput(e.target.value);
+        renderBonus();
+      });
+
+      dom.presetBonusBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = parseInt(btn.dataset.presetBonus, 10);
+          state.bonus.bonusGross = val;
+          dom.bonusAmount.value = String(val);
+          renderBonus();
+        });
+      });
+
+      dom.bonusSalary.addEventListener('input', (e) => {
+        state.bonus.monthlySalary = parseMoneyInput(e.target.value);
+        state.bonus.nhiOverride = 'auto';
+        dom.bonusNhiSelect.value = 'auto';
+        renderBonus();
+      });
+
+      dom.bonusNhiSelect.addEventListener('change', (e) => {
+        state.bonus.nhiOverride = e.target.value;
+        renderBonus();
+      });
+
+      dom.bonusPrev.addEventListener('input', (e) => {
+        state.bonus.prevBonus = parseMoneyInput(e.target.value);
+        renderBonus();
+      });
+
+      dom.taxThreshold.addEventListener('input', (e) => {
+        state.bonus.taxThreshold = parseMoneyInput(e.target.value);
+        renderBonus();
+      });
+
+      dom.syncFromTab1Btn.addEventListener('click', () => {
+        state.bonus.monthlySalary = state.monthly.grossSalary;
+        state.bonus.nhiOverride = 'auto';
+        dom.bonusSalary.value = String(state.monthly.grossSalary);
+        dom.bonusNhiSelect.value = 'auto';
+        renderBonus();
+        showToast(`已同步 Tab 1 月薪 NT$ ${fmt(state.monthly.grossSalary)}`);
+      });
+
+      dom.copyBonusBtn.addEventListener('click', () => {
+        copyPlainText(buildBonusCopyText(), dom.copyBonusText, '一鍵複製試算明細');
+      });
+
+      // 4. Tab 3 速查表切換伙食費與「帶入微調」事件委派
+      [dom.tableMeal3000Btn, dom.tableMeal0Btn].forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.quickTableMealAllowance = parseInt(btn.dataset.tableMeal, 10) || 0;
+          renderQuickTable();
+        });
+      });
+
+      dom.quickSalaryTbody.addEventListener('click', (e) => {
+        const btn = e.target.closest('.apply-salary-btn');
+        if (!btn) return;
+        const salary = parseInt(btn.dataset.applySalary, 10);
+        if (!salary) return;
+
+        state.monthly.grossSalary = salary;
+        state.monthly.mealAllowance = state.quickTableMealAllowance;
+        dom.monthlySalary.value = String(salary);
+        dom.mealRadios.forEach((r) => {
+          r.checked = parseInt(r.value, 10) === state.quickTableMealAllowance;
+        });
+
+        if (state.bonus.nhiOverride === 'auto') {
+          state.bonus.monthlySalary = salary;
+          dom.bonusSalary.value = String(salary);
+          renderBonus();
+        }
+
+        renderMonthly();
+        switchTab('monthly', false);
+        document.getElementById('tab-btn-monthly').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast(`已帶入月薪 NT$ ${fmt(salary)} 至試算表`);
+      });
+
+      // 5. FAQ 全部展開／全部收合
+      function syncFaqToggleLabel() {
+        const allOpen = dom.faqItems.every((d) => d.open);
+        dom.toggleAllFaqBtn.setAttribute('aria-expanded', String(allOpen));
+        dom.toggleAllFaqBtn.textContent = allOpen ? '全部收合' : '全部展開';
+      }
+      dom.toggleAllFaqBtn.addEventListener('click', () => {
+        const shouldOpen = dom.toggleAllFaqBtn.getAttribute('aria-expanded') !== 'true';
+        dom.faqItems.forEach((d) => { d.open = shouldOpen; });
+        syncFaqToggleLabel();
+      });
+      dom.faqItems.forEach((d) => d.addEventListener('toggle', syncFaqToggleLabel));
+
+      // 6. 頁尾合規 Modal（原生 <dialog> + closedby="any" 跨瀏覽器點擊外部關閉備援）
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const dialog = document.getElementById(btn.dataset.openModal);
+          if (dialog && typeof dialog.showModal === 'function') {
+            dialog.showModal();
+          }
+        });
+      });
+
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const isOutside = (e, dialog) => {
+          const r = dialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        document.querySelectorAll('dialog[closedby="any"]').forEach((dialog) => {
+          let pressedOutside = false;
+          dialog.addEventListener('pointerdown', (e) => { pressedOutside = isOutside(e, dialog); });
+          dialog.addEventListener('pointerup', (e) => {
+            if (pressedOutside && isOutside(e, dialog)) dialog.close();
+          });
+        });
+      }
+
+      // 阻止表單按下 Enter 時重新載入頁面
+      document.getElementById('monthly-form').addEventListener('submit', (e) => e.preventDefault());
+      document.getElementById('bonus-form').addEventListener('submit', (e) => e.preventDefault());
+    }
+
+    // 啟動初始化
+    populateNhiBracketSelect();
+    bindEvents();
+    renderMonthly();
+    renderBonus();
+    renderQuickTable();
+  </script>
+</body>
+</html>
