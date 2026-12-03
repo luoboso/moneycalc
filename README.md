@@ -1,23 +1,20 @@
-# 2027（民國 116 年）台灣薪資、勞健保與年終獎金實領計算機
+# MoneyCalc 台灣理財試算中心（子路徑集中 SEO 架構）
 
-純前端單頁應用程式（Single-File HTML），使用 Tailwind CSS（CDN）與原生 JavaScript（Vanilla JS）撰寫，不需後端與建置工具，打開 `index.html` 或透過 GitHub Pages / Cloudflare Pages 即可直接使用。
+採用 **Subfolder（子路徑）** 集中網域權重架構，將台灣上班族與投資人最常用的三大純前端財稅計算機整合於同一網站，並透過全站導覽列、麵包屑（`BreadcrumbList`）、站內延伸工具卡片與 `sitemap.xml` 互相導流。
 
-- 線上網址（GitHub Pages）：https://luoboso.github.io/moneycalc/
+## 網站子路徑架構一覽
 
-## 主要功能
+| 工具頁面 | 目錄結構 | 線上網址（GitHub Pages） |
+| :--- | :--- | :--- |
+| **首頁（工具總覽）** | `/index.html` | https://luoboso.github.io/moneycalc/ |
+| **薪資勞健保計算機** | `/salary/index.html` | https://luoboso.github.io/moneycalc/salary/ |
+| **ETF 配息與二代健保試算** | `/etf-dividend/index.html` | https://luoboso.github.io/moneycalc/etf-dividend/ |
+| **台股手續費與損益試算** | `/stock-fee/index.html` | https://luoboso.github.io/moneycalc/stock-fee/ |
+| **SEO 索引檔** | `/sitemap.xml`、`/robots.txt` | https://luoboso.github.io/moneycalc/sitemap.xml |
 
-1. **每月實領薪資試算**
-   - 支援快速月薪按鈕（30,900 / 38,000 / 45,000 / 60,000 / 80,000）、免稅伙食費（3,000 / 0 元）、健保眷屬人數（0～3 口以上）、勞工自提退休金滑桿（0%～6%）與年終月數設定。
-   - 即時顯示每月實領淨額、全年預估實領總額、薪資去向視覺化長條圖、員工自付明細與雇主隱藏總成本。
-2. **年終／三節獎金實領試算**
-   - 自動依個人月薪帶入對應健保級距（亦支援手動覆寫完整 57 級）。
-   - 即時計算 5% 薪資所得稅預扣、二代健保 2.11% 補充保費與「扣稅／補充保費門檻雷達」差額提示。
-3. **2027 常見月薪實領速查表**
-   - 內建 30,900 至 100,000 元常用月薪對照（無自提 vs. 自提 6% 與雇主總成本），支援一鍵「帶入微調」。
-4. **一鍵複製試算明細與 SEO / AdSense 結構**
-   - 支援一鍵複製純文字試算結果（適合貼到 LINE 或 Threads）。
-   - 內建 3 處 Zero-CLS 廣告預留框（搜尋 `<!-- AdSense Slot -->`）、金融理財分潤導購卡（`#affiliate-link-1`、`#affiliate-link-2`）、5 題 FAQ、頁尾合規彈窗與 JSON-LD（`WebApplication` + `FAQPage`）。
+## 架構與技術亮點
 
-## 每年更新法規參數
-
-所有 2027（民國 116 年）法規常數與完整投保級距陣列皆獨立抽離於 `index.html` 內 `<script>` 最上方的 `CONFIG_2027` 物件，未來年度調薪或調整費率時只需修改該處即可全面生效。
+- **零建置純前端**：每一頁皆為獨立 `index.html`（Tailwind CSS CDN + Vanilla JS），可直接部署於 GitHub Pages 或 Cloudflare Pages。
+- **跨網域彈性**：全站內部連結均使用相對路徑（`./salary/`、`../etf-dividend/`、`../stock-fee/`），未來綁定自訂主網域（例如 `https://yourdomain.tw/`）時，僅需批次取代 `canonical`、`og:url`、JSON-LD 與 `sitemap.xml` 的網域前綴即可無痛切換。
+- **法規參數獨立集中**：各計算機 `<script>` 頂端皆抽離獨立設定常數（`CONFIG_2027`、`CONFIG_ETF_2027`、`CONFIG_STOCK_2027`），方便每年依最新法規微調。
+- **完整 SEO & AdSense 結構**：每頁皆具備獨立 `<title>`、`description`、`canonical`、Open Graph、JSON-LD（`WebApplication` + `FAQPage` + `BreadcrumbList`）、Zero-CLS 廣告預留框（`<!-- AdSense Slot -->`）與合規政策彈窗。
