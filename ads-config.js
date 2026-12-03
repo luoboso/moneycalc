@@ -17,14 +17,14 @@
   var MONEYCALC_ADS = {
     client: 'ca-pub-0224411523872533',
 
-    // 預設共用版位（填入 10 碼 data-ad-slot 即可全站啟用；可共用同一組或分開建三組）
+    // 預設共用版位（已填入 8963733051 響應式廣告單元，全站 4 頁即刻啟用）
     defaultSlots: {
-      top: '',     // 標題下方橫幅（min-h: 90px）
-      mid: '',     // 試算結果下方矩形（min-h: 250px）
-      bottom: ''   // 頁尾上方橫幅（min-h: 90px）
+      top: '8963733051',     // 標題下方橫幅（min-h: 90px）
+      mid: '8963733051',     // 試算結果下方矩形（min-h: 250px）
+      bottom: '8963733051'   // 頁尾上方橫幅（min-h: 90px）
     },
 
-    // 選填：針對個別頁面覆寫專屬廣告單元編號（留空則自動沿用上方 defaultSlots）
+    // 選填：針對個別頁面覆寫專屬廣告單元編號（優先權最高；留空則沿用元素或 defaultSlots）
     pageSlots: {
       home_top: '',
       home_bottom: '',
@@ -60,9 +60,10 @@
     return /^\d{6,16}$/.test(String(val || '').trim());
   }
 
-  function resolveSlotId(slotKey, position) {
+  function resolveSlotId(slotKey, position, inlineSlot) {
     var pageVal = MONEYCALC_ADS.pageSlots && MONEYCALC_ADS.pageSlots[slotKey];
     if (isValidSlotId(pageVal)) return String(pageVal).trim();
+    if (isValidSlotId(inlineSlot)) return String(inlineSlot).trim();
     var pos = position || SLOT_POSITION_MAP[slotKey] || '';
     var defVal = MONEYCALC_ADS.defaultSlots && MONEYCALC_ADS.defaultSlots[pos];
     if (isValidSlotId(defVal)) return String(defVal).trim();
@@ -79,7 +80,7 @@
       '.adsense-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }'
     ];
     Object.keys(SLOT_POSITION_MAP).forEach(function (key) {
-      if (!resolveSlotId(key, SLOT_POSITION_MAP[key])) {
+      if (!resolveSlotId(key, SLOT_POSITION_MAP[key], '')) {
         rules.push(
           '.adsense-slot[data-ad-slot-key="' + key + '"]:has(ins.adsbygoogle[data-ad-slot=""]) { display: none; }'
         );
@@ -100,7 +101,7 @@
       var inlineSlot = (ins.getAttribute('data-ad-slot') || '').trim();
       var slotKey = aside.getAttribute('data-ad-slot-key') || '';
       var position = aside.getAttribute('data-ad-position') || '';
-      var slotId = isValidSlotId(inlineSlot) ? inlineSlot : resolveSlotId(slotKey, position);
+      var slotId = resolveSlotId(slotKey, position, inlineSlot);
 
       if (!slotId) {
         aside.hidden = true;
