@@ -37,6 +37,17 @@
       stock_top: '',
       stock_mid: '',
       stock_bottom: ''
+    },
+
+    // 合作推薦延伸卡連結（填入 https:// 實際網址後，對應卡片與按鈕才會顯示；留空則全站隱藏）
+    // 支援純網址字串，或物件 { url: 'https://...', label: '自訂按鈕文字' }
+    affiliateLinks: {
+      salary_1: '', // 薪資頁：2027 數位帳戶活存比較
+      salary_2: '', // 薪資頁：2027 報稅回饋信用卡整理
+      etf_1: '',    // ETF 頁：定期定額 1 元券商整理
+      etf_2: '',    // ETF 頁：高股息 ETF 保管銀行表
+      stock_1: '',  // 台股頁：台股低折數券商比較
+      stock_2: ''   // 台股頁：零股 1 元券商整理
     }
   };
 
@@ -60,6 +71,10 @@
     return /^\d{6,16}$/.test(String(val || '').trim());
   }
 
+  function isValidAffiliateUrl(url) {
+    return /^https?:\/\/.+/i.test(String(url || '').trim());
+  }
+
   function resolveSlotId(slotKey, position, inlineSlot) {
     var pageVal = MONEYCALC_ADS.pageSlots && MONEYCALC_ADS.pageSlots[slotKey];
     if (isValidSlotId(pageVal)) return String(pageVal).trim();
@@ -76,6 +91,7 @@
   // - Google 回傳 unfilled 時自動收合
   (function injectVisibilityStyles() {
     var rules = [
+      '[data-affiliate-card][hidden], [data-affiliate-key][hidden], .adsense-slot[hidden] { display: none !important; }',
       'ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }',
       '.adsense-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none; }'
     ];
@@ -121,9 +137,42 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initAdSlots);
-  } else {
+  function initAffiliateCards() {
+    var linksCfg = MONEYCALC_ADS.affiliateLinks || {};
+    var cards = document.querySelectorAll('[data-affiliate-card]');
+    cards.forEach(function (card) {
+      var anchors = card.querySelectorAll('[data-affiliate-key]');
+      var activeCount = 0;
+
+      anchors.forEach(function (a) {
+        var key = a.getAttribute('data-affiliate-key') || '';
+        var entry = linksCfg[key];
+        var url = typeof entry === 'string' ? entry.trim() : (entry && typeof entry.url === 'string' ? entry.url.trim() : '');
+        var label = entry && typeof entry === 'object' && typeof entry.label === 'string' ? entry.label.trim() : '';
+
+        if (isValidAffiliateUrl(url)) {
+          a.setAttribute('href', url);
+          if (label) a.textContent = label;
+          a.hidden = false;
+          activeCount += 1;
+        } else {
+          a.removeAttribute('href');
+          a.hidden = true;
+        }
+      });
+
+      card.hidden = activeCount === 0;
+    });
+  }
+
+  function initAll() {
     initAdSlots();
+    initAffiliateCards();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAll);
+  } else {
+    initAll();
   }
 })();

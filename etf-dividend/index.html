@@ -525,8 +525,8 @@
       </div>
     </section>
 
-    <!-- 金融比較延伸卡 -->
-    <section aria-labelledby="affiliate-etf-title" class="rounded-xl bg-white border border-slate-200 p-5 sm:p-6">
+    <!-- 合作推薦延伸卡（由 ads-config.js 的 affiliateLinks 控制；尚未填入實際網址時不顯示） -->
+    <section data-affiliate-card="etf" aria-labelledby="affiliate-etf-title" hidden class="rounded-xl bg-white border border-slate-200 p-5 sm:p-6">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div class="space-y-1 max-w-2xl">
           <div class="text-xs text-slate-500">延伸整理 · 含合作推薦連結</div>
@@ -534,8 +534,8 @@
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">確認交割帳戶與 ETF 保管銀行是否相同可省下每期 10 元跨行匯費；小額存股亦可比較定期定額 1 元手續費方案。</p>
         </div>
         <div class="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0 md:w-64">
-          <a href="#affiliate-etf-1" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition text-center">定期定額 1 元券商整理</a>
-          <a href="#affiliate-etf-2" rel="noopener noreferrer sponsored" class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-sm font-medium transition text-center">高股息 ETF 保管銀行表</a>
+          <a data-affiliate-key="etf_1" target="_blank" rel="noopener noreferrer sponsored" hidden class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-[#0F172A] hover:bg-slate-800 text-white text-sm font-medium transition text-center">定期定額 1 元券商整理</a>
+          <a data-affiliate-key="etf_2" target="_blank" rel="noopener noreferrer sponsored" hidden class="inline-flex items-center justify-center min-h-[42px] px-4 py-2 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-sm font-medium transition text-center">高股息 ETF 保管銀行表</a>
         </div>
       </div>
     </section>
