@@ -36,7 +36,10 @@
       etf_bottom: '',
       stock_top: '',
       stock_mid: '',
-      stock_bottom: ''
+      stock_bottom: '',
+      salary_faq: '',
+      etf_faq: '',
+      stock_faq: ''
     },
 
     // 合作推薦延伸卡連結（填入 https:// 實際網址後，對應卡片與按鈕才會顯示；留空則全站隱藏）
@@ -64,7 +67,10 @@
     etf_bottom: 'bottom',
     stock_top: 'top',
     stock_mid: 'mid',
-    stock_bottom: 'bottom'
+    stock_bottom: 'bottom',
+    salary_faq: 'mid',
+    etf_faq: 'mid',
+    stock_faq: 'mid'
   };
 
   function isValidSlotId(val) {
@@ -129,10 +135,25 @@
       ins.setAttribute('data-ad-slot', slotId);
       ins.dataset.adPushed = '1';
 
-      try {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch (_) {
-        // 忽略廣告攔截器或尚未載入時的例外，不影響主試算工具運作
+      function requestAd() {
+        try {
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } catch (_) {
+          // 忽略廣告攔截器或尚未載入時的例外，不影響主試算工具運作
+        }
+      }
+
+      // 首屏版位立即載入；其餘版位接近可視範圍才請求，提升可見度（viewability）與廣告單價
+      if (position === 'top' || !('IntersectionObserver' in window)) {
+        requestAd();
+      } else {
+        var io = new IntersectionObserver(function (entries) {
+          if (entries.some(function (e) { return e.isIntersecting; })) {
+            io.disconnect();
+            requestAd();
+          }
+        }, { rootMargin: '400px 0px' });
+        io.observe(aside);
       }
     });
   }

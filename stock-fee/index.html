@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2027 台股手續費與損益試算｜整股零股・當沖 0.15%・ETF 證交稅・保本賣價</title>
+  <title>2027 台股手續費與損益試算｜當沖 0.15%・保本賣價</title>
   <meta name="description" content="台股手續費與買賣損益計算機：依券商法定手續費 0.1425% 與折數、低消 20 元／零股 1 元、一般股 0.3%、當沖 0.15%、股票 ETF 0.1% 與債券 ETF 免證交稅，即時計算交割金額、淨損益與保本賣出價。">
   <meta name="keywords" content="台股手續費計算機,股票損益試算,台股證交稅,當沖降稅0.15%,ETF手續費試算,債券ETF免證交稅,零股手續費1元,損益兩平保本價">
   <meta name="robots" content="index, follow">
@@ -17,10 +17,15 @@
   <meta property="og:title" content="2027 台股手續費與損益試算｜整股零股・當沖 0.15%・保本賣價">
   <meta property="og:description" content="輸入買賣價格、股數與券商折數，即時試算台股與 ETF 手續費、證交稅、淨損益、保本價與 ±10% 損益階梯表。">
   <meta property="og:url" content="https://luoboso.github.io/moneycalc/stock-fee/">
+  <meta property="og:image" content="https://luoboso.github.io/moneycalc/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MoneyCalc 台灣理財試算：2027 薪資勞健保、ETF 配息二代健保、台股手續費">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="2027 台股手續費與損益試算機">
   <meta name="twitter:description" content="支援整股與零股、當沖 0.15%、股票 ETF 0.1%、債券 ETF 免稅與損益兩平保本賣價計算。">
+  <meta name="twitter:image" content="https://luoboso.github.io/moneycalc/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='30' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
 
@@ -527,6 +532,18 @@
     </section>
 
     <!-- 站內延伸連結 -->
+    <!-- AdSense Slot: 常見問題下方（內容中段，捲動接近時才載入） -->
+    <aside aria-label="廣告版位" data-ad-slot-key="stock_faq" data-ad-position="mid" class="adsense-slot w-full min-h-[250px] text-center">
+      <!-- AdSense Slot -->
+      <p class="adsense-label text-[11px] text-slate-400 mb-1">廣告</p>
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-0224411523872533"
+           data-ad-slot="8963733051"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+    </aside>
+
     <section aria-labelledby="related-tools-heading" class="bg-white rounded-xl border border-slate-200 p-5">
       <div class="flex items-center justify-between gap-2 mb-3.5">
         <h2 id="related-tools-heading" class="text-sm font-bold text-slate-900">其他試算工具</h2>
@@ -566,9 +583,9 @@
           <span>依臺灣證券交易所費率與證交稅條例製作，僅供交易試算參考。</span>
         </div>
         <nav aria-label="網站政策" class="flex flex-wrap items-center gap-4 text-xs font-medium">
-          <button type="button" data-open-modal="modal-about" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">關於本站</button>
-          <button type="button" data-open-modal="modal-privacy" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">隱私權政策</button>
-          <button type="button" data-open-modal="modal-disclaimer" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">免責聲明</button>
+          <a href="../about/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">關於本站</a>
+          <a href="../privacy/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">隱私權政策</a>
+          <a href="../disclaimer/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">免責聲明</a>
         </nav>
       </div>
       <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">

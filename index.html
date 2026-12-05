@@ -17,10 +17,15 @@
   <meta property="og:title" content="MoneyCalc 台灣理財試算｜2027 薪資勞健保・ETF 配息・台股手續費">
   <meta property="og:description" content="2027 台灣薪資勞健保與年終獎金、ETF 配息二代健保 54C、台股手續費與保本賣價線上試算工具。">
   <meta property="og:url" content="https://luoboso.github.io/moneycalc/">
+  <meta property="og:image" content="https://luoboso.github.io/moneycalc/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MoneyCalc 台灣理財試算：2027 薪資勞健保、ETF 配息二代健保、台股手續費">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MoneyCalc 台灣理財試算（2027 法規基準）">
   <meta name="twitter:description" content="台灣薪資勞健保、ETF 配息二代健保與台股手續費損益線上試算。">
+  <meta name="twitter:image" content="https://luoboso.github.io/moneycalc/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='system-ui,sans-serif' font-size='30' font-weight='700'%3E%24%3C/text%3E%3C/svg%3E">
 
@@ -273,6 +278,19 @@
       </div>
     </section>
 
+    <!-- 資料來源（提升內容可信度） -->
+    <section aria-labelledby="sources-heading" class="bg-white rounded-xl border border-slate-200 p-5 sm:p-6 space-y-3">
+      <h2 id="sources-heading" class="text-base font-bold text-slate-900">計算依據與官方資料來源</h2>
+      <p class="text-sm text-slate-600 leading-relaxed">各工具的費率、級距與扣繳門檻皆整理自主管機關公告，並集中放在每頁程式最上方的設定區，法規調整時只需更新數字。實際金額仍以薪資單、配息通知書與券商對帳單為準。</p>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm">
+        <li><a class="text-[#059669] hover:underline" href="https://www.mol.gov.tw/" target="_blank" rel="noopener">勞動部：基本工資與勞退新制</a></li>
+        <li><a class="text-[#059669] hover:underline" href="https://www.bli.gov.tw/" target="_blank" rel="noopener">勞動部勞工保險局：勞保費率與投保薪資分級表</a></li>
+        <li><a class="text-[#059669] hover:underline" href="https://www.nhi.gov.tw/" target="_blank" rel="noopener">衛生福利部中央健康保險署：健保費率與補充保費</a></li>
+        <li><a class="text-[#059669] hover:underline" href="https://www.mof.gov.tw/" target="_blank" rel="noopener">財政部：薪資扣繳與股利課稅</a></li>
+        <li><a class="text-[#059669] hover:underline" href="https://www.twse.com.tw/" target="_blank" rel="noopener">臺灣證券交易所：交易制度與檔位</a></li>
+      </ul>
+    </section>
+
     <!-- AdSense Slot 2: 頁尾上方橫幅 -->
     <aside aria-label="廣告版位" data-ad-slot-key="home_bottom" data-ad-position="bottom" class="adsense-slot w-full min-h-[90px] text-center">
       <!-- AdSense Slot -->
@@ -295,9 +313,9 @@
           <span>試算結果僅供參考，實際金額依政府公告、薪資單及對帳單為準。</span>
         </div>
         <nav aria-label="網站政策" class="flex flex-wrap items-center gap-4 text-xs font-medium">
-          <button type="button" data-open-modal="modal-about" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">關於本站</button>
-          <button type="button" data-open-modal="modal-privacy" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">隱私權政策</button>
-          <button type="button" data-open-modal="modal-disclaimer" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline cursor-pointer">免責聲明</button>
+          <a href="./about/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">關於本站</a>
+          <a href="./privacy/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">隱私權政策</a>
+          <a href="./disclaimer/" class="text-slate-600 hover:text-slate-900 underline-offset-4 hover:underline">免責聲明</a>
         </nav>
       </div>
       <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
